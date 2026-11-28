@@ -1,11 +1,24 @@
 {
- "checked": "2026-11-27",
+ "checked": "2026-11-28",
  "total": 755,
- "live": 755,
- "updated": 1,
- "hidden": [],
- "unreadable": 229,
- "unclear": 66,
+ "live": 753,
+ "updated": 3,
+ "hidden": [
+  {
+   "id": "e4837a01",
+   "title": "Garmin Approach S12 Golf GPS Watch",
+   "store": "TGW",
+   "why": "sold out"
+  },
+  {
+   "id": "7377fa2a",
+   "title": "Bushnell Tour V7 Shift Rangefinder",
+   "store": "2nd Swing Golf",
+   "why": "sold out"
+  }
+ ],
+ "unreadable": 248,
+ "unclear": 64,
  "newGear": {
   "total": 12,
   "live": 12,
