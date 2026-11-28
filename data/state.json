@@ -350,7 +350,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
    "shown": true,
    "touched": true
   },
@@ -372,7 +372,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
    "shown": true,
    "touched": true
   },
@@ -394,7 +394,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
    "shown": true,
    "touched": true
   },
@@ -460,7 +460,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
    "shown": true,
    "touched": true
   },
@@ -570,7 +570,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-09",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
    "shown": true,
    "touched": true
   },
@@ -592,7 +592,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
    "shown": false
   },
   "eee283bdc6": {
@@ -635,7 +635,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
    "shown": true
   },
   "deaf85f3b5": {
@@ -656,7 +656,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
    "shown": false
   },
   "9306a4262c": {
@@ -723,7 +723,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-08",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
    "shown": false
   },
   "b2508b4fcf": {
@@ -772,29 +772,6 @@
    "imgTried": true,
    "gone": true
   },
-  "adf0046508": {
-   "id": "adf0046508",
-   "title": "FriendsGOLFING",
-   "start": "2026-11-25",
-   "end": "",
-   "time": "",
-   "venue": "Brookhaven Country Club",
-   "city": "Farmers Branch",
-   "area": "dallas",
-   "cat": "fun",
-   "desc": "FriendsGOLFING is here!! Join Fore The Vibes for glow golf, food, and community. Come with friends or come ready to meet some.",
-   "url": "https://www.eventbrite.com/e/friendsgolfing-tickets-2004467634654",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197403013%2F2995444214027%2F1%2Foriginal.20261106-033251?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df4911bde23491d236da611701ecd26c",
-   "source": "Eventbrite (Dallas golf)",
-   "official": false,
-   "how": "structured-data",
-   "confirmed": true,
-   "firstSeen": "2026-11-15",
-   "lastSeen": "2026-11-23",
-   "shown": true,
-   "touched": true,
-   "gone": true
-  },
   "d7a2ea54c7": {
    "id": "d7a2ea54c7",
    "title": "Drive for Heroes Charity Golf Tournament | Benefiting Boot Campaign",
@@ -807,16 +784,15 @@
    "cat": "scramble",
    "desc": "Tee it up for a great cause! Help us fill the box for Boot Campaign’s Seasons of Service.",
    "url": "https://www.eventbrite.com/e/drive-for-heroes-charity-golf-tournament-benefiting-boot-campaign-tickets-2004432826542",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197350815%2F1971698124253%2F1%2Foriginal.20261105-152624?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.48&fp-y=0.06&s=14064d5b7065f98f20bb055da664b217",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197350815%2F1971698124253%2F1%2Foriginal.20261105-152624?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.48&fp-y=0.06&s=99a731974ae93111f9c2da9c6033c167",
    "source": "Eventbrite (Dallas golf)",
    "official": false,
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-15",
-   "lastSeen": "2026-11-23",
+   "lastSeen": "2026-11-28",
    "shown": true,
-   "touched": true,
-   "gone": true
+   "touched": true
   },
   "74f4345b3e": {
    "id": "74f4345b3e",
@@ -830,16 +806,15 @@
    "cat": "scramble",
    "desc": "Monday, June 7, 2027 | 10:00 AM Tee-Off The Lakes at Castle Hills | Lewisville, Texas Great Golf. Premium Cigars. Good Company.",
    "url": "https://www.eventbrite.com/e/the-cigars-international-classic-after-party-tickets-2004390841965",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197288701%2F3004078050767%2F1%2Foriginal.20261104-194719?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a69c3890670bf6b9f6f3c6c1e427f600",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197288701%2F3004078050767%2F1%2Foriginal.20261104-194719?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=869096b14ecbb0eaba11a240c0840255",
    "source": "Eventbrite (Dallas golf)",
    "official": false,
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-15",
-   "lastSeen": "2026-11-23",
+   "lastSeen": "2026-11-28",
    "shown": true,
-   "touched": true,
-   "gone": true
+   "touched": true
   },
   "476ead72b9": {
    "id": "476ead72b9",
@@ -951,10 +926,9 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-23",
+   "lastSeen": "2026-11-28",
    "shown": true,
-   "touched": true,
-   "gone": true
+   "touched": true
   },
   "aedd66858f": {
    "id": "aedd66858f",
@@ -974,7 +948,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
    "shown": false
   },
   "27bc674c23": {
@@ -995,7 +969,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
    "shown": true
   },
   "111c77ca48": {
@@ -1007,16 +981,16 @@
    "venue": "13900 Dallas Pkwy suite 100",
    "city": "Dallas",
    "area": "dallas",
-   "cat": "fun",
-   "desc": "",
-   "url": "https://allevents.in/dallas/meet-the-pga-pro/100002005469114106",
-   "img": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy85ZjcyN2MyZTYxYjk1NDllMTQ0M2QzNGY3YzMxZTM1MGYzN2IyYmFkYzEwMDFhYWJhZWFlMDUxMTljOGI0YjNmLXJpbWctdzk0MC1oNDcwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NTcyNDIyNg.avif",
-   "source": "AllEvents (Dallas golf)",
+   "cat": "expo",
+   "desc": "Meet DICK’S House of Sport Dallas’ new PGA pro and learn about beginner lessons, game improvement, club fitting and more.",
+   "url": "https://www.eventbrite.com/e/meet-the-pga-pro-tickets-2005469114106",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198682057%2F2425022450051%2F1%2Foriginal.png?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=65bac0b777d21826cb9546c232be1ba6",
+   "source": "Eventbrite (Dallas golf)",
    "official": false,
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-27",
+   "lastSeen": "2026-11-28",
    "shown": false
   }
  },
