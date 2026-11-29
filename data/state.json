@@ -352,7 +352,8 @@
    "firstSeen": "2026-09-26",
    "lastSeen": "2026-11-28",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "9ab3e2c32a": {
    "id": "9ab3e2c32a",
@@ -374,7 +375,8 @@
    "firstSeen": "2026-09-26",
    "lastSeen": "2026-11-28",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "362fd7dcf5": {
    "id": "362fd7dcf5",
@@ -396,7 +398,8 @@
    "firstSeen": "2026-09-26",
    "lastSeen": "2026-11-28",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "e04b069aad": {
    "id": "e04b069aad",
@@ -462,7 +465,8 @@
    "firstSeen": "2026-09-26",
    "lastSeen": "2026-11-28",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "b2296a91a0": {
    "id": "b2296a91a0",
@@ -572,7 +576,8 @@
    "firstSeen": "2026-10-09",
    "lastSeen": "2026-11-28",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "de3efb80a5": {
    "id": "de3efb80a5",
@@ -593,7 +598,8 @@
    "confirmed": true,
    "firstSeen": "2026-10-17",
    "lastSeen": "2026-11-28",
-   "shown": false
+   "shown": false,
+   "gone": false
   },
   "eee283bdc6": {
    "id": "eee283bdc6",
@@ -635,7 +641,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "shown": true
   },
   "deaf85f3b5": {
@@ -657,7 +663,8 @@
    "confirmed": true,
    "firstSeen": "2026-11-06",
    "lastSeen": "2026-11-28",
-   "shown": false
+   "shown": false,
+   "gone": false
   },
   "9306a4262c": {
    "id": "9306a4262c",
@@ -687,23 +694,22 @@
    "title": "Christmas Day",
    "start": "2026-12-25",
    "end": "",
-   "time": "",
+   "time": "12:00 AM",
    "venue": "Grapevine Golf Course",
    "city": "Grapevine",
    "area": "mid",
    "cat": "fun",
-   "desc": "@ Practice Facilities and Golf Course Closed All Day Add to calendar Google Calendar iCalendar Outlook 365 Outlook Live",
+   "desc": "Practice Facilities and Golf Course Closed All Day",
    "url": "https://grapevinegc.com/event/christmas-day/",
    "img": "",
    "source": "Grapevine Golf Course",
    "official": true,
-   "how": "events-calendar",
+   "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-08",
-   "lastSeen": "2026-11-26",
+   "lastSeen": "2026-11-29",
    "shown": true,
-   "imgTried": true,
-   "gone": true
+   "imgTried": true
   },
   "38f2cf17ce": {
    "id": "38f2cf17ce",
@@ -724,53 +730,8 @@
    "confirmed": true,
    "firstSeen": "2026-11-08",
    "lastSeen": "2026-11-28",
-   "shown": false
-  },
-  "b2508b4fcf": {
-   "id": "b2508b4fcf",
-   "title": "Turkey Shotgun 2026",
-   "start": "2026-11-26",
-   "end": "",
-   "time": "9:00 AM",
-   "venue": "Oeste Ranch Golf Course",
-   "city": "Weatherford",
-   "area": "fortworth",
-   "cat": "fun",
-   "desc": "Thanksgiving, 18 hole shotgun start - breakfast sandwich included",
-   "url": "https://www.oesteranch.com/event-details/turkey-shotgun-2026",
-   "img": "https://static.wixstatic.com/media/0aba3c_746814bd901f4e2bbb6069db43099e3e~mv2.png",
-   "source": "Oeste Ranch Golf Course",
-   "official": true,
-   "how": "structured-data",
-   "confirmed": true,
-   "firstSeen": "2026-11-11",
-   "lastSeen": "2026-11-26",
-   "shown": true,
-   "gone": true
-  },
-  "98df7ec93e": {
-   "id": "98df7ec93e",
-   "title": "City of Fort Worth Golf",
-   "start": "2026-11-26",
-   "end": "",
-   "time": "8:30 AM",
-   "venue": "Rockwood Park Golf Course",
-   "city": "Fort Worth",
-   "area": "fortworth",
-   "cat": "competition",
-   "desc": "3 Golf Courses • 72 Holes of Golf • Play our 3 Championship Golf Courses, located in Fort Worth Texas, for stunning views and great course conditions. Public Tee Times and Annual Passes available.",
-   "url": "https://www.fortworthgolf.org/events/calendar/eventdetail/830/-/thanksgiving-turkey-shoot-at-rockwood",
-   "img": "",
-   "source": "Rockwood Park Golf Course",
-   "official": false,
-   "how": "event-page",
-   "confirmed": true,
-   "firstSeen": "2026-11-12",
-   "lastSeen": "2026-11-23",
-   "shown": true,
-   "touched": true,
-   "imgTried": true,
-   "gone": true
+   "shown": false,
+   "gone": false
   },
   "d7a2ea54c7": {
    "id": "d7a2ea54c7",
@@ -792,7 +753,8 @@
    "firstSeen": "2026-11-15",
    "lastSeen": "2026-11-28",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "74f4345b3e": {
    "id": "74f4345b3e",
@@ -814,30 +776,8 @@
    "firstSeen": "2026-11-15",
    "lastSeen": "2026-11-28",
    "shown": true,
-   "touched": true
-  },
-  "476ead72b9": {
-   "id": "476ead72b9",
-   "title": "Thanksgiving Day Shotgun",
-   "start": "2026-11-26",
-   "end": "",
-   "time": "8:30 AM",
-   "venue": "The Bridges Golf Club",
-   "city": "Gunter",
-   "area": "north",
-   "cat": "scramble",
-   "desc": "Event Details 📅 Thanksgiving Day ⏰ 8:30 AM Shotgun Start Booking Information This is a casual shotgun, not a tournament. Reservations must be made by calling the golf shop. Online booking will not be available. Members get early access to book before the…",
-   "url": "https://www.bridgestexasgolf.com/event/thanksgiving-day-shotgun/",
-   "img": "",
-   "source": "The Bridges Golf Club",
-   "official": false,
-   "how": "events-calendar",
-   "confirmed": true,
-   "firstSeen": "2026-11-16",
-   "lastSeen": "2026-11-16",
-   "shown": false,
-   "imgTried": true,
-   "gone": true
+   "touched": true,
+   "gone": false
   },
   "fee588d488": {
    "id": "fee588d488",
@@ -880,10 +820,9 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-11-17",
+   "lastSeen": "2026-11-29",
    "shown": false,
-   "imgTried": true,
-   "gone": true
+   "imgTried": true
   },
   "ae2377d091": {
    "id": "ae2377d091",
@@ -928,7 +867,8 @@
    "firstSeen": "2026-11-19",
    "lastSeen": "2026-11-28",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "aedd66858f": {
    "id": "aedd66858f",
@@ -948,7 +888,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "shown": false
   },
   "27bc674c23": {
@@ -969,7 +909,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "shown": true
   },
   "111c77ca48": {
@@ -981,18 +921,20 @@
    "venue": "13900 Dallas Pkwy suite 100",
    "city": "Dallas",
    "area": "dallas",
-   "cat": "expo",
-   "desc": "Meet DICK’S House of Sport Dallas’ new PGA pro and learn about beginner lessons, game improvement, club fitting and more.",
-   "url": "https://www.eventbrite.com/e/meet-the-pga-pro-tickets-2005469114106",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198682057%2F2425022450051%2F1%2Foriginal.png?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=65bac0b777d21826cb9546c232be1ba6",
-   "source": "Eventbrite (Dallas golf)",
+   "cat": "fun",
+   "desc": "",
+   "url": "https://allevents.in/dallas/meet-the-pga-pro/100002005469114106",
+   "img": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy85ZjcyN2MyZTYxYjk1NDllMTQ0M2QzNGY3YzMxZTM1MGYzN2IyYmFkYzEwMDFhYWJhZWFlMDUxMTljOGI0YjNmLXJpbWctdzk0MC1oNDcwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NTcyNDIyNg.avif",
+   "source": "AllEvents (Dallas golf)",
    "official": false,
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-29",
    "shown": false
   }
  },
- "superseded": []
+ "superseded": [
+  "end-of-year-2-man-event-grapevine"
+ ]
 }
