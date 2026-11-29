@@ -1,9 +1,21 @@
 {
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "total": 755,
- "live": 753,
- "updated": 3,
+ "live": 742,
+ "updated": 2,
  "hidden": [
+  {
+   "id": "3e0384fe",
+   "title": "XXIO 12 Driver",
+   "store": "Golf Discount",
+   "why": "sold out"
+  },
+  {
+   "id": "fa61c70e",
+   "title": "Bridgestone 2024 Tour B XS MindSet Golf Balls",
+   "store": "Golf Discount",
+   "why": "sold out"
+  },
   {
    "id": "e4837a01",
    "title": "Garmin Approach S12 Golf GPS Watch",
@@ -11,14 +23,68 @@
    "why": "sold out"
   },
   {
+   "id": "386feda6",
+   "title": "Wilson Infinite The L Putter",
+   "store": "DICK'S Sporting Goods",
+   "why": "offer ended"
+  },
+  {
+   "id": "ab73b13a",
+   "title": "Titleist Vokey SM9 Wedge",
+   "store": "DICK'S Sporting Goods",
+   "why": "offer ended"
+  },
+  {
+   "id": "d4983cd6",
+   "title": "Cobra 2024 3D Printed Agera RS 30 SL Putter",
+   "store": "DICK'S Sporting Goods",
+   "why": "offer ended"
+  },
+  {
+   "id": "81b6dd2d",
+   "title": "Cobra 2024 3D Printed Agera SB Putter",
+   "store": "DICK'S Sporting Goods",
+   "why": "offer ended"
+  },
+  {
+   "id": "266497cf",
+   "title": "PUMA Men's Ignite Elevate 2 Golf Shoes",
+   "store": "DICK'S Sporting Goods",
+   "why": "offer ended"
+  },
+  {
+   "id": "83cbf13a",
+   "title": "Nike Air Jordan Mule Golf Shoes",
+   "store": "DICK'S Sporting Goods",
+   "why": "offer ended"
+  },
+  {
+   "id": "9ae2da06",
+   "title": "adidas Men's Samba 2025 Golf Shoes",
+   "store": "DICK'S Sporting Goods",
+   "why": "offer ended"
+  },
+  {
    "id": "7377fa2a",
    "title": "Bushnell Tour V7 Shift Rangefinder",
    "store": "2nd Swing Golf",
    "why": "sold out"
+  },
+  {
+   "id": "90a2a883",
+   "title": "Blue Tees Captain Air Rangefinder",
+   "store": "2nd Swing Golf",
+   "why": "sold out"
+  },
+  {
+   "id": "ae9e340b",
+   "title": "Pinemeadow Excel EGI Hybrids",
+   "store": "Pinemeadow Golf",
+   "why": "sold out"
   }
  ],
- "unreadable": 248,
- "unclear": 64,
+ "unreadable": 207,
+ "unclear": 77,
  "newGear": {
   "total": 12,
   "live": 12,
