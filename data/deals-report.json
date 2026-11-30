@@ -1,21 +1,9 @@
 {
- "checked": "2026-11-29",
- "total": 755,
- "live": 742,
- "updated": 2,
+ "checked": "2026-11-30",
+ "total": 774,
+ "live": 765,
+ "updated": 21,
  "hidden": [
-  {
-   "id": "3e0384fe",
-   "title": "XXIO 12 Driver",
-   "store": "Golf Discount",
-   "why": "sold out"
-  },
-  {
-   "id": "fa61c70e",
-   "title": "Bridgestone 2024 Tour B XS MindSet Golf Balls",
-   "store": "Golf Discount",
-   "why": "sold out"
-  },
   {
    "id": "e4837a01",
    "title": "Garmin Approach S12 Golf GPS Watch",
@@ -59,36 +47,24 @@
    "why": "offer ended"
   },
   {
-   "id": "9ae2da06",
-   "title": "adidas Men's Samba 2025 Golf Shoes",
-   "store": "DICK'S Sporting Goods",
-   "why": "offer ended"
+   "id": "6f66e812",
+   "title": "Greg Norman Women's 17\" Belted Golf Skort",
+   "store": "TGW",
+   "why": "page removed"
   },
   {
-   "id": "7377fa2a",
-   "title": "Bushnell Tour V7 Shift Rangefinder",
-   "store": "2nd Swing Golf",
-   "why": "sold out"
-  },
-  {
-   "id": "90a2a883",
-   "title": "Blue Tees Captain Air Rangefinder",
-   "store": "2nd Swing Golf",
-   "why": "sold out"
-  },
-  {
-   "id": "ae9e340b",
-   "title": "Pinemeadow Excel EGI Hybrids",
-   "store": "Pinemeadow Golf",
-   "why": "sold out"
+   "id": "90598214",
+   "title": "Bridgestone 2024 Tour B XS Golf Ball",
+   "store": "TGW",
+   "why": "now only 20% off"
   }
  ],
- "unreadable": 207,
- "unclear": 77,
+ "unreadable": 217,
+ "unclear": 71,
  "newGear": {
-  "total": 12,
-  "live": 12,
-  "expired": 0,
+  "total": 13,
+  "live": 11,
+  "expired": 2,
   "hidden": []
  },
  "upcoming": 47
