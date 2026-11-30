@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-11-30",
  "region": "Dallas–Fort Worth",
  "events": [
   {
@@ -30,111 +30,6 @@
    "desc": "Five Iron's winter indoor simulator league: teams of 4 play 9 holes weekly in rotating scramble, best-ball and greensome formats on TrackMan sims. $25–$50 per player per week (team fee $1,000–$1,800 by location), with a free handicap week Nov 9–10 and a grand-prize trip to Casa de Campo.",
    "url": "https://fiveirongolf.com/leagues",
    "img": "",
-   "confirmed": true
-  },
-  {
-   "id": "2nd-annual-turkey-shoot",
-   "title": "2nd Annual Turkey Shoot",
-   "start": "2026-11-26",
-   "end": "",
-   "time": "8:00 AM start",
-   "venue": "Timberlinks Golf Club",
-   "city": "Denton",
-   "area": "north",
-   "cat": "scramble",
-   "desc": "Thanksgiving Day 2-person, 9-hole scramble. $50 public / $25 members and residents, including golf, cart and awards, with an optional raffle. Register in the pro shop or call/text 940-209-5374.",
-   "url": "https://www.timberlinksgolfclub.com/turkey-shoot/",
-   "img": "https://www.timberlinksgolfclub.com/wp-content/uploads/2026/01/Turkey-Shoot-26-Flyer.webp",
-   "confirmed": true
-  },
-  {
-   "id": "thanksgiving-day-shotgun-the-bridges",
-   "title": "Thanksgiving Day Shotgun",
-   "start": "2026-11-26",
-   "end": "",
-   "time": "8:30 AM shotgun",
-   "venue": "The Bridges Golf Club",
-   "city": "Gunter",
-   "area": "north",
-   "cat": "scramble",
-   "desc": "Casual Thanksgiving Day shotgun start (not a tournament). Reserve by calling the golf shop; members get early access and spots are limited.",
-   "url": "https://www.bridgestexasgolf.com/event/thanksgiving-day-shotgun/",
-   "img": "",
-   "confirmed": true
-  },
-  {
-   "id": "kick-off-to-christmas-concert",
-   "title": "Kick Off to Christmas Concert featuring Limelight Band",
-   "start": "2026-11-27",
-   "end": "",
-   "time": "6:00 PM – 8:00 PM",
-   "venue": "The PGA District, PGA Frisco",
-   "city": "Frisco",
-   "area": "north",
-   "cat": "fun",
-   "desc": "Free outdoor holiday concert kicking off the Christmas season at PGA Frisco, with Limelight Band (a subgroup of Emerald City Band) playing top hits and holiday classics. No tickets required; bring a lawn blanket (outside food and drink and lawn chairs not permitted; dogs on leash welcome).",
-   "url": "https://local.churchofjesuschrist.org/en/units/us/tx/frisco-ysa-ward-1086954546/events/kick-off-to-christmas-concert",
-   "img": "",
-   "confirmed": true
-  },
-  {
-   "id": "the-tater-tot-open",
-   "title": "The Tater Tot Open",
-   "start": "2026-11-27",
-   "end": "",
-   "time": "8:00 AM shotgun",
-   "venue": "Woodbridge Golf Club",
-   "city": "Wylie",
-   "area": "north",
-   "cat": "scramble",
-   "desc": "Black Friday benefit scramble for a local family who lost a husband and dad this fall — every dollar after course costs goes to Katie, Kenzie and Tater Tot. $200 per golfer or $800 per foursome, including breakfast, lunch and range balls; the top three teams play off on a 19th hole.",
-   "url": "https://www.tatertotopen.com/",
-   "img": "",
-   "confirmed": true
-  },
-  {
-   "id": "home-on-the-range-for-the-holidays",
-   "title": "Home on The Range for The Holidays",
-   "start": "2026-11-28",
-   "end": "2026-12-19",
-   "time": "5:00 PM – 8:00 PM",
-   "venue": "The PGA District, PGA Frisco",
-   "city": "Frisco",
-   "area": "north",
-   "cat": "fun",
-   "desc": "Free Saturday-evening holiday series at PGA Frisco (Nov 28, Dec 5, 12 and 19): Merry Mini Golf on The Dance Floor, real reindeer, the Fields Ranch Holiday Express train, letters to Santa and a 6 PM tree lighting with Cowboy Santa. Nov 28 adds a holiday drone show; s'mores and Build-A-Buddy cost extra. Photos with Cowboy Santa also run Friday evenings Nov 27, Dec 4, 11 and 18, 6–8 PM at the Ranch House.",
-   "url": "https://www.pgafrisco.com/events/home-on-the-range-for-the-holidays/",
-   "img": "https://www.pgafrisco.com/content/uploads/2026/10/OMNIPGAFrisco-HOTR-PGADistrict-18-2-scaled.jpg",
-   "confirmed": true
-  },
-  {
-   "id": "merry-margaritas-mixology-class-with-casamigos",
-   "title": "Merry Margaritas Mixology Class with Casamigos",
-   "start": "2026-11-28",
-   "end": "2026-12-19",
-   "time": "1:00 PM – 2:00 PM",
-   "venue": "The Lookout Lounge & Bar, Omni PGA Frisco Resort & Spa",
-   "city": "Frisco",
-   "area": "north",
-   "cat": "fun",
-   "desc": "Hands-on holiday mixology class (Nov 28, Dec 5, 12 and 19) with the Casamigos team: 20 minutes of tequila education, then craft and sip three signature margaritas — The Classic, The Holiday Cider and The Cranberry. Ticket includes light bar bites, a take-home gift and validated valet parking. Ages 21 and up.",
-   "url": "https://www.pgafrisco.com/events/merry-margaritas-mixology-class-with-casamigos/",
-   "img": "https://www.pgafrisco.com/content/uploads/2026/10/Merry-Margarita-Mixology-Class-1.jpg",
-   "confirmed": true
-  },
-  {
-   "id": "rusted-rails-polar-express-craft-extravaganza",
-   "title": "Rusted Rail's Polar Express Craft Extravaganza",
-   "start": "2026-11-28",
-   "end": "",
-   "time": "10:00 AM - 3:00 PM",
-   "venue": "Rusted Rail Golf",
-   "city": "Celina",
-   "area": "north",
-   "cat": "fun",
-   "desc": "Free holiday craft market open to the whole community: local vendors, cocktails and a hot chocolate bar, photos with Santa, Christmas music and children's activities.",
-   "url": "https://rustedrailgolf.com/event/rusted-rails-polar-express-craft-extravaganza/",
-   "img": "https://rustedrailgolf.com/wp-content/uploads/2026/10/Rusted-Rail-_-2026-Polar-Express-Craft-Extravaganza-_-Campaign-Graphics.png",
    "confirmed": true
   },
   {
@@ -228,6 +123,21 @@
    "confirmed": true
   },
   {
+   "id": "tpgc-holiday-scramble",
+   "title": "TPGC Holiday Scramble",
+   "start": "2026-12-05",
+   "end": "",
+   "time": "",
+   "venue": "Tenison Park Golf Course",
+   "city": "Dallas",
+   "area": "dallas",
+   "cat": "scramble",
+   "desc": "Tenison Park's holiday scramble, listed on the course events calendar. The page does not show a time or price.",
+   "url": "https://www.tenisonpark.com/events/events-calendar/eventdetail/471/-/tpgc-holiday-scramble",
+   "img": "",
+   "confirmed": true
+  },
+  {
    "id": "tangle-ridge-shootout-tjgt",
    "title": "Tangle Ridge Shootout (TJGT)",
    "start": "2026-12-05",
@@ -243,17 +153,17 @@
    "confirmed": true
   },
   {
-   "id": "tpgc-holiday-scramble",
-   "title": "TPGC Holiday Scramble",
-   "start": "2026-12-05",
+   "id": "superintendents-revenge-bridges",
+   "title": "Superintendent's Revenge",
+   "start": "2026-12-06",
    "end": "",
-   "time": "",
-   "venue": "Tenison Park Golf Course",
-   "city": "Dallas",
-   "area": "dallas",
+   "time": "9:00 AM shotgun",
+   "venue": "The Bridges Golf Club",
+   "city": "Gunter",
+   "area": "north",
    "cat": "scramble",
-   "desc": "Tenison Park's holiday scramble, listed on the course events calendar. The page does not show a time or price.",
-   "url": "https://www.tenisonpark.com/events/events-calendar/eventdetail/471/-/tpgc-holiday-scramble",
+   "desc": "Four-man scramble and toy drive at The Bridges: $250 per foursome plus two unopened toys per player, donated to local children in need with the Gunter Police Department. Register as a complete foursome; spots are limited.",
+   "url": "https://www.bridgestexasgolf.com/event/superintendents-revenge/",
    "img": "",
    "confirmed": true
   },
@@ -303,6 +213,21 @@
    "confirmed": true
   },
   {
+   "id": "metro-camp-christmas-classic",
+   "title": "Metro Camp Christmas Classic",
+   "start": "2026-12-07",
+   "end": "",
+   "time": "9:00 AM shotgun",
+   "venue": "Diamond Oaks Country Club",
+   "city": "Fort Worth",
+   "area": "fortworth",
+   "cat": "scramble",
+   "desc": "First annual Christmas-themed 4-person scramble benefiting Metro Camp, a summer camp for kids. Check-in 8:00 AM, shotgun 9:00 AM, with festive contests, breakfast and lunch.",
+   "url": "https://events.golfstatus.com/event/metro-camp-christmas-classic",
+   "img": "",
+   "confirmed": true
+  },
+  {
    "id": "swing-for-the-arts-golf-tournament",
    "title": "Swing for the Arts Golf Tournament",
    "start": "2026-12-07",
@@ -329,6 +254,36 @@
    "cat": "scramble",
    "desc": "Invited's annual Charity Classic opens the private TPC Craig Ranch course to public golfers for one day, benefiting Cornerstone Ranch and the Invited Employee Care Foundation. The event has raised more than $263,000 in recent years for those two causes.",
    "url": "https://www.visitmckinney.com/events/tpc-craig-ranch-charity-classic-2026-aw74ss7s",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "jingle-mingle-bridges",
+   "title": "Jingle & Mingle",
+   "start": "2026-12-10",
+   "end": "",
+   "time": "4:30 PM",
+   "venue": "The Bridges Golf Club",
+   "city": "Gunter",
+   "area": "north",
+   "cat": "fun",
+   "desc": "Family holiday evening at The Bridges: photos with Santa, letters to Santa, cookie decorating, a life-size snow globe and a golf cart decorating contest and parade at 6:30 PM, followed by a Christmas movie at 7 PM.",
+   "url": "https://www.bridgestexasgolf.com/event/jingled-mingle/",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "jingle-ball-indian-creek",
+   "title": "Jingle Ball: 1-Person Scramble",
+   "start": "2026-12-11",
+   "end": "",
+   "time": "3:00 PM",
+   "venue": "Indian Creek Golf Club",
+   "city": "Carrollton",
+   "area": "north",
+   "cat": "scramble",
+   "desc": "Shot Makers Series holiday edition: a 1-person scramble with festive contests, Santa's Skins Game, merry mulligans and happy hour prizes. $55 per player covers golf, food and drinks.",
+   "url": "https://www.indiancreekgolfclub.com/",
    "img": "",
    "confirmed": true
   },
@@ -450,6 +405,21 @@
    "desc": "New Year's Day four-person scramble hosted by DLLS Sports. Entry includes breakfast, 18 holes with cart, contests, a gift pack and a buffet lunch.",
    "url": "https://events.humanitix.com/dlls-lone-star-open-scramble-golf-tournament",
    "img": "https://images.humanitix.com/i/0ki681GuQOGMcpNaTaHe@responsive-1600.webp",
+   "confirmed": true
+  },
+  {
+   "id": "jr-brahmas-slapshot-scramble",
+   "title": "Jr. Brahmas Slapshot Scramble Golf Tournament",
+   "start": "2027-01-04",
+   "end": "",
+   "time": "11:00 AM shotgun",
+   "venue": "Diamond Oaks Country Club",
+   "city": "Fort Worth",
+   "area": "fortworth",
+   "cat": "scramble",
+   "desc": "First annual Happy Gilmore-inspired 4-player scramble benefiting the Texas Jr. Brahmas youth hockey teams: 9:00 AM registration, 10:00 AM Hat Trick Putting Contest, 11:00 AM shotgun, lunch and awards at 3:00 PM. $200 per player or $800 per team; hockey jerseys encouraged.",
+   "url": "https://www.jrtxbgolf.com/",
+   "img": "",
    "confirmed": true
   },
   {
@@ -589,6 +559,21 @@
    "confirmed": false
   },
   {
+   "id": "us-am-tour-mansfield-open",
+   "title": "Mansfield Open (U.S. Am Tour)",
+   "start": "2027-03-20",
+   "end": "",
+   "time": "",
+   "venue": "Mansfield National Golf Club",
+   "city": "Mansfield",
+   "area": "mid",
+   "cat": "competition",
+   "desc": "U.S. Am Tour 2027 Texas Tournament Series stop; amateur stroke-play competition. Register at usamtour.com.",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0t2pJR9BVBPXjJPqwcaoA7T6sAz4SrGyyvzf3whWthQG1BHfQ3pTTnaSya9WemnyFl&id=61588496084994",
+   "img": "",
+   "confirmed": true
+  },
+  {
    "id": "more-than-golf-invitational",
    "title": "More Than Golf Invitational",
    "start": "2027-03-20",
@@ -604,14 +589,14 @@
    "confirmed": true
   },
   {
-   "id": "us-am-tour-mansfield-open",
-   "title": "Mansfield Open (U.S. Am Tour)",
-   "start": "2027-03-20",
+   "id": "us-am-tour-bridlewood-spring-open",
+   "title": "Bridlewood Spring Open (U.S. Am Tour)",
+   "start": "2027-03-22",
    "end": "",
    "time": "",
-   "venue": "Mansfield National Golf Club",
-   "city": "Mansfield",
-   "area": "mid",
+   "venue": "Bridlewood Golf Club",
+   "city": "Flower Mound",
+   "area": "north",
    "cat": "competition",
    "desc": "U.S. Am Tour 2027 Texas Tournament Series stop; amateur stroke-play competition. Register at usamtour.com.",
    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0t2pJR9BVBPXjJPqwcaoA7T6sAz4SrGyyvzf3whWthQG1BHfQ3pTTnaSya9WemnyFl&id=61588496084994",
@@ -630,21 +615,6 @@
    "cat": "competition",
    "desc": "TCU-hosted women's collegiate invitational, billed as 'the Masters of college golf.' The 15-team field includes defending national champion Stanford, Auburn, Duke, Oregon, Texas, Texas A&M and Wake Forest.",
    "url": "https://gofrogs.com/news/2026/8/20/tcu-womens-golf-unveils-2026-27-schedule",
-   "img": "",
-   "confirmed": true
-  },
-  {
-   "id": "us-am-tour-bridlewood-spring-open",
-   "title": "Bridlewood Spring Open (U.S. Am Tour)",
-   "start": "2027-03-22",
-   "end": "",
-   "time": "",
-   "venue": "Bridlewood Golf Club",
-   "city": "Flower Mound",
-   "area": "north",
-   "cat": "competition",
-   "desc": "U.S. Am Tour 2027 Texas Tournament Series stop; amateur stroke-play competition. Register at usamtour.com.",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0t2pJR9BVBPXjJPqwcaoA7T6sAz4SrGyyvzf3whWthQG1BHfQ3pTTnaSya9WemnyFl&id=61588496084994",
    "img": "",
    "confirmed": true
   },
@@ -709,21 +679,6 @@
    "confirmed": true
   },
   {
-   "id": "huntington-bank-collegiate-women-s-college-golf",
-   "title": "Huntington Bank Collegiate (women's college golf)",
-   "start": "2027-04-05",
-   "end": "2027-04-06",
-   "time": "",
-   "venue": "Trinity Forest Golf Club",
-   "city": "Dallas",
-   "area": "dallas",
-   "cat": "competition",
-   "desc": "Women's college event hosted by SMU at Trinity Forest Golf Club, played just before the conference-championship stretch.",
-   "url": "https://gofrogs.com/news/2026/8/20/tcu-womens-golf-unveils-2026-27-schedule",
-   "img": "",
-   "confirmed": true
-  },
-  {
    "id": "us-am-tour-coyote-ridge-classic",
    "title": "Coyote Ridge Classic (U.S. Am Tour)",
    "start": "2027-04-05",
@@ -735,6 +690,21 @@
    "cat": "competition",
    "desc": "U.S. Am Tour 2027 Texas Tournament Series stop; amateur stroke-play competition. Register at usamtour.com.",
    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0t2pJR9BVBPXjJPqwcaoA7T6sAz4SrGyyvzf3whWthQG1BHfQ3pTTnaSya9WemnyFl&id=61588496084994",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "huntington-bank-collegiate-women-s-college-golf",
+   "title": "Huntington Bank Collegiate (women's college golf)",
+   "start": "2027-04-05",
+   "end": "2027-04-06",
+   "time": "",
+   "venue": "Trinity Forest Golf Club",
+   "city": "Dallas",
+   "area": "dallas",
+   "cat": "competition",
+   "desc": "Women's college event hosted by SMU at Trinity Forest Golf Club, played just before the conference-championship stretch.",
+   "url": "https://gofrogs.com/news/2026/8/20/tcu-womens-golf-unveils-2026-27-schedule",
    "img": "",
    "confirmed": true
   },
@@ -1108,26 +1078,6 @@
    ]
   },
   {
-   "id": "1611-golf-club-fall-scramble-league",
-   "title": "1611 Golf Club Fall Scramble League",
-   "start": "2026-09-28",
-   "end": "2026-11-11",
-   "time": "Mon & Wed 6 PM-close",
-   "venue": "1611 Golf Club (Fort Worth, Burleson, North Richland Hills)",
-   "city": "Fort Worth",
-   "area": "fortworth",
-   "cat": "league",
-   "desc": "Seven-week, 2-person scramble league scored head-to-head on aggregate to par, with league-night specials. Open to members and non-members. Prizes include Turtlebox speakers (up to $900 value).",
-   "url": "https://1611golf.com/leagues",
-   "img": "",
-   "confirmed": true,
-   "recur": "Weekly (Mon/Wed)",
-   "days": [
-    "mon",
-    "wed"
-   ]
-  },
-  {
    "id": "sunday-monday-15-rounds",
    "title": "Sunday & Monday $15 Rounds",
    "start": "2026-09-27",
@@ -1417,25 +1367,6 @@
    "days": []
   },
   {
-   "id": "topgolf-dallas-fall-league",
-   "title": "Topgolf Dallas Fall League",
-   "start": "2026-09-14",
-   "end": "2026-11-09",
-   "time": "Mondays 6-9 PM (warm-up 6-7, play 7-9)",
-   "venue": "Topgolf Dallas",
-   "city": "Dallas",
-   "area": "dallas",
-   "cat": "league",
-   "desc": "Eight-week Monday team league for teams of 4-6 (six regular weeks, then two playoff weeks). $67/week or $475 upfront per team, or $100 for free agents. Registration is closed, and there is no play on Oct 12.",
-   "url": "https://topgolf.com/us/dallas/play/leagues/",
-   "img": "",
-   "confirmed": true,
-   "recur": "Every Monday (in season)",
-   "days": [
-    "mon"
-   ]
-  },
-  {
    "id": "wednesday-night-scramble",
    "title": "Wednesday Night Scramble",
    "start": "",
@@ -1570,25 +1501,6 @@
    "days": [
     "tue",
     "wed"
-   ]
-  },
-  {
-   "id": "fantasy-football-golf-league",
-   "title": "Fantasy Football Golf League",
-   "start": "2026-09-07",
-   "end": "2026-11-09",
-   "time": "Mondays 7:30-9:30 PM",
-   "venue": "2-1-Fore Golf",
-   "city": "Richardson",
-   "area": "north",
-   "cat": "league",
-   "desc": "Ten-team, 2-person scramble on Golfzon simulators, paired with fantasy football matchups (9 holes a week). Free for unlimited members, $100 per team for non-members.",
-   "url": "https://21foregolf.com/leagues/",
-   "img": "",
-   "confirmed": true,
-   "recur": "Every Monday (in season)",
-   "days": [
-    "mon"
    ]
   },
   {
