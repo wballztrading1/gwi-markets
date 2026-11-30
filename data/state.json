@@ -350,10 +350,9 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-30",
    "shown": true,
-   "touched": true,
-   "gone": false
+   "touched": true
   },
   "9ab3e2c32a": {
    "id": "9ab3e2c32a",
@@ -373,10 +372,9 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-30",
    "shown": true,
-   "touched": true,
-   "gone": false
+   "touched": true
   },
   "362fd7dcf5": {
    "id": "362fd7dcf5",
@@ -396,10 +394,9 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-30",
    "shown": true,
-   "touched": true,
-   "gone": false
+   "touched": true
   },
   "e04b069aad": {
    "id": "e04b069aad",
@@ -463,10 +460,9 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-30",
    "shown": true,
-   "touched": true,
-   "gone": false
+   "touched": true
   },
   "b2296a91a0": {
    "id": "b2296a91a0",
@@ -574,10 +570,9 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-09",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-11-30",
    "shown": true,
-   "touched": true,
-   "gone": false
+   "touched": true
   },
   "de3efb80a5": {
    "id": "de3efb80a5",
@@ -597,9 +592,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-11-28",
-   "shown": false,
-   "gone": false
+   "lastSeen": "2026-11-30",
+   "shown": false
   },
   "eee283bdc6": {
    "id": "eee283bdc6",
@@ -641,7 +635,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-11-30",
    "shown": true
   },
   "deaf85f3b5": {
@@ -662,9 +656,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-11-28",
-   "shown": false,
-   "gone": false
+   "lastSeen": "2026-11-30",
+   "shown": false
   },
   "9306a4262c": {
    "id": "9306a4262c",
@@ -694,20 +687,20 @@
    "title": "Christmas Day",
    "start": "2026-12-25",
    "end": "",
-   "time": "12:00 AM",
+   "time": "",
    "venue": "Grapevine Golf Course",
    "city": "Grapevine",
    "area": "mid",
    "cat": "fun",
-   "desc": "Practice Facilities and Golf Course Closed All Day",
+   "desc": "@ Practice Facilities and Golf Course Closed All Day Add to calendar Google Calendar iCalendar Outlook 365 Outlook Live",
    "url": "https://grapevinegc.com/event/christmas-day/",
    "img": "",
    "source": "Grapevine Golf Course",
    "official": true,
-   "how": "ical",
+   "how": "events-calendar",
    "confirmed": true,
    "firstSeen": "2026-11-08",
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-11-30",
    "shown": true,
    "imgTried": true
   },
@@ -729,9 +722,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-08",
-   "lastSeen": "2026-11-28",
-   "shown": false,
-   "gone": false
+   "lastSeen": "2026-11-30",
+   "shown": false
   },
   "d7a2ea54c7": {
    "id": "d7a2ea54c7",
@@ -822,7 +814,8 @@
    "firstSeen": "2026-11-17",
    "lastSeen": "2026-11-29",
    "shown": false,
-   "imgTried": true
+   "imgTried": true,
+   "gone": true
   },
   "ae2377d091": {
    "id": "ae2377d091",
@@ -888,7 +881,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-11-30",
    "shown": false
   },
   "27bc674c23": {
@@ -909,7 +902,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-11-30",
    "shown": true
   },
   "111c77ca48": {
@@ -930,12 +923,31 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-29",
+   "lastSeen": "2026-11-30",
    "shown": true,
    "touched": true
+  },
+  "59bbcf7f2d": {
+   "id": "59bbcf7f2d",
+   "title": "Tuff Enuff",
+   "start": "2026-12-19",
+   "end": "",
+   "time": "8:30 AM",
+   "venue": "The Resort Golf Club",
+   "city": "Fort Worth",
+   "area": "fortworth",
+   "cat": "fun",
+   "desc": "",
+   "url": "",
+   "img": "",
+   "source": "The Resort Golf Club",
+   "official": false,
+   "how": "ical",
+   "confirmed": true,
+   "firstSeen": "2026-11-30",
+   "lastSeen": "2026-11-30",
+   "shown": false
   }
  },
- "superseded": [
-  "end-of-year-2-man-event-grapevine"
- ]
+ "superseded": []
 }
