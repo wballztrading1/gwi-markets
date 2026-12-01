@@ -1,9 +1,33 @@
 {
  "checked": "2026-11-30",
  "total": 774,
- "live": 765,
- "updated": 21,
+ "live": 758,
+ "updated": 4,
  "hidden": [
+  {
+   "id": "c3edf9e2",
+   "title": "Callaway Men's Elyte X Driver",
+   "store": "TGW",
+   "why": "sold out"
+  },
+  {
+   "id": "96aaf31e",
+   "title": "Callaway ELYTE Driver",
+   "store": "PGA TOUR Superstore",
+   "why": "sold out"
+  },
+  {
+   "id": "98656ddc",
+   "title": "Callaway 2023 Chrome Soft X White and Triple Track Mixed Golf Balls",
+   "store": "Golf Discount",
+   "why": "sold out"
+  },
+  {
+   "id": "4fb635a7",
+   "title": "Callaway 2023 Chrome Soft X LS White and Triple Track Mixed Golf Balls",
+   "store": "Golf Discount",
+   "why": "sold out"
+  },
   {
    "id": "e4837a01",
    "title": "Garmin Approach S12 Golf GPS Watch",
@@ -47,10 +71,28 @@
    "why": "offer ended"
   },
   {
+   "id": "bf3a929e",
+   "title": "Callaway Elyte X Fairway Wood",
+   "store": "Golf Discount",
+   "why": "sold out"
+  },
+  {
+   "id": "c7f326e5",
+   "title": "TGW Men's Flat Front Stretch Waist Performance Golf Pants",
+   "store": "TGW",
+   "why": "now only 24% off"
+  },
+  {
    "id": "6f66e812",
    "title": "Greg Norman Women's 17\" Belted Golf Skort",
    "store": "TGW",
    "why": "page removed"
+  },
+  {
+   "id": "ae9e340b",
+   "title": "Pinemeadow Excel EGI Hybrids",
+   "store": "Pinemeadow Golf",
+   "why": "sold out"
   },
   {
    "id": "90598214",
@@ -59,8 +101,8 @@
    "why": "now only 20% off"
   }
  ],
- "unreadable": 217,
- "unclear": 71,
+ "unreadable": 155,
+ "unclear": 72,
  "newGear": {
   "total": 13,
   "live": 11,
