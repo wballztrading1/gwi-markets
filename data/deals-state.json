@@ -1,5 +1,19 @@
 {
  "items": {
+  "26955968": {
+   "price": 249.99,
+   "listed": 249.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     249.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
   "28442565": {
    "price": 104.99,
    "listed": 104.99,
@@ -157,6 +171,20 @@
     ]
    ],
    "first": "2026-10-26"
+  },
+  "36393922": {
+   "price": 59.99,
+   "listed": 59.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     59.99
+    ]
+   ],
+   "first": "2026-12-02"
   },
   "42519408": {
    "price": 699,
@@ -351,7 +379,7 @@
   "43274260": {
    "price": 267.12,
    "listed": 267.12,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -360,7 +388,7 @@
   "44222754": {
    "price": 328.99,
    "listed": 328.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -473,7 +501,7 @@
   "57690208": {
    "price": 39.99,
    "listed": 39.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -565,6 +593,20 @@
     ]
    ],
    "first": "2026-11-25"
+  },
+  "64063534": {
+   "price": 19.99,
+   "listed": 19.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     19.99
+    ]
+   ],
+   "first": "2026-12-02"
   },
   "72120349": {
    "price": 99,
@@ -755,7 +797,7 @@
   "80285409": {
    "price": 199.99,
    "listed": 199.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -791,7 +833,7 @@
   "89253005": {
    "price": 146.7,
    "listed": 146.7,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -1313,7 +1355,7 @@
   "a8e8dbdd": {
    "price": 79.99,
    "listed": 79.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -1503,7 +1545,7 @@
   "45d7ecb3": {
    "price": 234.99,
    "listed": 234.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -1702,7 +1744,7 @@
   "7af98d12": {
    "price": 139.99,
    "listed": 139.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -2196,7 +2238,7 @@
   "91a54642": {
    "price": 193.87,
    "listed": 193.87,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -2205,7 +2247,7 @@
   "9897d432": {
    "price": 192.23,
    "listed": 192.23,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -2214,7 +2256,7 @@
   "77bb9adc": {
    "price": 100.85,
    "listed": 100.85,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -2223,7 +2265,7 @@
   "e2210f3f": {
    "price": 116.91,
    "listed": 116.91,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -2802,7 +2844,7 @@
   "1e6f1587": {
    "price": 79.99,
    "listed": 79.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -3182,7 +3224,7 @@
   "24816ee9": {
    "price": 299,
    "listed": 299,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -3761,7 +3803,7 @@
   "dd1b19ee": {
    "price": 210.39,
    "listed": 210.39,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -3770,7 +3812,7 @@
   "5d69b8e5": {
    "price": 188.88,
    "listed": 188.88,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -6374,7 +6416,7 @@
   "0db927f7": {
    "price": 449,
    "listed": 449,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -6754,7 +6796,7 @@
   "9a546e15": {
    "price": 320.44,
    "listed": 320.44,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -6963,7 +7005,7 @@
   "8628a728": {
    "price": 32.97,
    "listed": 32.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -6972,7 +7014,7 @@
   "2677e5a2": {
    "price": 99.99,
    "listed": 99.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -7162,7 +7204,7 @@
   "7c87c38d": {
    "price": 19.99,
    "listed": 19.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -7542,7 +7584,7 @@
   "95d791f0": {
    "price": 76.94,
    "listed": 76.94,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -7741,7 +7783,7 @@
   "ec86f707": {
    "price": 48.97,
    "listed": 48.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -7750,7 +7792,7 @@
   "aa89e7bf": {
    "price": 52.97,
    "listed": 52.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -7759,7 +7801,7 @@
   "4e9b7492": {
    "price": 149.99,
    "listed": 149.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -7949,7 +7991,7 @@
   "b28f0258": {
    "price": 59.99,
    "listed": 59.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -8329,7 +8371,7 @@
   "88c1cacb": {
    "price": 42.97,
    "listed": 42.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -9631,7 +9673,7 @@
   "f91dca74": {
    "price": 20,
    "listed": 20,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -9830,7 +9872,7 @@
   "c3ed1f63": {
    "price": 149.99,
    "listed": 149.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -10020,7 +10062,7 @@
   "eeda7b8d": {
    "price": 89.99,
    "listed": 89.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -10704,7 +10746,7 @@
   "0decebab": {
    "price": 999,
    "listed": 999,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -11088,7 +11130,7 @@
   "77c3dc6f": {
    "price": 74.25,
    "listed": 74.25,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -11105,7 +11147,7 @@
   "d49ed639": {
    "price": 399.99,
    "listed": 399.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -11844,7 +11886,7 @@
   "fa75f7d0": {
    "price": 29.99,
    "listed": 29.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -12212,7 +12254,7 @@
   "ff5e322a": {
    "price": 219.99,
    "listed": 219.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -12774,7 +12816,7 @@
   "9717a5cb": {
    "price": 769.99,
    "listed": 769.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -13522,7 +13564,7 @@
   "e7853c08": {
    "price": 199.99,
    "listed": 199.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -15624,7 +15666,7 @@
   "da7adfec": {
    "price": 149.98,
    "listed": 149.98,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -16203,7 +16245,7 @@
   "f371426b": {
    "price": 99.99,
    "listed": 99.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -16759,7 +16801,7 @@
   "8f059897": {
    "price": 37.5,
    "listed": 37.5,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -16785,7 +16827,7 @@
   "ee9d863c": {
    "price": 29.5,
    "listed": 29.5,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -16807,7 +16849,7 @@
   "a7c45cd9": {
    "price": 38,
    "listed": 38,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -17023,7 +17065,7 @@
   "112be177": {
    "price": 39.38,
    "listed": 39.38,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -17998,7 +18040,7 @@
   "39cb0b70": {
    "price": 219.99,
    "listed": 219.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -18216,7 +18258,7 @@
   "932f100a": {
    "price": 149.95,
    "listed": 149.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -18225,7 +18267,7 @@
   "e36fbf8f": {
    "price": 129.95,
    "listed": 129.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -19932,7 +19974,7 @@
   "9841e61b": {
    "price": 30,
    "listed": 30,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -20938,7 +20980,7 @@
   "bd0b5e1d": {
    "price": 49.99,
    "listed": 49.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -21128,7 +21170,7 @@
   "5f153411": {
    "price": 169.99,
    "listed": 169.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -21318,7 +21360,7 @@
   "425afecf": {
    "price": 149.99,
    "listed": 149.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -22412,7 +22454,7 @@
   "4a3044f7": {
    "price": 39,
    "listed": 39,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -22438,7 +22480,7 @@
   "eb166338": {
    "price": 32,
    "listed": 32,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -23031,7 +23073,7 @@
   "6dc671c8": {
    "price": 111.99,
    "listed": 111.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -23407,7 +23449,7 @@
   "e8c082fd": {
    "price": 299.99,
    "listed": 299.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -23416,7 +23458,7 @@
   "242e5ebe": {
    "price": 399.99,
    "listed": 399.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -23425,7 +23467,7 @@
   "99e67f52": {
    "price": 449.99,
    "listed": 449.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -23434,7 +23476,7 @@
   "a8e8f659": {
    "price": 249.98,
    "listed": 249.98,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -23443,7 +23485,7 @@
   "fd25cb93": {
    "price": 649.99,
    "listed": 649.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -23452,7 +23494,7 @@
   "275846ec": {
    "price": 920,
    "listed": 920,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -23828,7 +23870,7 @@
   "3846d30f": {
    "price": 119.99,
    "listed": 119.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -24584,7 +24626,7 @@
   "98b5f2ae": {
    "price": 69,
    "listed": 69,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -27715,7 +27757,7 @@
   "515da958": {
    "price": 25.5,
    "listed": 25.5,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -31242,7 +31284,7 @@
   "b15466a9": {
    "price": 1695,
    "listed": 1695,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [
@@ -31424,7 +31466,7 @@
   "0efbebb1": {
    "price": 3999,
    "listed": 3999,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [
@@ -31615,7 +31657,7 @@
   "2338d89f": {
    "price": 119.98,
    "listed": 119.98,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -35225,7 +35267,7 @@
   "ad0a1321": {
    "price": 199.99,
    "listed": 199.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -35395,7 +35437,7 @@
   "bbf63e1b": {
    "price": 99.99,
    "listed": 99.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -35565,7 +35607,7 @@
   "bc4886ac": {
    "price": 79.99,
    "listed": 79.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -38526,7 +38568,7 @@
   "e4f02512": {
    "price": 602.98,
    "listed": 602.98,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -38535,7 +38577,7 @@
   "c3fc9502": {
    "price": 271.01,
    "listed": 271.01,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -38544,7 +38586,7 @@
   "fa5f50a7": {
    "price": 249.14,
    "listed": 249.14,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -38765,9 +38807,9 @@
    "first": "2026-10-23"
   },
   "f25dd0d8": {
-   "price": 24.975,
+   "price": 24.98,
    "listed": 24.98,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -38793,7 +38835,7 @@
   "211315a1": {
    "price": 104.97,
    "listed": 104.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -38815,7 +38857,7 @@
   "ebdd0c7d": {
    "price": 324.95,
    "listed": 324.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -38846,7 +38888,7 @@
   "176561c8": {
    "price": 239.99,
    "listed": 239.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -43502,7 +43544,7 @@
   "29d11745": {
    "price": 99.99,
    "listed": 99.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -43660,7 +43702,7 @@
   "3d66eaac": {
    "price": 39.99,
    "listed": 39.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -43818,7 +43860,7 @@
   "49b69817": {
    "price": 89.99,
    "listed": 89.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -43976,7 +44018,7 @@
   "07752598": {
    "price": 179.99,
    "listed": 179.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -44914,7 +44956,7 @@
   "2ed3e31c": {
    "price": 73.99,
    "listed": 73.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -45624,7 +45666,7 @@
   "890157da": {
    "price": 89.99,
    "listed": 89.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -45766,7 +45808,7 @@
   "2b299fc7": {
    "price": 219.99,
    "listed": 219.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -45908,7 +45950,7 @@
   "6276b93e": {
    "price": 79.99,
    "listed": 79.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -46050,7 +46092,7 @@
   "f4336595": {
    "price": 159.99,
    "listed": 159.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -46192,7 +46234,7 @@
   "35ab5526": {
    "price": 159.99,
    "listed": 159.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -46334,7 +46376,7 @@
   "1112a5c1": {
    "price": 119.99,
    "listed": 119.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -46476,7 +46518,7 @@
   "6bbc40ff": {
    "price": 189.99,
    "listed": 189.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -46618,7 +46660,7 @@
   "a272350b": {
    "price": 49.99,
    "listed": 49.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -46760,7 +46802,7 @@
   "8dfa6ad8": {
    "price": 59.99,
    "listed": 59.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -46902,7 +46944,7 @@
   "7c451cbd": {
    "price": 447,
    "listed": 447,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -47903,9 +47945,9 @@
    "first": "2026-10-30"
   },
   "9d4fce6c": {
-   "price": 69.965,
+   "price": 69.97,
    "listed": 69.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -50138,7 +50180,7 @@
   "270c2b67": {
    "price": 69.97,
    "listed": 69.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -50160,7 +50202,7 @@
   "ce902f78": {
    "price": 441.69,
    "listed": 441.69,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -50169,7 +50211,7 @@
   "b3ffc566": {
    "price": 86.83,
    "listed": 86.83,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -50178,7 +50220,7 @@
   "e3e65000": {
    "price": 115.84,
    "listed": 115.84,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -50187,7 +50229,7 @@
   "6515bfdd": {
    "price": 99.65,
    "listed": 99.65,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -50196,7 +50238,7 @@
   "86adb5f7": {
    "price": 294.48,
    "listed": 294.48,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -50205,7 +50247,7 @@
   "f400ca58": {
    "price": 317.18,
    "listed": 317.18,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -50214,7 +50256,7 @@
   "5941d78f": {
    "price": 227.85,
    "listed": 227.85,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -50223,7 +50265,7 @@
   "3f410a6a": {
    "price": 270.13,
    "listed": 270.13,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -50232,7 +50274,7 @@
   "bf265068": {
    "price": 329.11,
    "listed": 329.11,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -50501,7 +50543,7 @@
   "9e162052": {
    "price": 215.99,
    "listed": 215.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -50519,7 +50561,7 @@
   "2941ad7f": {
    "price": 299,
    "listed": 299,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -50528,7 +50570,7 @@
   "646f9f90": {
    "price": 349.95,
    "listed": 349.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -50657,9 +50699,9 @@
    "first": "2026-11-09"
   },
   "1e39eb51": {
-   "price": 44.9625,
+   "price": 44.96,
    "listed": 44.96,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -50685,7 +50727,7 @@
   "a8b125ee": {
    "price": 89.95,
    "listed": 89.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -50785,7 +50827,7 @@
   "2632a47f": {
    "price": 125.99,
    "listed": 125.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -50981,7 +51023,7 @@
   "3da92ff1": {
    "price": 39.97,
    "listed": 39.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -51005,7 +51047,7 @@
   "9bcd3a12": {
    "price": 447,
    "listed": 447,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -51080,6 +51122,10 @@
     [
      "2026-11-30",
      447
+    ],
+    [
+     "2026-12-02",
+     447
     ]
    ],
    "first": "2026-11-11"
@@ -51087,7 +51133,7 @@
   "9ade0e7a": {
    "price": 339.97,
    "listed": 349.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -51157,6 +51203,10 @@
     ],
     [
      "2026-11-30",
+     339.97
+    ],
+    [
+     "2026-12-02",
      339.97
     ]
    ],
@@ -52185,7 +52235,7 @@
   "41bdb280": {
    "price": 233.76,
    "listed": 233.76,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -52435,9 +52485,9 @@
    "first": "2026-11-13"
   },
   "febbfead": {
-   "price": 74.9625,
+   "price": 74.96,
    "listed": 74.96,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -52463,7 +52513,7 @@
   "8cb32553": {
    "price": 32.47,
    "listed": 32.47,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -52559,7 +52609,7 @@
   "3ca45084": {
    "price": 79.99,
    "listed": 79.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -53673,7 +53723,7 @@
    "first": "2026-11-13"
   },
   "fed43014": {
-   "price": 209.99,
+   "price": 189.99,
    "listed": 189.99,
    "verified": "2026-12-02",
    "inStock": true,
@@ -53749,7 +53799,7 @@
     ],
     [
      "2026-12-02",
-     209.99
+     189.99
     ]
    ],
    "first": "2026-11-13"
@@ -53757,7 +53807,7 @@
   "e26fce01": {
    "price": 223.99,
    "listed": 223.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -53839,7 +53889,7 @@
   "b7daab04": {
    "price": 83.18,
    "listed": 83.18,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -53848,7 +53898,7 @@
   "c00da8e6": {
    "price": 99.75,
    "listed": 99.75,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -53857,7 +53907,7 @@
   "77c6c748": {
    "price": 613.49,
    "listed": 613.49,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -53866,7 +53916,7 @@
   "698602df": {
    "price": 326.99,
    "listed": 326.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -53875,7 +53925,7 @@
   "25e9c759": {
    "price": 294.48,
    "listed": 294.48,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -53884,7 +53934,7 @@
   "c5fe0876": {
    "price": 317.18,
    "listed": 317.18,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -53893,7 +53943,7 @@
   "9f618bd3": {
    "price": 380.23,
    "listed": 380.23,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -53902,7 +53952,7 @@
   "69365b26": {
    "price": 368.11,
    "listed": 368.11,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -53911,7 +53961,7 @@
   "b5f3ce6f": {
    "price": 862.14,
    "listed": 862.14,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -53929,7 +53979,7 @@
   "42e55a4a": {
    "price": 149.99,
    "listed": 149.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -54318,7 +54368,7 @@
   "7e255408": {
    "price": 159.99,
    "listed": 159.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -54392,7 +54442,7 @@
   "88ac7475": {
    "price": 89.99,
    "listed": 89.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -54464,9 +54514,9 @@
    "first": "2026-11-16"
   },
   "477153e1": {
-   "price": 53.97,
-   "listed": 53.97,
-   "verified": "2026-11-30",
+   "price": 58.47,
+   "listed": 58.47,
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -54488,7 +54538,7 @@
   "2fd524c6": {
    "price": 224.97,
    "listed": 224.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -54508,9 +54558,9 @@
    "first": "2026-11-16"
   },
   "455df142": {
-   "price": 74.975,
+   "price": 74.98,
    "listed": 74.98,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -54532,7 +54582,7 @@
   "9a08afc5": {
    "price": 269.97,
    "listed": 269.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -54552,9 +54602,9 @@
    "first": "2026-11-16"
   },
   "c8e410a6": {
-   "price": 74.9625,
+   "price": 74.96,
    "listed": 74.96,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -54574,9 +54624,9 @@
    "first": "2026-11-16"
   },
   "e81bee05": {
-   "price": 149.9625,
+   "price": 149.96,
    "listed": 149.96,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -54596,9 +54646,9 @@
    "first": "2026-11-16"
   },
   "14c1db75": {
-   "price": 172.4625,
+   "price": 172.46,
    "listed": 172.46,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -54842,7 +54892,7 @@
   "a8e3de79": {
    "price": 139.95,
    "listed": 139.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -56722,10 +56772,6 @@
     [
      "2026-11-30",
      229.99
-    ],
-    [
-     "2026-12-02",
-     229.99
     ]
    ],
    "first": "2026-11-18"
@@ -57209,7 +57255,7 @@
   "95a63252": {
    "price": 99.99,
    "listed": 99.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -57341,7 +57387,7 @@
   "9e098ff3": {
    "price": 119.95,
    "listed": 119.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -57614,7 +57660,7 @@
   "135e1048": {
    "price": 149.99,
    "listed": 149.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -57623,7 +57669,7 @@
   "7744ed83": {
    "price": 149.99,
    "listed": 149.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -58155,10 +58201,6 @@
     [
      "2026-11-29",
      27.97
-    ],
-    [
-     "2026-12-02",
-     27.97
     ]
    ],
    "first": "2026-11-20"
@@ -58166,7 +58208,7 @@
   "06ebb67f": {
    "price": 99.99,
    "listed": 99.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -58224,7 +58266,7 @@
   "0daa876e": {
    "price": 89.99,
    "listed": 89.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -58282,7 +58324,7 @@
   "eaead6ae": {
    "price": 49.99,
    "listed": 49.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -58340,7 +58382,7 @@
   "b7f706f6": {
    "price": 29.99,
    "listed": 29.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -58398,7 +58440,7 @@
   "350db8a9": {
    "price": 29.99,
    "listed": 29.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -58456,7 +58498,7 @@
   "f461549b": {
    "price": 39.99,
    "listed": 39.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -58514,7 +58556,7 @@
   "a0d0dd7c": {
    "price": 39.99,
    "listed": 39.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -58572,7 +58614,7 @@
   "4213ff3e": {
    "price": 109.95,
    "listed": 109.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -58581,7 +58623,7 @@
   "02697a16": {
    "price": 109.95,
    "listed": 109.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -58590,7 +58632,7 @@
   "960030f5": {
    "price": 36.66,
    "listed": 36.66,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -59456,7 +59498,7 @@
   "3157f412": {
    "price": 169.95,
    "listed": 169.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -59523,7 +59565,7 @@
   "f20163cd": {
    "price": 44.99,
    "listed": 44.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -59569,7 +59611,7 @@
   "26491de3": {
    "price": 213.26,
    "listed": 213.26,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -59578,7 +59620,7 @@
   "f3c306f8": {
    "price": 252.26,
    "listed": 252.26,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -59587,7 +59629,7 @@
   "aada56ad": {
    "price": 182.71,
    "listed": 182.71,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -59596,7 +59638,7 @@
   "c0411c9b": {
    "price": 145.1,
    "listed": 145.1,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -59605,7 +59647,7 @@
   "8d24e7df": {
    "price": 59.99,
    "listed": 59.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -60210,10 +60252,6 @@
     [
      "2026-11-30",
      76.99
-    ],
-    [
-     "2026-12-02",
-     76.99
     ]
    ],
    "first": "2026-11-23"
@@ -60250,10 +60288,6 @@
     [
      "2026-11-30",
      29.99
-    ],
-    [
-     "2026-12-02",
-     29.99
     ]
    ],
    "first": "2026-11-23"
@@ -60261,7 +60295,7 @@
   "691fe1da": {
    "price": 23.99,
    "listed": 23.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -60282,10 +60316,6 @@
     [
      "2026-11-30",
      17.99
-    ],
-    [
-     "2026-12-02",
-     17.99
     ]
    ],
    "first": "2026-11-23"
@@ -60300,10 +60330,6 @@
     [
      "2026-11-30",
      26.99
-    ],
-    [
-     "2026-12-02",
-     26.99
     ]
    ],
    "first": "2026-11-23"
@@ -60314,12 +60340,7 @@
    "verified": "2026-12-02",
    "inStock": true,
    "why": "",
-   "hist": [
-    [
-     "2026-12-02",
-     33.99
-    ]
-   ],
+   "hist": [],
    "first": "2026-11-23"
   },
   "d316e010": {
@@ -60573,7 +60594,7 @@
   "d7970b2d": {
    "price": 98.52,
    "listed": 98.52,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60591,7 +60612,7 @@
   "1e47691e": {
    "price": 299.99,
    "listed": 299.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60600,7 +60621,7 @@
   "ed879307": {
    "price": 8.97,
    "listed": 8.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60609,7 +60630,7 @@
   "012ddbb2": {
    "price": 8.97,
    "listed": 8.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60618,7 +60639,7 @@
   "3defbc13": {
    "price": 14.97,
    "listed": 14.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60627,7 +60648,7 @@
   "2c22acad": {
    "price": 17.98,
    "listed": 17.98,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60636,7 +60657,7 @@
   "2bb55b16": {
    "price": 22.48,
    "listed": 22.48,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60645,7 +60666,7 @@
   "197cbea3": {
    "price": 74.97,
    "listed": 74.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60654,7 +60675,7 @@
   "b7a572ca": {
    "price": 399.99,
    "listed": 399.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -60792,7 +60813,7 @@
   "8676aa2e": {
    "price": 199.96,
    "listed": 199.96,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60801,7 +60822,7 @@
   "fa1e3554": {
    "price": 251.15,
    "listed": 251.15,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60810,7 +60831,7 @@
   "1bd7bfb9": {
    "price": 208.28,
    "listed": 208.28,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60819,7 +60840,7 @@
   "60b40f91": {
    "price": 213.43,
    "listed": 213.43,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60828,7 +60849,7 @@
   "0becd592": {
    "price": 144.74,
    "listed": 144.74,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60837,7 +60858,7 @@
   "b81ed137": {
    "price": 145.64,
    "listed": 145.64,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60846,7 +60867,7 @@
   "be6dfd7e": {
    "price": 95.86,
    "listed": 95.86,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60855,7 +60876,7 @@
   "d0fb38ed": {
    "price": 101.79,
    "listed": 101.79,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60864,7 +60885,7 @@
   "690f4569": {
    "price": 109.74,
    "listed": 109.74,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60873,7 +60894,7 @@
   "3d6dc2d8": {
    "price": 239.08,
    "listed": 239.08,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60882,7 +60903,7 @@
   "d148bde0": {
    "price": 239.99,
    "listed": 239.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60891,7 +60912,7 @@
   "722e0d2d": {
    "price": 257.39,
    "listed": 257.39,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60900,7 +60921,7 @@
   "26fa2ea7": {
    "price": 192.65,
    "listed": 192.65,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -60909,7 +60930,7 @@
   "f7bf0d32": {
    "price": 34.99,
    "listed": 34.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -60955,7 +60976,7 @@
   "c701aa3f": {
    "price": 29.99,
    "listed": 29.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -61001,7 +61022,7 @@
   "f8d44f66": {
    "price": 29.99,
    "listed": 29.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -61047,7 +61068,7 @@
   "1fcda846": {
    "price": 34.99,
    "listed": 34.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -61093,7 +61114,7 @@
   "cfb5a8d3": {
    "price": 34.99,
    "listed": 34.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -61139,7 +61160,7 @@
   "3b407a17": {
    "price": 39.99,
    "listed": 39.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -61185,7 +61206,7 @@
   "de30f3b9": {
    "price": 29.99,
    "listed": 29.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -61231,7 +61252,7 @@
   "1b11d34b": {
    "price": 19.99,
    "listed": 19.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -61277,7 +61298,7 @@
   "ffc86910": {
    "price": 79.99,
    "listed": 79.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -61323,7 +61344,7 @@
   "f7ec55fc": {
    "price": 79.99,
    "listed": 79.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -61369,7 +61390,7 @@
   "021cec7d": {
    "price": 99.99,
    "listed": 99.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -62007,7 +62028,7 @@
   "0f083a63": {
    "price": 59.99,
    "listed": 59.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -62374,10 +62395,6 @@
     [
      "2026-11-30",
      14.99
-    ],
-    [
-     "2026-12-02",
-     14.99
     ]
    ],
    "first": "2026-11-25"
@@ -62385,7 +62402,7 @@
   "77da7bd6": {
    "price": 29.99,
    "listed": 29.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -62394,7 +62411,7 @@
   "d55424e1": {
    "price": 29.99,
    "listed": 29.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -62522,7 +62539,7 @@
   "1141b112": {
    "price": 99,
    "listed": 99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -62560,7 +62577,7 @@
   "32f25fd9": {
    "price": 116.77,
    "listed": 116.77,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -62569,7 +62586,7 @@
   "fb6cc2eb": {
    "price": 265.99,
    "listed": 265.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -62578,7 +62595,7 @@
   "b7d2eed4": {
    "price": 168.99,
    "listed": 168.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -62587,7 +62604,7 @@
   "29a2e98f": {
    "price": 117.64,
    "listed": 117.64,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -62596,7 +62613,7 @@
   "0abf9b52": {
    "price": 89.14,
    "listed": 89.14,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -62605,7 +62622,7 @@
   "dd0ddff1": {
    "price": 260.2,
    "listed": 260.2,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -62652,7 +62669,7 @@
   "799251dd": {
    "price": 695,
    "listed": 695,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [
@@ -62685,8 +62702,8 @@
   },
   "890192b8": {
    "price": 995,
-   "listed": 1095,
-   "verified": "2026-11-30",
+   "listed": 995,
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [
@@ -62720,7 +62737,7 @@
   "913e86db": {
    "price": 495,
    "listed": 495,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [
@@ -62754,7 +62771,7 @@
   "3565066e": {
    "price": 9999,
    "listed": 9999,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [
@@ -62873,7 +62890,7 @@
   "5c26cbaf": {
    "price": 149.95,
    "listed": 149.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -62882,7 +62899,7 @@
   "0ea7487b": {
    "price": 69.95,
    "listed": 69.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -62891,7 +62908,7 @@
   "3f9ae432": {
    "price": 249.99,
    "listed": 249.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -62900,7 +62917,7 @@
   "176b1b4a": {
    "price": 99.99,
    "listed": 99.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -62909,25 +62926,25 @@
   "ab73b13a": {
    "price": 129.98,
    "listed": 129.98,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [],
    "first": "2026-11-25"
   },
   "d4983cd6": {
-   "price": 214.98,
-   "listed": 214.98,
-   "verified": "2026-11-30",
+   "price": 179.99,
+   "listed": 179.99,
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [],
    "first": "2026-11-25"
   },
   "81b6dd2d": {
-   "price": 214.98,
-   "listed": 214.98,
-   "verified": "2026-11-30",
+   "price": 179.99,
+   "listed": 179.99,
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [],
@@ -62936,7 +62953,7 @@
   "266497cf": {
    "price": 79.98,
    "listed": 79.98,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [],
@@ -62945,7 +62962,7 @@
   "83cbf13a": {
    "price": 79.99,
    "listed": 79.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [],
@@ -62972,7 +62989,7 @@
   "9ad453de": {
    "price": 64.99,
    "listed": 64.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [],
@@ -63095,7 +63112,7 @@
   "a4cb52c8": {
    "price": 288.74,
    "listed": 288.74,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63104,7 +63121,7 @@
   "498ecc63": {
    "price": 313.94,
    "listed": 313.94,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63113,7 +63130,7 @@
   "850912a8": {
    "price": 240.99,
    "listed": 240.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63122,7 +63139,7 @@
   "4fbc9260": {
    "price": 57.82,
    "listed": 57.82,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63131,7 +63148,7 @@
   "32100a58": {
    "price": 152.63,
    "listed": 152.63,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63140,7 +63157,7 @@
   "b6bf99af": {
    "price": 12999,
    "listed": 12999,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "offer ended",
    "hist": [
@@ -63174,7 +63191,7 @@
   "c91492dd": {
    "price": 65.99,
    "listed": 65.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63196,7 +63213,7 @@
   "e824c254": {
    "price": 62.99,
    "listed": 62.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63214,7 +63231,7 @@
   "e1ba6a7d": {
    "price": 44.99,
    "listed": 44.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63232,7 +63249,7 @@
   "b56c8823": {
    "price": 53.99,
    "listed": 53.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63241,7 +63258,7 @@
   "c6bd1a19": {
    "price": 83.99,
    "listed": 83.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63250,7 +63267,7 @@
   "2f43b490": {
    "price": 66.5,
    "listed": 66.5,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63264,7 +63281,7 @@
   "b9eb36ef": {
    "price": 104.99,
    "listed": 104.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63273,7 +63290,7 @@
   "a455fb19": {
    "price": 59.99,
    "listed": 59.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63296,7 +63313,7 @@
   "9a3774a2": {
    "price": 23.99,
    "listed": 23.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63305,7 +63322,7 @@
   "bfc86eb5": {
    "price": 26.99,
    "listed": 26.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63314,7 +63331,7 @@
   "c8ccdb7d": {
    "price": 29.99,
    "listed": 29.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63366,7 +63383,7 @@
   "c76c97a6": {
    "price": 64.95,
    "listed": 64.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63375,7 +63392,7 @@
   "cf7337ee": {
    "price": 69.95,
    "listed": 69.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63384,7 +63401,7 @@
   "5332f056": {
    "price": 64.95,
    "listed": 64.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63393,7 +63410,7 @@
   "d4ed544d": {
    "price": 36.66,
    "listed": 36.66,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63402,7 +63419,7 @@
   "d2cc4fe4": {
    "price": 99.99,
    "listed": 99.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63643,7 +63660,7 @@
   "8a2e50e3": {
    "price": 249,
    "listed": 249,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63662,6 +63679,10 @@
     [
      "2026-11-30",
      249
+    ],
+    [
+     "2026-12-02",
+     249
     ]
    ],
    "first": "2026-11-25"
@@ -63669,7 +63690,7 @@
   "160dbf9c": {
    "price": 199.95,
    "listed": 199.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63691,7 +63712,7 @@
   "4be3886b": {
    "price": 99.97,
    "listed": 99.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63700,7 +63721,7 @@
   "acdfdf99": {
    "price": 129.97,
    "listed": 129.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63714,7 +63735,7 @@
   "b07c42b9": {
    "price": 249.99,
    "listed": 249.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63728,7 +63749,7 @@
   "04f99195": {
    "price": 299.99,
    "listed": 299.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63742,7 +63763,7 @@
   "8851cf8b": {
    "price": 179.99,
    "listed": 179.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63756,7 +63777,7 @@
   "b3ff0f7b": {
    "price": 199.99,
    "listed": 199.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63770,7 +63791,7 @@
   "13aa8f0c": {
    "price": 44.99,
    "listed": 44.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63784,7 +63805,7 @@
   "d00363ec": {
    "price": 59.95,
    "listed": 59.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63798,7 +63819,7 @@
   "eb6db0cb": {
    "price": 59.95,
    "listed": 59.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63812,7 +63833,7 @@
   "20a857d0": {
    "price": 79.95,
    "listed": 79.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -63826,7 +63847,7 @@
   "ba1f8c0c": {
    "price": 19.99,
    "listed": 19.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63835,7 +63856,7 @@
   "835787a5": {
    "price": 19.99,
    "listed": 19.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -63844,7 +63865,7 @@
   "9b38bd1d": {
    "price": 69.99,
    "listed": 69.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -64065,7 +64086,7 @@
   "a8783ae5": {
    "price": 749.99,
    "listed": 749.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -64169,7 +64190,7 @@
    "first": "2026-11-25"
   },
   "c68b2f8d": {
-   "price": 179.99,
+   "price": 169.99,
    "listed": 169.99,
    "verified": "2026-12-02",
    "inStock": true,
@@ -64197,7 +64218,7 @@
     ],
     [
      "2026-12-02",
-     179.99
+     169.99
     ]
    ],
    "first": "2026-11-25"
@@ -64205,7 +64226,7 @@
   "e56d29d9": {
    "price": 199.99,
    "listed": 199.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -64455,7 +64476,7 @@
   "dfd8eff1": {
    "price": 49.99,
    "listed": 49.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -64595,7 +64616,7 @@
    "first": "2026-11-25"
   },
   "4d201f82": {
-   "price": 199.95,
+   "price": 179.95,
    "listed": 199.95,
    "verified": "2026-12-02",
    "inStock": true,
@@ -64627,7 +64648,7 @@
     ],
     [
      "2026-12-02",
-     199.95
+     179.95
     ]
    ],
    "first": "2026-11-25"
@@ -64893,7 +64914,7 @@
   "b4e1b4ef": {
    "price": 99.99,
    "listed": 99.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -65421,7 +65442,7 @@
   "988427c6": {
    "price": 32.99,
    "listed": 32.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -66125,7 +66146,7 @@
   "259e2d34": {
    "price": 34.99,
    "listed": 34.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -66239,7 +66260,7 @@
   "237fba8a": {
    "price": 260.39,
    "listed": 260.39,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66248,7 +66269,7 @@
   "dd790f44": {
    "price": 217.34,
    "listed": 217.34,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66257,7 +66278,7 @@
   "2409d9ee": {
    "price": 388.99,
    "listed": 388.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66266,7 +66287,7 @@
   "66c9da4f": {
    "price": 201.99,
    "listed": 201.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66275,7 +66296,7 @@
   "35ed7927": {
    "price": 233.09,
    "listed": 233.09,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66284,7 +66305,7 @@
   "423a36ce": {
    "price": 266.69,
    "listed": 266.69,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66293,7 +66314,7 @@
   "d1496d67": {
    "price": 253.04,
    "listed": 253.04,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66302,7 +66323,7 @@
   "499f115b": {
    "price": 253.04,
    "listed": 253.04,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66363,7 +66384,7 @@
   "737296a8": {
    "price": 599.99,
    "listed": 599.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -66454,7 +66475,7 @@
   "0935f1da": {
    "price": 179.98,
    "listed": 179.98,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66463,7 +66484,7 @@
   "b44a7818": {
    "price": 139.99,
    "listed": 139.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66472,7 +66493,7 @@
   "483a7f94": {
    "price": 30.73,
    "listed": 30.73,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66481,7 +66502,7 @@
   "e00f9608": {
    "price": 99.99,
    "listed": 99.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66490,7 +66511,7 @@
   "14f8ffed": {
    "price": 36.97,
    "listed": 36.97,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66499,7 +66520,7 @@
   "7d16b915": {
    "price": 79.95,
    "listed": 79.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66538,7 +66559,7 @@
   "a43d228d": {
    "price": 109,
    "listed": 109,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -66628,7 +66649,7 @@
   "c1dd8343": {
    "price": 129.95,
    "listed": 129.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -66646,7 +66667,7 @@
   "ae9e340b": {
    "price": 89.95,
    "listed": 89.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -66655,7 +66676,7 @@
   "cd6c95a5": {
    "price": 419.95,
    "listed": 419.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -66673,7 +66694,7 @@
   "a7719f29": {
    "price": 419.95,
    "listed": 419.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
@@ -66703,7 +66724,7 @@
   "257f277e": {
    "price": 299.99,
    "listed": 299.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -67000,12 +67021,16 @@
   "8fe40dbb": {
    "price": 79,
    "listed": 79,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
     [
      "2026-11-30",
+     79
+    ],
+    [
+     "2026-12-02",
      79
     ]
    ],
@@ -67014,12 +67039,16 @@
   "20c5a99e": {
    "price": 62.99,
    "listed": 62.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [
     [
      "2026-11-30",
+     62.99
+    ],
+    [
+     "2026-12-02",
      62.99
     ]
    ],
@@ -67028,7 +67057,7 @@
   "6b419ddb": {
    "price": 112.99,
    "listed": 112.99,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -67073,7 +67102,7 @@
   "ed172c33": {
    "price": 79.95,
    "listed": 79.95,
-   "verified": "2026-11-30",
+   "verified": "2026-12-02",
    "inStock": true,
    "why": "",
    "hist": [],
@@ -67084,6 +67113,850 @@
    "price": 499,
    "why": "",
    "checked": "2026-11-30"
+  },
+  "f3b1825e": {
+   "price": 269.97,
+   "listed": 269.97,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     269.97
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "f9b561e1": {
+   "price": 169.98,
+   "listed": 169.98,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     169.98
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "6b21fb15": {
+   "price": 189.97,
+   "listed": 189.97,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     189.97
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "07736c84": {
+   "price": 189.97,
+   "listed": 189.97,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     189.97
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "793b3b69": {
+   "price": 399,
+   "listed": 399,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     399
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "00a2b268": {
+   "price": 119.97,
+   "listed": 119.97,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     119.97
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "7832afec": {
+   "price": 119.97,
+   "listed": 119.97,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     119.97
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "51937dc0": {
+   "price": 999.99,
+   "listed": 999.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     999.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "ac97e366": {
+   "price": 962.5,
+   "listed": 962.5,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     962.5
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "e57c82e2": {
+   "price": 149.99,
+   "listed": 149.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     149.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "7ec90d9e": {
+   "price": 399.99,
+   "listed": 399.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     399.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "5cc6604e": {
+   "price": 199.99,
+   "listed": 199.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     199.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "85e739c7": {
+   "price": 249,
+   "listed": 249,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     249
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "8b05134d": {
+   "price": 319.99,
+   "listed": 319.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     319.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "82760a5f": {
+   "price": 249.99,
+   "listed": 249.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     249.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "d7b6a2d4": {
+   "price": 299.99,
+   "listed": 299.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     299.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "5b99ee74": {
+   "price": 199.99,
+   "listed": 199.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     199.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "a4c4ee0e": {
+   "price": 79.99,
+   "listed": 79.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     79.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "11bb62a7": {
+   "price": 39.99,
+   "listed": 39.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     39.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "3ace0fec": {
+   "price": 89.99,
+   "listed": 89.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     89.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "03d30d63": {
+   "price": 59.99,
+   "listed": 59.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     59.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "320aa4b6": {
+   "price": 89.99,
+   "listed": 89.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     89.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "3bdd55c0": {
+   "price": 99.99,
+   "listed": 99.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     99.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "89c4096e": {
+   "price": 89.99,
+   "listed": 89.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     89.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "62b0b58d": {
+   "price": 69.99,
+   "listed": 69.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     69.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "eab0f5e7": {
+   "price": 94.99,
+   "listed": 94.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     94.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "d8ee42ae": {
+   "price": 149.99,
+   "listed": 149.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     149.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "4ab4545c": {
+   "price": 19.99,
+   "listed": 19.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     19.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "5fd170ef": {
+   "price": 19.99,
+   "listed": 19.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     19.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "0d48253a": {
+   "price": 19.99,
+   "listed": 19.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     19.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "e305f467": {
+   "price": 7.69,
+   "listed": 7.69,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     7.69
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "22245d7f": {
+   "price": 129.95,
+   "listed": 129.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "e6c5e800": {
+   "price": 99.95,
+   "listed": 99.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "02017307": {
+   "price": 89.95,
+   "listed": 89.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "58e2c428": {
+   "price": 89.95,
+   "listed": 89.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "dde0f318": {
+   "price": 71.96,
+   "listed": 71.96,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "482b0c83": {
+   "price": 249.95,
+   "listed": 249.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "5c751648": {
+   "price": 223.96,
+   "listed": 223.96,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "0cc665f0": {
+   "price": 329.95,
+   "listed": 329.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "427e8fe4": {
+   "price": 324.95,
+   "listed": 324.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "35c53eaa": {
+   "price": 79.95,
+   "listed": 79.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "da4acaab": {
+   "price": 71.96,
+   "listed": 71.96,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "0ca36a3d": {
+   "price": 59.95,
+   "listed": 59.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "b7b5a80f": {
+   "price": 59.95,
+   "listed": 59.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "8a6705e2": {
+   "price": 199.95,
+   "listed": 199.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "c45c836c": {
+   "price": 19.98,
+   "listed": 19.98,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "106561f0": {
+   "price": 19.98,
+   "listed": 19.98,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "8a2375b8": {
+   "price": 255.99,
+   "listed": 255.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "3ebf374f": {
+   "price": 149.99,
+   "listed": 149.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     149.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "d8b41bd1": {
+   "price": 149.99,
+   "listed": 149.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     149.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "6a1e6063": {
+   "price": 179.99,
+   "listed": 179.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     179.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "a7b4c946": {
+   "price": 99.99,
+   "listed": 99.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     99.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "e8272a84": {
+   "price": 99.99,
+   "listed": 99.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     99.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "3d6627c2": {
+   "price": 447,
+   "listed": 447,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     447
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "a72f613a": {
+   "price": 149.97,
+   "listed": 149.97,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     149.97
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "00431caf": {
+   "price": 219.99,
+   "listed": 229.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     219.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "8411577d": {
+   "price": 49.95,
+   "listed": 49.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "2a3e3f9d": {
+   "price": 49.95,
+   "listed": 49.95,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "87409e36": {
+   "price": 29.99,
+   "listed": 29.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     29.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "28f83b8f": {
+   "price": 249.99,
+   "listed": 249.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [],
+   "first": "2026-12-02"
+  },
+  "9b5cb862": {
+   "price": 69.99,
+   "listed": 69.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     69.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "dadfa20f": {
+   "price": 59.99,
+   "listed": 59.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     59.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "9eceb538": {
+   "price": 14.99,
+   "listed": 14.99,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     14.99
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "d42c8f6d": {
+   "price": 192.5,
+   "listed": 192.5,
+   "verified": "2026-12-02",
+   "inStock": true,
+   "why": "",
+   "hist": [
+    [
+     "2026-12-02",
+     192.5
+    ]
+   ],
+   "first": "2026-12-02"
+  },
+  "rel:sunmountain.com/products/h2no-e-2-5-stand-bag": {
+   "first": "2026-12-02",
+   "price": 350,
+   "why": "",
+   "checked": "2026-12-02"
+  },
+  "rel:skytrakgolf.com/products/stpro": {
+   "first": "2026-12-02",
+   "price": 4995,
+   "why": "",
+   "checked": "2026-12-02"
+  },
+  "rel:sunmountain.com/products/h2no-e-4-5-vlo-stand-bag": {
+   "first": "2026-12-02",
+   "price": 380,
+   "why": "",
+   "checked": "2026-12-02"
+  },
+  "rel:sunmountain.com/products/h2no-c-100-cart-bag": {
+   "first": "2026-12-02",
+   "price": 360,
+   "why": "",
+   "checked": "2026-12-02"
+  },
+  "rel:sunmountain.com/products/h2no-c-130-cart-bag": {
+   "first": "2026-12-02",
+   "price": 400,
+   "why": "",
+   "checked": "2026-12-02"
+  },
+  "rel:footjoy.com/product/004bus": {
+   "first": "2026-12-02",
+   "price": 375,
+   "why": "",
+   "checked": "2026-12-02"
+  },
+  "rel:manorsgolf.com/products/srixon-x-manors-zxi5-27-iron-set": {
+   "first": "2026-12-02",
+   "price": 1953,
+   "why": "",
+   "checked": "2026-12-02"
+  },
+  "rel:us.dunlopsports.com/srixon/limited-edition/srixon-x-manors/srixon-x-manors-z-star-diamond-golf-balls/mzstard3m.html": {
+   "first": "2026-12-02",
+   "price": 59.99,
+   "why": "",
+   "checked": "2026-12-02"
   }
  }
 }

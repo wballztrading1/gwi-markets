@@ -1,39 +1,9 @@
 {
  "checked": "2026-12-02",
- "total": 774,
- "live": 747,
- "updated": 6,
+ "total": 826,
+ "live": 812,
+ "updated": 5,
  "hidden": [
-  {
-   "id": "c3edf9e2",
-   "title": "Callaway Men's Elyte X Driver",
-   "store": "TGW",
-   "why": "page removed"
-  },
-  {
-   "id": "96aaf31e",
-   "title": "Callaway ELYTE Driver",
-   "store": "PGA TOUR Superstore",
-   "why": "sold out"
-  },
-  {
-   "id": "c08419f4",
-   "title": "TaylorMade Qi35 Driver",
-   "store": "Maple Hill Golf",
-   "why": "sold out"
-  },
-  {
-   "id": "6f0ea5a3",
-   "title": "adidas Codechaos 25 Spikeless Golf Shoes - Cloud White/Aurora Ivy/Lime Burst",
-   "store": "Carl's Golfland",
-   "why": "sold out"
-  },
-  {
-   "id": "6560feea",
-   "title": "Callaway Elyte Hybrid",
-   "store": "Carl's Golfland",
-   "why": "sold out"
-  },
   {
    "id": "b15466a9",
    "title": "SkyTrak ST MAX Launch Monitor",
@@ -45,30 +15,6 @@
    "title": "Foresight Sports GC3 Launch Monitor",
    "store": "The Indoor Golf Shop",
    "why": "offer ended"
-  },
-  {
-   "id": "36c489fa",
-   "title": "PUMA Ripguard Golf Vest",
-   "store": "Puma Golf",
-   "why": "sold out"
-  },
-  {
-   "id": "b744496b",
-   "title": "PUMA AP Knit Golf 1/4 Zip",
-   "store": "Puma Golf",
-   "why": "sold out"
-  },
-  {
-   "id": "d4492d30",
-   "title": "Callaway Epic MAX Star Hybrid",
-   "store": "Worldwide Golf Shops",
-   "why": "page removed"
-  },
-  {
-   "id": "e4837a01",
-   "title": "Garmin Approach S12 Golf GPS Watch",
-   "store": "TGW",
-   "why": "sold out"
   },
   {
    "id": "799251dd",
@@ -92,12 +38,6 @@
    "id": "3565066e",
    "title": "Foresight Sports GCQuad Launch Monitor",
    "store": "The Indoor Golf Shop",
-   "why": "offer ended"
-  },
-  {
-   "id": "386feda6",
-   "title": "Wilson Infinite The L Putter",
-   "store": "DICK'S Sporting Goods",
    "why": "offer ended"
   },
   {
@@ -143,37 +83,19 @@
    "why": "offer ended"
   },
   {
-   "id": "e5215098",
-   "title": "Odyssey Square 2 Square Ai-DUAL Jailbird Putter",
-   "store": "Worldwide Golf Shops",
-   "why": "page removed"
-  },
-  {
-   "id": "c7f326e5",
-   "title": "TGW Men's Flat Front Stretch Waist Performance Golf Pants",
-   "store": "TGW",
-   "why": "now only 24% off"
-  },
-  {
-   "id": "6f66e812",
-   "title": "Greg Norman Women's 17\" Belted Golf Skort",
-   "store": "TGW",
-   "why": "page removed"
-  },
-  {
    "id": "90598214",
    "title": "Bridgestone 2024 Tour B XS Golf Ball",
    "store": "TGW",
    "why": "now only 20% off"
   }
  ],
- "unreadable": 190,
- "unclear": 82,
+ "unreadable": 212,
+ "unclear": 74,
  "newGear": {
-  "total": 13,
-  "live": 7,
-  "expired": 6,
+  "total": 15,
+  "live": 15,
+  "expired": 0,
   "hidden": []
  },
- "upcoming": 47
+ "upcoming": 44
 }
