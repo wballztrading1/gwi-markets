@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-02",
  "sources": [
   {
    "name": "Leonard Golf Links",
@@ -86,9 +86,11 @@
   {
    "name": "Cross Timbers Golf Course",
    "url": "https://www.crosstimbersgc.com/events/events-calendar",
-   "methods": [],
-   "found": 0,
-   "kept": 0,
+   "methods": [
+    "event-pages"
+   ],
+   "found": 2,
+   "kept": 2,
    "error": ""
   },
   {
@@ -98,7 +100,7 @@
     "event-pages"
    ],
    "found": 1,
-   "kept": 0,
+   "kept": 1,
    "error": ""
   },
   {
@@ -130,9 +132,11 @@
   {
    "name": "Tenison Park Golf Course",
    "url": "https://www.tenisonpark.com/events/events-calendar",
-   "methods": [],
-   "found": 0,
-   "kept": 0,
+   "methods": [
+    "event-pages"
+   ],
+   "found": 1,
+   "kept": 1,
    "error": ""
   },
   {
@@ -155,9 +159,11 @@
    "name": "Rusted Rail Golf Club",
    "url": "https://rustedrailgolf.com/events/month/",
    "methods": [
-    "structured-data"
+    "events-calendar",
+    "structured-data",
+    "ical"
    ],
-   "found": 11,
+   "found": 56,
    "kept": 0,
    "error": ""
   },
@@ -177,7 +183,7 @@
     "structured-data",
     "ical"
    ],
-   "found": 28,
+   "found": 30,
    "kept": 0,
    "error": ""
   },
@@ -204,10 +210,8 @@
   {
    "name": "Rockwood Park Golf Course",
    "url": "https://www.fortworthgolf.org/events/calendar",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 3,
+   "methods": [],
+   "found": 0,
    "kept": 0,
    "error": ""
   },
@@ -336,15 +340,17 @@
     "structured-data",
     "ical"
    ],
-   "found": 12,
+   "found": 18,
    "kept": 0,
    "error": ""
   },
   {
    "name": "Hawks Creek Golf Club",
    "url": "https://www.hawkscreek.com/calendar",
-   "methods": [],
-   "found": 0,
+   "methods": [
+    "event-pages"
+   ],
+   "found": 1,
    "kept": 0,
    "error": ""
   },
@@ -363,7 +369,7 @@
     "event-pages"
    ],
    "found": 2,
-   "kept": 0,
+   "kept": 2,
    "error": ""
   },
   {

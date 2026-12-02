@@ -350,7 +350,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": true,
    "touched": true
   },
@@ -372,7 +372,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": true,
    "touched": true
   },
@@ -394,7 +394,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": true,
    "touched": true
   },
@@ -460,7 +460,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": true,
    "touched": true
   },
@@ -570,7 +570,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-09",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": true,
    "touched": true
   },
@@ -592,30 +592,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": false
-  },
-  "eee283bdc6": {
-   "id": "eee283bdc6",
-   "title": "Rusted Rail’s Polar Express Craft Extravaganza",
-   "start": "2026-11-28",
-   "end": "",
-   "time": "10:00 AM",
-   "venue": "Rusted Rail Golf",
-   "city": "Celina",
-   "area": "north",
-   "cat": "junior",
-   "desc": "All aboard for the holidays! Join us for a free holiday craft market, open to the whole community. Shop local vendors, enjoy cocktails and a hot chocolate bar, and bring the kids for photos with Santa, Christmas music and children’s activities. Vendors,…",
-   "url": "https://rustedrailgolf.com/event/rusted-rails-polar-express-craft-extravaganza/",
-   "img": "https://rustedrailgolf.com/wp-content/uploads/2026/10/Rusted-Rail-_-2026-Polar-Express-Craft-Extravaganza-_-Campaign-Graphics.png",
-   "source": "Rusted Rail Golf Club",
-   "official": false,
-   "how": "events-calendar",
-   "confirmed": true,
-   "firstSeen": "2026-10-30",
-   "lastSeen": "2026-10-31",
-   "shown": false,
-   "gone": true
   },
   "422c5127cf": {
    "id": "422c5127cf",
@@ -635,7 +613,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": true
   },
   "deaf85f3b5": {
@@ -656,7 +634,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": false
   },
   "9306a4262c": {
@@ -723,7 +701,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-08",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": false
   },
   "d7a2ea54c7": {
@@ -747,7 +725,7 @@
    "lastSeen": "2026-11-28",
    "shown": true,
    "touched": true,
-   "gone": false
+   "gone": true
   },
   "74f4345b3e": {
    "id": "74f4345b3e",
@@ -770,7 +748,7 @@
    "lastSeen": "2026-11-28",
    "shown": true,
    "touched": true,
-   "gone": false
+   "gone": true
   },
   "fee588d488": {
    "id": "fee588d488",
@@ -862,7 +840,7 @@
    "lastSeen": "2026-11-28",
    "shown": true,
    "touched": true,
-   "gone": false
+   "gone": true
   },
   "aedd66858f": {
    "id": "aedd66858f",
@@ -882,7 +860,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": false
   },
   "27bc674c23": {
@@ -903,7 +881,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": true
   },
   "111c77ca48": {
@@ -924,7 +902,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": true,
    "touched": true
   },
@@ -946,8 +924,141 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-11-30",
+   "lastSeen": "2026-12-02",
    "shown": false
+  },
+  "23b72a74b3": {
+   "id": "23b72a74b3",
+   "title": "Ready to Reserve your Spot?",
+   "start": "2026-12-25",
+   "end": "",
+   "time": "",
+   "venue": "Cross Timbers Golf Course",
+   "city": "Azle",
+   "area": "fortworth",
+   "cat": "fun",
+   "desc": "Book Now Book A Tee Time: (817) 444-4940 1181 S. Stewart Street Azle, TX 76020 © 2026 Cross Timbers Golf Course | Contact Us | Site Map | Powered by foreUP Close div > .uk-panel', row:true}\" data-uk-grid-margin > Home Tee Times Passes Food Contact Home Golf…",
+   "url": "https://www.crosstimbersgc.com/events/events-calendar/eventdetail/13/-/christmas-closed",
+   "img": "",
+   "source": "Cross Timbers Golf Course",
+   "official": false,
+   "how": "event-page",
+   "confirmed": true,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02",
+   "shown": false,
+   "imgTried": true
+  },
+  "110488666e": {
+   "id": "110488666e",
+   "title": "Ready to Reserve your Spot?",
+   "start": "2026-12-31",
+   "end": "",
+   "time": "",
+   "venue": "Cross Timbers Golf Course",
+   "city": "Azle",
+   "area": "fortworth",
+   "cat": "fun",
+   "desc": "Book Now Book A Tee Time: (817) 444-4940 1181 S. Stewart Street Azle, TX 76020 © 2026 Cross Timbers Golf Course | Contact Us | Site Map | Powered by foreUP Close div > .uk-panel', row:true}\" data-uk-grid-margin > Home Tee Times Passes Food Contact Home Golf…",
+   "url": "https://www.crosstimbersgc.com/events/events-calendar/eventdetail/355/-/new-year-s-day",
+   "img": "",
+   "source": "Cross Timbers Golf Course",
+   "official": false,
+   "how": "event-page",
+   "confirmed": true,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02",
+   "shown": false,
+   "imgTried": true
+  },
+  "67bc982da1": {
+   "id": "67bc982da1",
+   "title": "Looking to book a tee time?",
+   "start": "2026-12-18",
+   "end": "",
+   "time": "",
+   "venue": "Sky Creek Ranch",
+   "city": "Keller",
+   "area": "mid",
+   "cat": "competition",
+   "desc": "18 hole championship golf course by Robert Trent Jones, Jr. Located just outside of Dallas & Fort Worth Texas, open to the public with fine dining on-site.",
+   "url": "https://www.skycreekranch.com/events/calendar/eventdetail/1038/-/holiday-party",
+   "img": "",
+   "source": "Sky Creek Ranch",
+   "official": false,
+   "how": "event-page",
+   "confirmed": true,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02",
+   "shown": false,
+   "imgTried": true
+  },
+  "8bc5f05bc3": {
+   "id": "8bc5f05bc3",
+   "title": "Ready to Book Your Tee Time?",
+   "start": "2026-12-05",
+   "end": "",
+   "time": "8:00 AM",
+   "venue": "Tenison Park Golf Course",
+   "city": "Dallas",
+   "area": "dallas",
+   "cat": "fun",
+   "desc": "Book Now Book Tee Time: 214.670.1402 3501 Samuell Blvd, Dallas, TX 75223 © 2023 Tenison Park Golf Course | Contact Us | Site Map | Designed and Hosted by 1-2-1 Marketing Close div > .uk-panel', row:true}\" data-uk-grid-margin > Home Tee Times Events Shop…",
+   "url": "https://www.tenisonpark.com/events/events-calendar/eventdetail/471/-/tpgc-holiday-scramble",
+   "img": "",
+   "source": "Tenison Park Golf Course",
+   "official": false,
+   "how": "event-page",
+   "confirmed": true,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02",
+   "shown": false,
+   "gone": true,
+   "imgTried": true
+  },
+  "748cacc6dc": {
+   "id": "748cacc6dc",
+   "title": "Looking to book a tee time?",
+   "start": "2026-12-05",
+   "end": "",
+   "time": "",
+   "venue": "Bridlewood Golf Course",
+   "city": "Flower Mound",
+   "area": "north",
+   "cat": "fun",
+   "desc": "Offering one of the finest public golf courses in the Dallas Metroplex, Bridlewood Golf Club boasts a Private Club experience at a Daily Fee price.",
+   "url": "https://www.bridlewoodgolf.com/events/calendar/eventdetail/1041/-/dinner-with-santa",
+   "img": "",
+   "source": "Bridlewood Golf Course",
+   "official": false,
+   "how": "event-page",
+   "confirmed": true,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02",
+   "shown": false,
+   "imgTried": true
+  },
+  "e238063536": {
+   "id": "e238063536",
+   "title": "Looking to book a tee time?",
+   "start": "2026-12-17",
+   "end": "",
+   "time": "",
+   "venue": "Bridlewood Golf Course",
+   "city": "Flower Mound",
+   "area": "north",
+   "cat": "fun",
+   "desc": "Offering one of the finest public golf courses in the Dallas Metroplex, Bridlewood Golf Club boasts a Private Club experience at a Daily Fee price.",
+   "url": "https://www.bridlewoodgolf.com/events/calendar/eventdetail/1042/-/live-music-night",
+   "img": "",
+   "source": "Bridlewood Golf Course",
+   "official": false,
+   "how": "event-page",
+   "confirmed": true,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-02",
+   "shown": false,
+   "imgTried": true
   }
  },
  "superseded": []
