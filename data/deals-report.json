@@ -1,14 +1,14 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-02",
  "total": 774,
- "live": 758,
- "updated": 4,
+ "live": 747,
+ "updated": 6,
  "hidden": [
   {
    "id": "c3edf9e2",
    "title": "Callaway Men's Elyte X Driver",
    "store": "TGW",
-   "why": "sold out"
+   "why": "page removed"
   },
   {
    "id": "96aaf31e",
@@ -17,22 +17,82 @@
    "why": "sold out"
   },
   {
-   "id": "98656ddc",
-   "title": "Callaway 2023 Chrome Soft X White and Triple Track Mixed Golf Balls",
-   "store": "Golf Discount",
+   "id": "c08419f4",
+   "title": "TaylorMade Qi35 Driver",
+   "store": "Maple Hill Golf",
    "why": "sold out"
   },
   {
-   "id": "4fb635a7",
-   "title": "Callaway 2023 Chrome Soft X LS White and Triple Track Mixed Golf Balls",
-   "store": "Golf Discount",
+   "id": "6f0ea5a3",
+   "title": "adidas Codechaos 25 Spikeless Golf Shoes - Cloud White/Aurora Ivy/Lime Burst",
+   "store": "Carl's Golfland",
    "why": "sold out"
+  },
+  {
+   "id": "6560feea",
+   "title": "Callaway Elyte Hybrid",
+   "store": "Carl's Golfland",
+   "why": "sold out"
+  },
+  {
+   "id": "b15466a9",
+   "title": "SkyTrak ST MAX Launch Monitor",
+   "store": "SkyTrak Golf",
+   "why": "offer ended"
+  },
+  {
+   "id": "0efbebb1",
+   "title": "Foresight Sports GC3 Launch Monitor",
+   "store": "The Indoor Golf Shop",
+   "why": "offer ended"
+  },
+  {
+   "id": "36c489fa",
+   "title": "PUMA Ripguard Golf Vest",
+   "store": "Puma Golf",
+   "why": "sold out"
+  },
+  {
+   "id": "b744496b",
+   "title": "PUMA AP Knit Golf 1/4 Zip",
+   "store": "Puma Golf",
+   "why": "sold out"
+  },
+  {
+   "id": "d4492d30",
+   "title": "Callaway Epic MAX Star Hybrid",
+   "store": "Worldwide Golf Shops",
+   "why": "page removed"
   },
   {
    "id": "e4837a01",
    "title": "Garmin Approach S12 Golf GPS Watch",
    "store": "TGW",
    "why": "sold out"
+  },
+  {
+   "id": "799251dd",
+   "title": "SkyTrak ST Launch Monitor",
+   "store": "SkyTrak Golf",
+   "why": "offer ended"
+  },
+  {
+   "id": "890192b8",
+   "title": "SkyTrak ST MAX Launch Monitor - Certified Pre-Owned",
+   "store": "SkyTrak Golf",
+   "why": "offer ended"
+  },
+  {
+   "id": "913e86db",
+   "title": "SkyTrak ST Launch Monitor - Certified Pre-Owned",
+   "store": "SkyTrak Golf",
+   "why": "offer ended"
+  },
+  {
+   "id": "3565066e",
+   "title": "Foresight Sports GCQuad Launch Monitor",
+   "store": "The Indoor Golf Shop",
+   "why": "offer ended"
   },
   {
    "id": "386feda6",
@@ -71,10 +131,22 @@
    "why": "offer ended"
   },
   {
-   "id": "bf3a929e",
-   "title": "Callaway Elyte X Fairway Wood",
-   "store": "Golf Discount",
-   "why": "sold out"
+   "id": "9ad453de",
+   "title": "Callaway Men's Pacific XT Golf Shoes",
+   "store": "Golf Galaxy",
+   "why": "offer ended"
+  },
+  {
+   "id": "b6bf99af",
+   "title": "Foresight Sports QuadMAX Launch Monitor",
+   "store": "The Indoor Golf Shop",
+   "why": "offer ended"
+  },
+  {
+   "id": "e5215098",
+   "title": "Odyssey Square 2 Square Ai-DUAL Jailbird Putter",
+   "store": "Worldwide Golf Shops",
+   "why": "page removed"
   },
   {
    "id": "c7f326e5",
@@ -89,24 +161,18 @@
    "why": "page removed"
   },
   {
-   "id": "ae9e340b",
-   "title": "Pinemeadow Excel EGI Hybrids",
-   "store": "Pinemeadow Golf",
-   "why": "sold out"
-  },
-  {
    "id": "90598214",
    "title": "Bridgestone 2024 Tour B XS Golf Ball",
    "store": "TGW",
    "why": "now only 20% off"
   }
  ],
- "unreadable": 155,
- "unclear": 72,
+ "unreadable": 190,
+ "unclear": 82,
  "newGear": {
   "total": 13,
-  "live": 11,
-  "expired": 2,
+  "live": 7,
+  "expired": 6,
   "hidden": []
  },
  "upcoming": 47
