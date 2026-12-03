@@ -704,29 +704,6 @@
    "lastSeen": "2026-12-02",
    "shown": false
   },
-  "d7a2ea54c7": {
-   "id": "d7a2ea54c7",
-   "title": "Drive for Heroes Charity Golf Tournament | Benefiting Boot Campaign",
-   "start": "2026-11-30",
-   "end": "",
-   "time": "",
-   "venue": "Brookhaven Country Club, Golfing Green Drive, Farmers Branch, TX, USA",
-   "city": "Farmers Branch",
-   "area": "dallas",
-   "cat": "scramble",
-   "desc": "Tee it up for a great cause! Help us fill the box for Boot Campaign’s Seasons of Service.",
-   "url": "https://www.eventbrite.com/e/drive-for-heroes-charity-golf-tournament-benefiting-boot-campaign-tickets-2004432826542",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197350815%2F1971698124253%2F1%2Foriginal.20261105-152624?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.48&fp-y=0.06&s=99a731974ae93111f9c2da9c6033c167",
-   "source": "Eventbrite (Dallas golf)",
-   "official": false,
-   "how": "structured-data",
-   "confirmed": true,
-   "firstSeen": "2026-11-15",
-   "lastSeen": "2026-11-28",
-   "shown": true,
-   "touched": true,
-   "gone": true
-  },
   "74f4345b3e": {
    "id": "74f4345b3e",
    "title": "The Cigars International Classic & After-Party",
@@ -990,8 +967,9 @@
    "confirmed": true,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02",
-   "shown": false,
-   "imgTried": true
+   "shown": true,
+   "imgTried": true,
+   "touched": true
   },
   "8bc5f05bc3": {
    "id": "8bc5f05bc3",
@@ -1035,8 +1013,9 @@
    "confirmed": true,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02",
-   "shown": false,
-   "imgTried": true
+   "shown": true,
+   "imgTried": true,
+   "touched": true
   },
   "e238063536": {
    "id": "e238063536",
@@ -1057,8 +1036,9 @@
    "confirmed": true,
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-02",
-   "shown": false,
-   "imgTried": true
+   "shown": true,
+   "imgTried": true,
+   "touched": true
   }
  },
  "superseded": []
