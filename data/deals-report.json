@@ -1,9 +1,27 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "total": 826,
- "live": 812,
- "updated": 5,
+ "live": 806,
+ "updated": 22,
  "hidden": [
+  {
+   "id": "208a5427",
+   "title": "Callaway Great Big Bertha 23 Driver",
+   "store": "Global Golf",
+   "why": "offer ended"
+  },
+  {
+   "id": "3c5c119c",
+   "title": "Callaway Great Big Bertha 23 Fairway Wood",
+   "store": "Global Golf",
+   "why": "offer ended"
+  },
+  {
+   "id": "64cd27dc",
+   "title": "Callaway Great Big Bertha 23 Hybrid",
+   "store": "Global Golf",
+   "why": "offer ended"
+  },
   {
    "id": "b15466a9",
    "title": "SkyTrak ST MAX Launch Monitor",
@@ -81,6 +99,24 @@
    "title": "Foresight Sports QuadMAX Launch Monitor",
    "store": "The Indoor Golf Shop",
    "why": "offer ended"
+  },
+  {
+   "id": "b9eb36ef",
+   "title": "PUMA Wind Golf Jacket",
+   "store": "Puma Golf",
+   "why": "sold out"
+  },
+  {
+   "id": "d4ed544d",
+   "title": "Srixon Z-Star Golf Balls",
+   "store": "Rock Bottom Golf",
+   "why": "offer ended"
+  },
+  {
+   "id": "5292fa0d",
+   "title": "FootJoy Women's Links Golf Shoes - Previous Season Style",
+   "store": "TGW",
+   "why": "page removed"
   },
   {
    "id": "90598214",
