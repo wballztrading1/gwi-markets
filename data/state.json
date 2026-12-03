@@ -350,7 +350,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": true,
    "touched": true
   },
@@ -372,7 +372,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": true,
    "touched": true
   },
@@ -394,7 +394,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": true,
    "touched": true
   },
@@ -460,7 +460,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": true,
    "touched": true
   },
@@ -570,7 +570,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-09",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": true,
    "touched": true
   },
@@ -592,7 +592,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": false
   },
   "422c5127cf": {
@@ -613,7 +613,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": true
   },
   "deaf85f3b5": {
@@ -634,7 +634,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": false
   },
   "9306a4262c": {
@@ -702,7 +702,8 @@
    "confirmed": true,
    "firstSeen": "2026-11-08",
    "lastSeen": "2026-12-02",
-   "shown": false
+   "shown": false,
+   "gone": true
   },
   "74f4345b3e": {
    "id": "74f4345b3e",
@@ -837,7 +838,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": false
   },
   "27bc674c23": {
@@ -858,7 +859,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": true
   },
   "111c77ca48": {
@@ -879,7 +880,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": true,
    "touched": true
   },
@@ -901,7 +902,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": false
   },
   "23b72a74b3": {
@@ -922,7 +923,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": false,
    "imgTried": true
   },
@@ -944,7 +945,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": false,
    "imgTried": true
   },
@@ -966,10 +967,10 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": true,
-   "imgTried": true,
-   "touched": true
+   "touched": true,
+   "imgTried": true
   },
   "8bc5f05bc3": {
    "id": "8bc5f05bc3",
@@ -989,7 +990,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": false,
    "gone": true,
    "imgTried": true
@@ -1012,10 +1013,10 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": true,
-   "imgTried": true,
-   "touched": true
+   "touched": true,
+   "imgTried": true
   },
   "e238063536": {
    "id": "e238063536",
@@ -1035,10 +1036,10 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-02",
+   "lastSeen": "2026-12-03",
    "shown": true,
-   "imgTried": true,
-   "touched": true
+   "touched": true,
+   "imgTried": true
   }
  },
  "superseded": []

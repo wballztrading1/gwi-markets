@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-03",
  "sources": [
   {
    "name": "Leonard Golf Links",
@@ -47,7 +47,7 @@
     "structured-data",
     "ical"
    ],
-   "found": 24,
+   "found": 18,
    "kept": 0,
    "error": ""
   },
@@ -284,8 +284,12 @@
   {
    "name": "Country View Golf Club",
    "url": "https://countryviewgolfcourse.com/calendar/",
-   "methods": [],
-   "found": 0,
+   "methods": [
+    "events-calendar",
+    "structured-data",
+    "ical"
+   ],
+   "found": 6,
    "kept": 0,
    "error": ""
   },
@@ -312,7 +316,7 @@
     "events-calendar",
     "ical"
    ],
-   "found": 260,
+   "found": 261,
    "kept": 9,
    "error": ""
   },
