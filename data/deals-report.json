@@ -1,15 +1,9 @@
 {
  "checked": "2026-12-04",
- "total": 852,
+ "total": 850,
  "live": 832,
- "updated": 12,
+ "updated": 1,
  "hidden": [
-  {
-   "id": "5ecf8e34",
-   "title": "NIKE Victory Tour 4 NRG Golf Shoes",
-   "store": "TGW",
-   "why": "page removed"
-  },
   {
    "id": "208a5427",
    "title": "Callaway Great Big Bertha 23 Driver",
@@ -113,24 +107,18 @@
    "why": "now only 20% off"
   },
   {
-   "id": "85e739c7",
-   "title": "Cobra 3D Printed Agera Putter",
-   "store": "TGW",
-   "why": "page removed"
-  },
-  {
    "id": "16e9dc70",
    "title": "Mizuno Pro T3 White Satin Wedge",
    "store": "TGW",
    "why": "sold out"
   }
  ],
- "unreadable": 269,
- "unclear": 71,
+ "unreadable": 242,
+ "unclear": 73,
  "newGear": {
-  "total": 17,
+  "total": 15,
   "live": 15,
-  "expired": 2,
+  "expired": 0,
   "hidden": []
  },
  "upcoming": 46
