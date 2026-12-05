@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "total": 850,
- "live": 828,
- "updated": 6,
+ "live": 826,
+ "updated": 2,
  "hidden": [
   {
    "id": "208a5427",
@@ -33,6 +33,12 @@
    "title": "Foresight Sports GC3 Launch Monitor",
    "store": "The Indoor Golf Shop",
    "why": "offer ended"
+  },
+  {
+   "id": "02a7834b",
+   "title": "Odyssey S2S Tri-Hot Seven Putter",
+   "store": "TGW",
+   "why": "sold out"
   },
   {
    "id": "e81bee05",
@@ -113,10 +119,10 @@
    "why": "offer ended"
   },
   {
-   "id": "ae9e340b",
-   "title": "Pinemeadow Excel EGI Hybrids",
-   "store": "Pinemeadow Golf",
-   "why": "sold out"
+   "id": "259e2d34",
+   "title": "Greg Norman Men's Flat Front Stretch Tech Golf Pants",
+   "store": "TGW",
+   "why": "now only 20% off"
   },
   {
    "id": "90598214",
@@ -125,10 +131,16 @@
    "why": "now only 20% off"
   },
   {
+   "id": "3ace0fec",
+   "title": "FootJoy Women's Premier Series Cypress Golf Shoes - Previous Season Style",
+   "store": "TGW",
+   "why": "page removed"
+  },
+  {
    "id": "0d48253a",
    "title": "PUMA Women's MATTR Floral Sleeveless Golf Polo",
    "store": "TGW",
-   "why": "sold out"
+   "why": "page removed"
   },
   {
    "id": "16e9dc70",
@@ -137,8 +149,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 210,
- "unclear": 80,
+ "unreadable": 318,
+ "unclear": 20,
  "newGear": {
   "total": 15,
   "live": 14,
