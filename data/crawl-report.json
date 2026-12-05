@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "sources": [
   {
    "name": "Leonard Golf Links",
@@ -20,10 +20,14 @@
   {
    "name": "Grapevine Golf Course",
    "url": "https://grapevinegc.com/events/",
-   "methods": [],
-   "found": 0,
+   "methods": [
+    "events-calendar",
+    "structured-data",
+    "ical"
+   ],
+   "found": 12,
    "kept": 0,
-   "error": "TimeoutError"
+   "error": ""
   },
   {
    "name": "Oeste Ranch Golf Course",
@@ -123,7 +127,7 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": "HTTP 403"
+   "error": ""
   },
   {
    "name": "Tenison Park Golf Course",
@@ -303,17 +307,15 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": "HTTP 403"
+   "error": ""
   },
   {
    "name": "The Resort Golf Club",
    "url": "https://www.resortgolfclub.com/event-calendar/",
-   "methods": [
-    "ical"
-   ],
-   "found": 203,
-   "kept": 9,
-   "error": ""
+   "methods": [],
+   "found": 0,
+   "kept": 0,
+   "error": "TimeoutError"
   },
   {
    "name": "Split Rail Links & Golf Club",
@@ -382,18 +384,22 @@
   {
    "name": "Eventbrite (Dallas golf)",
    "url": "https://www.eventbrite.com/d/tx--dallas/golf--events/",
-   "methods": [],
-   "found": 0,
-   "kept": 0,
-   "error": "HTTP 405"
+   "methods": [
+    "structured-data"
+   ],
+   "found": 10,
+   "kept": 7,
+   "error": ""
   },
   {
    "name": "Eventbrite (Fort Worth golf)",
    "url": "https://www.eventbrite.com/d/tx--fort-worth/golf--events/",
-   "methods": [],
-   "found": 0,
-   "kept": 0,
-   "error": "HTTP 405"
+   "methods": [
+    "structured-data"
+   ],
+   "found": 10,
+   "kept": 2,
+   "error": ""
   },
   {
    "name": "CharityGolfer (Dallas)",
@@ -410,7 +416,7 @@
     "structured-data"
    ],
    "found": 9,
-   "kept": 9,
+   "kept": 8,
    "error": ""
   }
  ]

@@ -353,7 +353,7 @@
    "lastSeen": "2026-12-03",
    "shown": true,
    "touched": true,
-   "gone": true
+   "gone": false
   },
   "9ab3e2c32a": {
    "id": "9ab3e2c32a",
@@ -375,7 +375,8 @@
    "firstSeen": "2026-09-26",
    "lastSeen": "2026-12-04",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "362fd7dcf5": {
    "id": "362fd7dcf5",
@@ -397,7 +398,8 @@
    "firstSeen": "2026-09-26",
    "lastSeen": "2026-12-04",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "e04b069aad": {
    "id": "e04b069aad",
@@ -463,7 +465,8 @@
    "firstSeen": "2026-09-26",
    "lastSeen": "2026-12-04",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "b2296a91a0": {
    "id": "b2296a91a0",
@@ -573,7 +576,8 @@
    "firstSeen": "2026-10-09",
    "lastSeen": "2026-12-04",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "de3efb80a5": {
    "id": "de3efb80a5",
@@ -594,7 +598,8 @@
    "confirmed": true,
    "firstSeen": "2026-10-17",
    "lastSeen": "2026-12-04",
-   "shown": false
+   "shown": false,
+   "gone": false
   },
   "422c5127cf": {
    "id": "422c5127cf",
@@ -614,7 +619,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "shown": true
   },
   "deaf85f3b5": {
@@ -636,7 +641,8 @@
    "confirmed": true,
    "firstSeen": "2026-11-06",
    "lastSeen": "2026-12-04",
-   "shown": false
+   "shown": false,
+   "gone": false
   },
   "9306a4262c": {
    "id": "9306a4262c",
@@ -704,7 +710,7 @@
    "firstSeen": "2026-11-08",
    "lastSeen": "2026-12-02",
    "shown": false,
-   "gone": true
+   "gone": false
   },
   "74f4345b3e": {
    "id": "74f4345b3e",
@@ -718,16 +724,15 @@
    "cat": "scramble",
    "desc": "Monday, June 7, 2027 | 10:00 AM Tee-Off The Lakes at Castle Hills | Lewisville, Texas Great Golf. Premium Cigars. Good Company.",
    "url": "https://www.eventbrite.com/e/the-cigars-international-classic-after-party-tickets-2004390841965",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197288701%2F3004078050767%2F1%2Foriginal.20261104-194719?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=869096b14ecbb0eaba11a240c0840255",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197288701%2F3004078050767%2F1%2Foriginal.20261104-194719?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a69c3890670bf6b9f6f3c6c1e427f600",
    "source": "Eventbrite (Dallas golf)",
    "official": false,
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-15",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-12-05",
    "shown": true,
-   "touched": true,
-   "gone": true
+   "touched": true
   },
   "fee588d488": {
    "id": "fee588d488",
@@ -810,16 +815,15 @@
    "cat": "fun",
    "desc": "New to golf? Learn the basics in a safe, fun, and judgment-free environment. Experienced golfer? Join the kickback and play the sims!",
    "url": "https://www.eventbrite.com/e/fundamentals-indoor-golf-kickback-tickets-2004468040869",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197403555%2F2995444214027%2F1%2Foriginal.20261106-034720?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.481&fp-y=0.362&s=f2aa0348fb287d15543cf5c8ccbf356f",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197403555%2F2995444214027%2F1%2Foriginal.20261106-034720?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.481&fp-y=0.362&s=32ea97e8210db7c52814c363ddc54cd8",
    "source": "Eventbrite (Dallas golf)",
    "official": false,
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-11-28",
+   "lastSeen": "2026-12-05",
    "shown": true,
-   "touched": true,
-   "gone": true
+   "touched": true
   },
   "aedd66858f": {
    "id": "aedd66858f",
@@ -839,7 +843,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "shown": false
   },
   "27bc674c23": {
@@ -860,7 +864,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "shown": true
   },
   "111c77ca48": {
@@ -872,16 +876,16 @@
    "venue": "13900 Dallas Pkwy suite 100",
    "city": "Dallas",
    "area": "dallas",
-   "cat": "fun",
-   "desc": "",
-   "url": "https://allevents.in/dallas/meet-the-pga-pro/100002005469114106",
-   "img": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czQvYmFubmVycy85ZjcyN2MyZTYxYjk1NDllMTQ0M2QzNGY3YzMxZTM1MGYzN2IyYmFkYzEwMDFhYWJhZWFlMDUxMTljOGI0YjNmLXJpbWctdzk0MC1oNDcwLWRjMDgwODA4LWdtaXIuanBnP3Y9MTc5NTcyNDIyNg.avif",
-   "source": "AllEvents (Dallas golf)",
+   "cat": "expo",
+   "desc": "Meet DICK’S House of Sport Dallas’ new PGA pro and learn about beginner lessons, game improvement, club fitting and more.",
+   "url": "https://www.eventbrite.com/e/meet-the-pga-pro-tickets-2005469114106",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198682057%2F2425022450051%2F1%2Foriginal.png?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C940%2C470&s=65bac0b777d21826cb9546c232be1ba6",
+   "source": "Eventbrite (Dallas golf)",
    "official": false,
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "shown": true,
    "touched": true
   },
@@ -904,7 +908,8 @@
    "confirmed": true,
    "firstSeen": "2026-11-30",
    "lastSeen": "2026-12-04",
-   "shown": false
+   "shown": false,
+   "gone": false
   },
   "23b72a74b3": {
    "id": "23b72a74b3",
@@ -924,7 +929,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "shown": false,
    "imgTried": true
   },
@@ -946,7 +951,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "shown": false,
    "imgTried": true
   },
@@ -968,7 +973,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "shown": true,
    "touched": true,
    "imgTried": true
@@ -991,7 +996,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "shown": false,
    "gone": true,
    "imgTried": true
@@ -1014,7 +1019,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "shown": true,
    "touched": true,
    "imgTried": true
@@ -1037,7 +1042,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-05",
    "shown": true,
    "touched": true,
    "imgTried": true
@@ -1061,6 +1066,49 @@
    "confirmed": true,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-04",
+   "shown": false,
+   "gone": false
+  },
+  "8f57ba8b22": {
+   "id": "8f57ba8b22",
+   "title": "Topgolf Grand Prairie - New Year’s Eve 2027",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "time": "",
+   "venue": "Topgolf Grand Prairie",
+   "city": "Grand Prairie",
+   "area": "mid",
+   "cat": "fun",
+   "desc": "New year. Same crew. Better plans. Swing into 2027 with 4 hours of Topgolf game play, a chef-curated buffet, a live DJ & more!",
+   "url": "https://www.eventbrite.com/e/topgolf-grand-prairie-new-years-eve-2027-tickets-2005414042385",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198630908%2F838454693163%2F1%2Foriginal.20261124-185807?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bbf6120efae63bd81d5f67eb3e1c1c01",
+   "source": "Eventbrite (Dallas golf)",
+   "official": false,
+   "how": "structured-data",
+   "confirmed": true,
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "shown": false
+  },
+  "0ff6c01df3": {
+   "id": "0ff6c01df3",
+   "title": "Toys For Kids Golf Tournment",
+   "start": "2026-12-21",
+   "end": "",
+   "time": "",
+   "venue": "Brookhaven Country Club, Golfing Green Drive, Farmers Branch, TX, USA",
+   "city": "Farmers Branch",
+   "area": "dallas",
+   "cat": "junior",
+   "desc": "Benefiting the Carrolton Police Association",
+   "url": "https://www.eventbrite.com/e/toys-for-kids-golf-tournment-tickets-2005726502963",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199022741%2F1971698124253%2F1%2Foriginal.20261201-222835?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C23%2C1536%2C768&s=0dcc89a0c241699bea38c7294ab22b06",
+   "source": "Eventbrite (Dallas golf)",
+   "official": false,
+   "how": "structured-data",
+   "confirmed": true,
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
    "shown": false
   }
  },
