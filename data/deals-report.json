@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-05",
+ "checked": "2026-12-06",
  "total": 850,
- "live": 826,
- "updated": 2,
+ "live": 825,
+ "updated": 1,
  "hidden": [
   {
    "id": "208a5427",
@@ -125,6 +125,12 @@
    "why": "now only 20% off"
   },
   {
+   "id": "ae9e340b",
+   "title": "Pinemeadow Excel EGI Hybrids",
+   "store": "Pinemeadow Golf",
+   "why": "sold out"
+  },
+  {
    "id": "90598214",
    "title": "Bridgestone 2024 Tour B XS Golf Ball",
    "store": "TGW",
@@ -149,8 +155,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 318,
- "unclear": 20,
+ "unreadable": 279,
+ "unclear": 21,
  "newGear": {
   "total": 15,
   "live": 14,
