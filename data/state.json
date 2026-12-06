@@ -620,7 +620,8 @@
    "confirmed": true,
    "firstSeen": "2026-11-02",
    "lastSeen": "2026-12-05",
-   "shown": true
+   "shown": true,
+   "gone": true
   },
   "deaf85f3b5": {
    "id": "deaf85f3b5",
@@ -710,7 +711,7 @@
    "firstSeen": "2026-11-08",
    "lastSeen": "2026-12-02",
    "shown": false,
-   "gone": false
+   "gone": true
   },
   "74f4345b3e": {
    "id": "74f4345b3e",
@@ -732,7 +733,8 @@
    "firstSeen": "2026-11-15",
    "lastSeen": "2026-12-05",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "fee588d488": {
    "id": "fee588d488",
@@ -823,7 +825,8 @@
    "firstSeen": "2026-11-19",
    "lastSeen": "2026-12-05",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "aedd66858f": {
    "id": "aedd66858f",
@@ -843,7 +846,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "shown": false
   },
   "27bc674c23": {
@@ -864,7 +867,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "shown": true
   },
   "111c77ca48": {
@@ -887,7 +890,8 @@
    "firstSeen": "2026-11-27",
    "lastSeen": "2026-12-05",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "59bbcf7f2d": {
    "id": "59bbcf7f2d",
@@ -929,7 +933,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "shown": false,
    "imgTried": true
   },
@@ -951,7 +955,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "shown": false,
    "imgTried": true
   },
@@ -973,7 +977,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "shown": true,
    "touched": true,
    "imgTried": true
@@ -1022,7 +1026,8 @@
    "lastSeen": "2026-12-05",
    "shown": true,
    "touched": true,
-   "imgTried": true
+   "imgTried": true,
+   "gone": true
   },
   "e238063536": {
    "id": "e238063536",
@@ -1042,7 +1047,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-05",
+   "lastSeen": "2026-12-06",
    "shown": true,
    "touched": true,
    "imgTried": true
@@ -1088,7 +1093,8 @@
    "confirmed": true,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
-   "shown": false
+   "shown": false,
+   "gone": false
   },
   "0ff6c01df3": {
    "id": "0ff6c01df3",
@@ -1109,6 +1115,28 @@
    "confirmed": true,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
+   "shown": false,
+   "gone": false
+  },
+  "2579cb5f22": {
+   "id": "2579cb5f22",
+   "title": "BFTF Dallas Fairways For The Fallen Golf Classic at Cedar Crest",
+   "start": "2027-03-05",
+   "end": "",
+   "time": "",
+   "venue": "Cedar Crest Golf Course",
+   "city": "Dallas",
+   "area": "dallas",
+   "cat": "scramble",
+   "desc": "",
+   "url": "https://allevents.in/dallas/bftf-dallas-fairways-for-the-fallen-golf-classic-at-cedar-crest/200031220721130",
+   "img": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8yNGRmOWY3ZGQ5Y2ZhNmM5YTNkNmJlMmM3NDE0MDhiNTdiMjg1MzUwN2UwY2M0ODllODg0YmU5ZWI3OTYzNzQwLXJpbWctdzEyMDAtaDYyOC1kYzI4MjgwOC1nbWlyP3Y9MTc5NjQ5MDMzMA.avif",
+   "source": "AllEvents (Dallas golf)",
+   "official": false,
+   "how": "structured-data",
+   "confirmed": true,
+   "firstSeen": "2026-12-06",
+   "lastSeen": "2026-12-06",
    "shown": false
   }
  },

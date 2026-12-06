@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05",
+ "checked": "2026-12-06",
  "sources": [
   {
    "name": "Leonard Golf Links",
@@ -20,14 +20,10 @@
   {
    "name": "Grapevine Golf Course",
    "url": "https://grapevinegc.com/events/",
-   "methods": [
-    "events-calendar",
-    "structured-data",
-    "ical"
-   ],
-   "found": 12,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "TimeoutError"
   },
   {
    "name": "Oeste Ranch Golf Course",
@@ -127,7 +123,7 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Tenison Park Golf Course",
@@ -136,7 +132,7 @@
     "event-pages"
    ],
    "found": 1,
-   "kept": 1,
+   "kept": 0,
    "error": ""
   },
   {
@@ -190,11 +186,9 @@
   {
    "name": "Keeton Park Golf Course",
    "url": "https://www.keetonpark.com/event",
-   "methods": [
-    "structured-data"
-   ],
-   "found": 1,
-   "kept": 1,
+   "methods": [],
+   "found": 0,
+   "kept": 0,
    "error": ""
   },
   {
@@ -307,7 +301,7 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "The Resort Golf Club",
@@ -370,7 +364,7 @@
     "event-pages"
    ],
    "found": 2,
-   "kept": 2,
+   "kept": 1,
    "error": ""
   },
   {
@@ -384,22 +378,18 @@
   {
    "name": "Eventbrite (Dallas golf)",
    "url": "https://www.eventbrite.com/d/tx--dallas/golf--events/",
-   "methods": [
-    "structured-data"
-   ],
-   "found": 10,
-   "kept": 7,
-   "error": ""
+   "methods": [],
+   "found": 0,
+   "kept": 0,
+   "error": "HTTP 405"
   },
   {
    "name": "Eventbrite (Fort Worth golf)",
    "url": "https://www.eventbrite.com/d/tx--fort-worth/golf--events/",
-   "methods": [
-    "structured-data"
-   ],
-   "found": 10,
-   "kept": 2,
-   "error": ""
+   "methods": [],
+   "found": 0,
+   "kept": 0,
+   "error": "HTTP 405"
   },
   {
    "name": "CharityGolfer (Dallas)",
@@ -416,7 +406,7 @@
     "structured-data"
    ],
    "found": 9,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   }
  ]
