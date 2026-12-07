@@ -697,7 +697,7 @@
    "cat": "scramble",
    "desc": "Monday, June 7, 2027 | 10:00 AM Tee-Off The Lakes at Castle Hills | Lewisville, Texas Great Golf. Premium Cigars. Good Company.",
    "url": "https://www.eventbrite.com/e/the-cigars-international-classic-after-party-tickets-2004390841965",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197288701%2F3004078050767%2F1%2Foriginal.20261104-194719?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=869096b14ecbb0eaba11a240c0840255",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197288701%2F3004078050767%2F1%2Foriginal.20261104-194719?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a69c3890670bf6b9f6f3c6c1e427f600",
    "source": "Eventbrite (Dallas golf)",
    "official": false,
    "how": "structured-data",
@@ -705,8 +705,7 @@
    "firstSeen": "2026-11-15",
    "lastSeen": "2026-12-07",
    "shown": true,
-   "touched": true,
-   "gone": false
+   "touched": true
   },
   "fee588d488": {
    "id": "fee588d488",
@@ -798,7 +797,7 @@
    "lastSeen": "2026-12-05",
    "shown": true,
    "touched": true,
-   "gone": false
+   "gone": true
   },
   "aedd66858f": {
    "id": "aedd66858f",
@@ -863,7 +862,7 @@
    "lastSeen": "2026-12-05",
    "shown": true,
    "touched": true,
-   "gone": false
+   "gone": true
   },
   "59bbcf7f2d": {
    "id": "59bbcf7f2d",
@@ -1064,7 +1063,7 @@
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
    "shown": true,
-   "gone": false,
+   "gone": true,
    "touched": true
   },
   "0ff6c01df3": {
@@ -1087,8 +1086,7 @@
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-07",
    "shown": true,
-   "touched": true,
-   "gone": false
+   "touched": true
   },
   "2579cb5f22": {
    "id": "2579cb5f22",
@@ -1131,8 +1129,7 @@
    "confirmed": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-07",
-   "shown": false,
-   "gone": false
+   "shown": false
   }
  },
  "superseded": []
