@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-06",
- "total": 850,
- "live": 825,
- "updated": 1,
+ "checked": "2026-12-07",
+ "total": 859,
+ "live": 836,
+ "updated": 15,
  "hidden": [
   {
    "id": "208a5427",
@@ -35,22 +35,22 @@
    "why": "offer ended"
   },
   {
+   "id": "18c12af5",
+   "title": "FootJoy Men's FJ Fuel Golf Shoes - Previous Season Style",
+   "store": "TGW",
+   "why": "sold out"
+  },
+  {
    "id": "02a7834b",
    "title": "Odyssey S2S Tri-Hot Seven Putter",
    "store": "TGW",
    "why": "sold out"
   },
   {
-   "id": "e81bee05",
-   "title": "Pinemeadow Digital Camo 3.0 Stand Bag",
-   "store": "Pinemeadow Golf",
-   "why": "now only 20% off"
-  },
-  {
-   "id": "14c1db75",
-   "title": "Pinemeadow Courier Digital Camo Cart Bag",
-   "store": "Pinemeadow Golf",
-   "why": "now only 20% off"
+   "id": "2a68835e",
+   "title": "TaylorMade Men's Qi10 Tour Rescue Hybrid",
+   "store": "TGW",
+   "why": "page removed"
   },
   {
    "id": "799251dd",
@@ -119,12 +119,6 @@
    "why": "offer ended"
   },
   {
-   "id": "259e2d34",
-   "title": "Greg Norman Men's Flat Front Stretch Tech Golf Pants",
-   "store": "TGW",
-   "why": "now only 20% off"
-  },
-  {
    "id": "ae9e340b",
    "title": "Pinemeadow Excel EGI Hybrids",
    "store": "Pinemeadow Golf",
@@ -137,37 +131,31 @@
    "why": "now only 20% off"
   },
   {
-   "id": "3ace0fec",
-   "title": "FootJoy Women's Premier Series Cypress Golf Shoes - Previous Season Style",
-   "store": "TGW",
-   "why": "page removed"
-  },
-  {
-   "id": "0d48253a",
-   "title": "PUMA Women's MATTR Floral Sleeveless Golf Polo",
-   "store": "TGW",
-   "why": "page removed"
-  },
-  {
    "id": "16e9dc70",
    "title": "Mizuno Pro T3 White Satin Wedge",
    "store": "TGW",
    "why": "sold out"
+  },
+  {
+   "id": "38ae8186",
+   "title": "Rapsodo Mobile Launch Monitor",
+   "store": "Worldwide Golf Shops",
+   "why": "sold out"
   }
  ],
- "unreadable": 279,
- "unclear": 21,
+ "unreadable": 272,
+ "unclear": 18,
  "newGear": {
   "total": 15,
-  "live": 14,
-  "expired": 0,
+  "live": 13,
+  "expired": 1,
   "hidden": [
    {
-    "title": "Sanfirth Batch No. 3 Putter",
-    "store": "Sanfirth Golf",
+    "title": "Srixon x MANORS The Lost Swing Apparel Collection",
+    "store": "Srixon",
     "why": "sold out"
    }
   ]
  },
- "upcoming": 46
+ "upcoming": 51
 }
