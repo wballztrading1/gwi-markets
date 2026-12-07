@@ -468,28 +468,6 @@
    "touched": true,
    "gone": false
   },
-  "b2296a91a0": {
-   "id": "b2296a91a0",
-   "title": "Holiday Party",
-   "start": "2026-12-04",
-   "end": "",
-   "time": "5:00 PM",
-   "venue": "The Resort Golf Club",
-   "city": "Fort Worth",
-   "area": "fortworth",
-   "cat": "fun",
-   "desc": "",
-   "url": "",
-   "img": "",
-   "source": "The Resort Golf Club",
-   "official": true,
-   "how": "ical",
-   "confirmed": true,
-   "firstSeen": "2026-09-26",
-   "lastSeen": "2026-09-26",
-   "shown": true,
-   "gone": true
-  },
   "24f43c9171": {
    "id": "24f43c9171",
    "title": "2027 PGA Championship - Friday Tickets",
@@ -1093,8 +1071,9 @@
    "confirmed": true,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
-   "shown": false,
-   "gone": false
+   "shown": true,
+   "gone": false,
+   "touched": true
   },
   "0ff6c01df3": {
    "id": "0ff6c01df3",
@@ -1115,8 +1094,9 @@
    "confirmed": true,
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
-   "shown": false,
-   "gone": false
+   "shown": true,
+   "gone": false,
+   "touched": true
   },
   "2579cb5f22": {
    "id": "2579cb5f22",
@@ -1137,7 +1117,8 @@
    "confirmed": true,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-06",
-   "shown": false
+   "shown": true,
+   "touched": true
   }
  },
  "superseded": []
