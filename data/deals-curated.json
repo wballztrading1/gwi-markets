@@ -10946,7 +10946,13 @@
    "includes": "",
    "trust": "ok",
    "seen": "direct",
-   "also": [],
+   "also": [
+    {
+     "store": "Worldwide Golf Shops",
+     "price": 199.99,
+     "url": "https://www.worldwidegolfshops.com/rapsodo-mobile-launch-monitor-300000597/p"
+    }
+   ],
    "pct": 50
   },
   {
@@ -19404,7 +19410,13 @@
    "includes": "",
    "trust": "ok",
    "seen": "direct",
-   "also": []
+   "also": [
+    {
+     "store": "Golf Discount",
+     "price": 149.99,
+     "url": "https://www.golfdiscount.com/products/bushnell-ion-elite-gps-watch"
+    }
+   ]
   },
   {
    "store": "TGW",
@@ -20199,7 +20211,13 @@
    "includes": "",
    "trust": "ok",
    "seen": "direct",
-   "also": [],
+   "also": [
+    {
+     "store": "Golf Discount",
+     "price": 999.99,
+     "url": "https://www.golfdiscount.com/products/taylormade-2025-p790-irons"
+    }
+   ],
    "demand": 3,
    "note": "Clearance/on-sale: $999.99 was $1399.99 (29% off); product page confirms $999.99, InStock (3 variants) on Dec 2 curl. 4.9/5 (1033 reviews). Set price; per-iron variant is $171.43 (do not file that). 2 set configs InStock at $999.99.",
    "why": "TaylorMade irons at 29% off list"
@@ -22638,58 +22656,6 @@
    "pct": 55
   },
   {
-   "id": "6c2ba620",
-   "promo": "",
-   "ends": "",
-   "note": "29% off own was; 2025 irons, RH 5-PW steel KBS Tour Lite Stiff. Live-verified Dec 7 (page range $999.99-$1,299.99).",
-   "demand": 3,
-   "value": "",
-   "why": "2025 P790 set at 29% off",
-   "city": "",
-   "includes": "",
-   "trust": "ok",
-   "seen": "direct",
-   "also": [],
-   "store": "Golf Discount",
-   "title": "TaylorMade P790 Irons",
-   "brand": "TaylorMade",
-   "cat": "irons",
-   "group": "irons",
-   "url": "https://www.golfdiscount.com/products/taylormade-2025-p790-irons",
-   "img": "https://cdn.shopify.com/s/files/1/0927/6529/0794/files/taylormade-2025-p790-irons-hero-itempicture_2ddfcc76-7d84-4784-9582-0f1f0ad9c631.jpg?v=1756936682",
-   "price": 999.99,
-   "was": 1399.99,
-   "cond": "new",
-   "condClass": "new",
-   "pct": 29
-  },
-  {
-   "id": "c9275553",
-   "promo": "",
-   "ends": "",
-   "note": "32% off own was; White/Black in stock. Store catalog verified Dec 7.",
-   "demand": 2,
-   "value": "",
-   "why": "Bushnell GPS watch at 32% off",
-   "city": "",
-   "includes": "",
-   "trust": "ok",
-   "seen": "direct",
-   "also": [],
-   "store": "Golf Discount",
-   "title": "Bushnell iON Elite GPS Golf Watch",
-   "brand": "Bushnell",
-   "cat": "gps",
-   "group": "tech",
-   "url": "https://www.golfdiscount.com/products/bushnell-ion-elite-gps-watch",
-   "img": "https://cdn.shopify.com/s/files/1/0927/6529/0794/files/bushnell-ion-elite-white-hero-v2-itempicture.jpg?v=1751703710",
-   "price": 149.99,
-   "was": 219.99,
-   "cond": "new",
-   "condClass": "new",
-   "pct": 32
-  },
-  {
    "id": "1882b71d",
    "promo": "",
    "ends": "",
@@ -22740,32 +22706,6 @@
    "cond": "new",
    "condClass": "new",
    "pct": 25
-  },
-  {
-   "id": "38ae8186",
-   "promo": "",
-   "ends": "",
-   "note": "60% off own was; Launch Monitor Only configuration (bundle $299.99 also shown). Free shipping. Live-verified Dec 7.",
-   "demand": 2,
-   "value": "",
-   "why": "Rapsodo launch monitor at 60% off",
-   "city": "",
-   "includes": "",
-   "trust": "ok",
-   "seen": "direct",
-   "also": [],
-   "store": "Worldwide Golf Shops",
-   "title": "Rapsodo Mobile Launch Monitor",
-   "brand": "Rapsodo",
-   "cat": "launch-monitor",
-   "group": "tech",
-   "url": "https://www.worldwidegolfshops.com/rapsodo-mobile-launch-monitor-300000597/p",
-   "img": "https://worldwidegolf.vtexassets.com/arquivos/ids/12880480/04ec997ee28b8644249fe37ce0abfab154c85bca__300000597_color_na.jpg?v=638979669185730000",
-   "price": 199.99,
-   "was": 499.99,
-   "cond": "new",
-   "condClass": "new",
-   "pct": 60
   },
   {
    "id": "65e07585",
