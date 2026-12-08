@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "total": 856,
- "live": 836,
- "updated": 1,
+ "live": 834,
+ "updated": 3,
  "hidden": [
   {
    "id": "208a5427",
@@ -38,6 +38,12 @@
    "id": "02a7834b",
    "title": "Odyssey S2S Tri-Hot Seven Putter",
    "store": "TGW",
+   "why": "sold out"
+  },
+  {
+   "id": "1ef92b82",
+   "title": "Callaway JAWS Raw Face Chrome Wedge",
+   "store": "Golf Discount",
    "why": "sold out"
   },
   {
@@ -113,10 +119,16 @@
    "why": "offer ended"
   },
   {
+   "id": "10f4d9fc",
+   "title": "adidas Women's Ultimate365 Knit Long Sleeve Golf Shirt",
+   "store": "TGW",
+   "why": "sold out"
+  },
+  {
    "id": "90598214",
    "title": "Bridgestone 2024 Tour B XS Golf Ball",
    "store": "TGW",
-   "why": "sold out"
+   "why": "page removed"
   },
   {
    "id": "16e9dc70",
@@ -126,7 +138,7 @@
   }
  ],
  "unreadable": 329,
- "unclear": 17,
+ "unclear": 15,
  "newGear": {
   "total": 15,
   "live": 13,
