@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-08",
- "total": 856,
- "live": 834,
- "updated": 3,
+ "checked": "2026-12-09",
+ "total": 863,
+ "live": 839,
+ "updated": 21,
  "hidden": [
   {
    "id": "208a5427",
@@ -39,18 +39,6 @@
    "title": "Odyssey S2S Tri-Hot Seven Putter",
    "store": "TGW",
    "why": "sold out"
-  },
-  {
-   "id": "1ef92b82",
-   "title": "Callaway JAWS Raw Face Chrome Wedge",
-   "store": "Golf Discount",
-   "why": "sold out"
-  },
-  {
-   "id": "2a68835e",
-   "title": "TaylorMade Men's Qi10 Tour Rescue Hybrid",
-   "store": "TGW",
-   "why": "page removed"
   },
   {
    "id": "799251dd",
@@ -119,30 +107,54 @@
    "why": "offer ended"
   },
   {
-   "id": "10f4d9fc",
-   "title": "adidas Women's Ultimate365 Knit Long Sleeve Golf Shirt",
-   "store": "TGW",
-   "why": "sold out"
-  },
-  {
-   "id": "90598214",
-   "title": "Bridgestone 2024 Tour B XS Golf Ball",
-   "store": "TGW",
-   "why": "page removed"
-  },
-  {
    "id": "16e9dc70",
    "title": "Mizuno Pro T3 White Satin Wedge",
    "store": "TGW",
    "why": "sold out"
+  },
+  {
+   "id": "d457cdb6",
+   "title": "FootJoy Men's FJ Court Golf Shoe",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "dece3616",
+   "title": "FootJoy Men's Qualifier Golf Shoe",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "dbaa1ceb",
+   "title": "FootJoy Men's Traditions Knit Previous Season Style Golf Shoe",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "b2e4b26e",
+   "title": "Bridgestone Tour B X Golf Balls - 3-Pack",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "09491935",
+   "title": "Bridgestone Tour B-XS Mindset Golf Balls - 3-Pack",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "c96ecc85",
+   "title": "Odyssey Ai-One Milled Seven T Silver Putter",
+   "store": "TGW",
+   "why": "sold out"
   }
  ],
- "unreadable": 329,
- "unclear": 15,
+ "unreadable": 314,
+ "unclear": 18,
  "newGear": {
   "total": 15,
-  "live": 13,
-  "expired": 1,
+  "live": 12,
+  "expired": 2,
   "hidden": [
    {
     "title": "Sanfirth Batch No. 3 Putter",
@@ -151,5 +163,5 @@
    }
   ]
  },
- "upcoming": 51
+ "upcoming": 58
 }
