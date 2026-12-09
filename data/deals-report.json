@@ -1,8 +1,8 @@
 {
  "checked": "2026-12-09",
- "total": 863,
+ "total": 861,
  "live": 839,
- "updated": 21,
+ "updated": 0,
  "hidden": [
   {
    "id": "208a5427",
@@ -131,26 +131,14 @@
    "why": "sold out"
   },
   {
-   "id": "b2e4b26e",
-   "title": "Bridgestone Tour B X Golf Balls - 3-Pack",
-   "store": "Woot!",
-   "why": "sold out"
-  },
-  {
-   "id": "09491935",
-   "title": "Bridgestone Tour B-XS Mindset Golf Balls - 3-Pack",
-   "store": "Woot!",
-   "why": "sold out"
-  },
-  {
    "id": "c96ecc85",
    "title": "Odyssey Ai-One Milled Seven T Silver Putter",
    "store": "TGW",
    "why": "sold out"
   }
  ],
- "unreadable": 314,
- "unclear": 18,
+ "unreadable": 291,
+ "unclear": 17,
  "newGear": {
   "total": 15,
   "live": 12,
