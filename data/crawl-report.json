@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "sources": [
   {
    "name": "Leonard Golf Links",
@@ -25,7 +25,7 @@
     "structured-data",
     "ical"
    ],
-   "found": 18,
+   "found": 19,
    "kept": 0,
    "error": ""
   },
@@ -314,7 +314,7 @@
     "events-calendar",
     "ical"
    ],
-   "found": 259,
+   "found": 260,
    "kept": 8,
    "error": ""
   },
