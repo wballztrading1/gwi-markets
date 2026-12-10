@@ -1,7 +1,7 @@
 {
  "checked": "2026-12-09",
  "total": 861,
- "live": 839,
+ "live": 837,
  "updated": 0,
  "hidden": [
   {
@@ -37,6 +37,12 @@
   {
    "id": "02a7834b",
    "title": "Odyssey S2S Tri-Hot Seven Putter",
+   "store": "TGW",
+   "why": "sold out"
+  },
+  {
+   "id": "7dc95fc7",
+   "title": "Titleist GT1 Driver",
    "store": "TGW",
    "why": "sold out"
   },
@@ -107,6 +113,12 @@
    "why": "offer ended"
   },
   {
+   "id": "f3b1825e",
+   "title": "TaylorMade Men's Qi10 LS Driver",
+   "store": "TGW",
+   "why": "sold out"
+  },
+  {
    "id": "16e9dc70",
    "title": "Mizuno Pro T3 White Satin Wedge",
    "store": "TGW",
@@ -137,8 +149,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 291,
- "unclear": 17,
+ "unreadable": 323,
+ "unclear": 16,
  "newGear": {
   "total": 15,
   "live": 12,
