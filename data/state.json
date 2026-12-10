@@ -373,7 +373,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": true,
    "touched": true
   },
@@ -395,7 +395,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": true,
    "touched": true
   },
@@ -439,7 +439,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": true,
    "touched": true
   },
@@ -527,7 +527,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-09",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": true,
    "touched": true
   },
@@ -549,7 +549,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": false
   },
   "deaf85f3b5": {
@@ -570,7 +570,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": false
   },
   "9306a4262c": {
@@ -617,28 +617,6 @@
    "lastSeen": "2026-11-30",
    "shown": true,
    "imgTried": true,
-   "gone": true
-  },
-  "38f2cf17ce": {
-   "id": "38f2cf17ce",
-   "title": "Bobcats Tour Championship",
-   "start": "2026-12-06",
-   "end": "",
-   "time": "12:30 PM",
-   "venue": "The Resort Golf Club",
-   "city": "Fort Worth",
-   "area": "fortworth",
-   "cat": "competition",
-   "desc": "",
-   "url": "",
-   "img": "",
-   "source": "The Resort Golf Club",
-   "official": false,
-   "how": "ical",
-   "confirmed": true,
-   "firstSeen": "2026-11-08",
-   "lastSeen": "2026-12-02",
-   "shown": false,
    "gone": true
   },
   "74f4345b3e": {
@@ -708,7 +686,7 @@
    "lastSeen": "2026-12-05",
    "shown": true,
    "touched": true,
-   "gone": false
+   "gone": true
   },
   "aedd66858f": {
    "id": "aedd66858f",
@@ -728,7 +706,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": false
   },
   "27bc674c23": {
@@ -749,7 +727,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": true
   },
   "59bbcf7f2d": {
@@ -770,7 +748,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": false
   },
   "23b72a74b3": {
@@ -791,7 +769,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": false,
    "imgTried": true
   },
@@ -813,7 +791,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": false,
    "imgTried": true
   },
@@ -835,7 +813,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": true,
    "touched": true,
    "imgTried": true
@@ -858,7 +836,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": true,
    "touched": true,
    "imgTried": true
@@ -881,7 +859,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": false
   },
   "8f57ba8b22": {
@@ -904,7 +882,7 @@
    "firstSeen": "2026-12-05",
    "lastSeen": "2026-12-05",
    "shown": true,
-   "gone": false,
+   "gone": true,
    "touched": true
   },
   "0ff6c01df3": {
@@ -948,7 +926,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-09",
    "shown": true,
    "touched": true
   },
