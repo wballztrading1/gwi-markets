@@ -1,27 +1,5 @@
 {
  "items": {
-  "665be245f6": {
-   "id": "665be245f6",
-   "title": "Home Plate Supper Club",
-   "start": "2026-12-07",
-   "end": "",
-   "time": "8:00 AM",
-   "venue": "Texas Rangers Golf Club",
-   "city": "Arlington",
-   "area": "mid",
-   "cat": "fun",
-   "desc": "@ Every first Monday of the month, we’re serving up a meal that’ll have you wishing your weekend would end sooner! Enjoy a thoughtfully crafted three-course dinner for just $20/Person. Reservations Required: (817) 575-8299. September Menu (Sept. 7, 2026):…",
-   "url": "https://www.texasrangersgolfclub.com/event/home-plate-supper-club/2026-12-07/",
-   "img": "https://www.texasrangersgolfclub.com/wp-content/uploads/sites/9836/2026/08/685147760_1339344701587345_1483123023202415599_n-1.jpg",
-   "source": "Texas Rangers Golf Club",
-   "official": true,
-   "how": "events-calendar",
-   "confirmed": true,
-   "firstSeen": "2026-09-26",
-   "lastSeen": "2026-09-26",
-   "shown": true,
-   "gone": true
-  },
   "eba63085e7": {
    "id": "eba63085e7",
    "title": "Home Plate Supper Club",
@@ -860,7 +838,8 @@
    "confirmed": true,
    "firstSeen": "2026-12-04",
    "lastSeen": "2026-12-09",
-   "shown": false
+   "shown": true,
+   "touched": true
   },
   "8f57ba8b22": {
    "id": "8f57ba8b22",
@@ -949,8 +928,9 @@
    "confirmed": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-07",
-   "shown": false,
-   "gone": false
+   "shown": true,
+   "gone": false,
+   "touched": true
   },
   "212affd713": {
    "id": "212affd713",
@@ -971,8 +951,9 @@
    "confirmed": true,
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-07",
-   "shown": false,
-   "gone": false
+   "shown": true,
+   "gone": false,
+   "touched": true
   }
  },
  "superseded": []
