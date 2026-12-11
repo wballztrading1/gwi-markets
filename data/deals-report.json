@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "total": 861,
- "live": 837,
- "updated": 0,
+ "live": 836,
+ "updated": 12,
  "hidden": [
   {
    "id": "208a5427",
@@ -33,6 +33,12 @@
    "title": "Foresight Sports GC3 Launch Monitor",
    "store": "The Indoor Golf Shop",
    "why": "offer ended"
+  },
+  {
+   "id": "ad8b7405",
+   "title": "FootJoy Women's Pro SLX Golf Shoes",
+   "store": "TGW",
+   "why": "sold out"
   },
   {
    "id": "02a7834b",
@@ -116,7 +122,7 @@
    "id": "f3b1825e",
    "title": "TaylorMade Men's Qi10 LS Driver",
    "store": "TGW",
-   "why": "sold out"
+   "why": "page removed"
   },
   {
    "id": "16e9dc70",
@@ -149,8 +155,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 323,
- "unclear": 16,
+ "unreadable": 303,
+ "unclear": 15,
  "newGear": {
   "total": 15,
   "live": 12,
