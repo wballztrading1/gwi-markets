@@ -1,8 +1,8 @@
 {
  "checked": "2026-12-11",
- "total": 866,
+ "total": 864,
  "live": 842,
- "updated": 26,
+ "updated": 0,
  "hidden": [
   {
    "id": "208a5427",
@@ -135,22 +135,10 @@
    "title": "Odyssey Ai-One Milled Seven T Silver Putter",
    "store": "TGW",
    "why": "sold out"
-  },
-  {
-   "id": "bb450811",
-   "title": "Izzo Launch Mate Mini Golf Launch Monitor - Gray",
-   "store": "Best Buy",
-   "why": "offer ended"
-  },
-  {
-   "id": "28abfd0e",
-   "title": "Izzo Launch Mate Golf Launch Monitor - Gray",
-   "store": "Best Buy",
-   "why": "offer ended"
   }
  ],
- "unreadable": 324,
- "unclear": 14,
+ "unreadable": 327,
+ "unclear": 13,
  "newGear": {
   "total": 12,
   "live": 9,
