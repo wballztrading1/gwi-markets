@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-10",
- "total": 861,
- "live": 836,
- "updated": 12,
+ "checked": "2026-12-11",
+ "total": 866,
+ "live": 842,
+ "updated": 26,
  "hidden": [
   {
    "id": "208a5427",
@@ -35,22 +35,10 @@
    "why": "offer ended"
   },
   {
-   "id": "ad8b7405",
-   "title": "FootJoy Women's Pro SLX Golf Shoes",
-   "store": "TGW",
-   "why": "sold out"
-  },
-  {
    "id": "02a7834b",
    "title": "Odyssey S2S Tri-Hot Seven Putter",
    "store": "TGW",
-   "why": "sold out"
-  },
-  {
-   "id": "7dc95fc7",
-   "title": "Titleist GT1 Driver",
-   "store": "TGW",
-   "why": "sold out"
+   "why": "page removed"
   },
   {
    "id": "799251dd",
@@ -119,12 +107,6 @@
    "why": "offer ended"
   },
   {
-   "id": "f3b1825e",
-   "title": "TaylorMade Men's Qi10 LS Driver",
-   "store": "TGW",
-   "why": "page removed"
-  },
-  {
    "id": "16e9dc70",
    "title": "Mizuno Pro T3 White Satin Wedge",
    "store": "TGW",
@@ -153,13 +135,25 @@
    "title": "Odyssey Ai-One Milled Seven T Silver Putter",
    "store": "TGW",
    "why": "sold out"
+  },
+  {
+   "id": "bb450811",
+   "title": "Izzo Launch Mate Mini Golf Launch Monitor - Gray",
+   "store": "Best Buy",
+   "why": "offer ended"
+  },
+  {
+   "id": "28abfd0e",
+   "title": "Izzo Launch Mate Golf Launch Monitor - Gray",
+   "store": "Best Buy",
+   "why": "offer ended"
   }
  ],
- "unreadable": 303,
- "unclear": 15,
+ "unreadable": 324,
+ "unclear": 14,
  "newGear": {
-  "total": 15,
-  "live": 12,
+  "total": 12,
+  "live": 9,
   "expired": 2,
   "hidden": [
    {
