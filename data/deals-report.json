@@ -1,8 +1,8 @@
 {
  "checked": "2026-12-11",
  "total": 864,
- "live": 842,
- "updated": 0,
+ "live": 840,
+ "updated": 2,
  "hidden": [
   {
    "id": "208a5427",
@@ -107,6 +107,18 @@
    "why": "offer ended"
   },
   {
+   "id": "3d6c503f",
+   "title": "adidas Women's Ultimate365 Quilted Golf Jacket",
+   "store": "TGW",
+   "why": "sold out"
+  },
+  {
+   "id": "7832afec",
+   "title": "PING S159 Midnight Wedge",
+   "store": "TGW",
+   "why": "page removed"
+  },
+  {
    "id": "16e9dc70",
    "title": "Mizuno Pro T3 White Satin Wedge",
    "store": "TGW",
@@ -137,8 +149,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 327,
- "unclear": 13,
+ "unreadable": 301,
+ "unclear": 16,
  "newGear": {
   "total": 12,
   "live": 9,
