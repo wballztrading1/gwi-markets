@@ -351,7 +351,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": true,
    "touched": true
   },
@@ -373,7 +373,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": true,
    "touched": true
   },
@@ -417,7 +417,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": true,
    "touched": true
   },
@@ -505,7 +505,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-09",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": true,
    "touched": true
   },
@@ -527,7 +527,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": false
   },
   "deaf85f3b5": {
@@ -548,7 +548,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": false
   },
   "9306a4262c": {
@@ -684,7 +684,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": false
   },
   "27bc674c23": {
@@ -706,7 +706,8 @@
    "confirmed": true,
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-11",
-   "shown": true
+   "shown": true,
+   "gone": true
   },
   "59bbcf7f2d": {
    "id": "59bbcf7f2d",
@@ -726,7 +727,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": false
   },
   "23b72a74b3": {
@@ -747,7 +748,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": false,
    "imgTried": true
   },
@@ -769,7 +770,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": false,
    "imgTried": true
   },
@@ -791,7 +792,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": true,
    "touched": true,
    "imgTried": true
@@ -814,7 +815,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": true,
    "touched": true,
    "imgTried": true
@@ -837,7 +838,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": true,
    "touched": true
   },
@@ -905,7 +906,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": true,
    "touched": true
   },
@@ -975,7 +976,8 @@
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-11",
    "shown": false,
-   "imgTried": true
+   "imgTried": true,
+   "gone": true
   },
   "bfe0ac4890": {
    "id": "bfe0ac4890",
@@ -997,7 +999,8 @@
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-11",
    "shown": false,
-   "imgTried": true
+   "imgTried": true,
+   "gone": true
   },
   "fb1b3b22f7": {
    "id": "fb1b3b22f7",
@@ -1017,8 +1020,74 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
    "shown": false
+  },
+  "76eff6f08c": {
+   "id": "76eff6f08c",
+   "title": "Signature Special: Loaded Baked Potato Soup",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "time": "11:00 PM",
+   "venue": "Rusted Rail Golf",
+   "city": "Celina",
+   "area": "north",
+   "cat": "deal",
+   "desc": "<p>Our Loaded Baked Potato Soup comes topped with cheddar, bacon, green onion and sour cream, and it\\'s our Signature Special through the holidays at Rusted Rail Bar & Grill. Please note we are closed December 24 and 25 for Christmas, and the grill closes at…",
+   "url": "https://rustedrailgolf.com/event/signature-special-loaded-baked-potato-soup/",
+   "img": "https://rustedrailgolf.com/wp-content/uploads/2026/12/Loaded_Baked_Potato_Soup.jpg",
+   "source": "Rusted Rail Golf Club",
+   "official": false,
+   "how": "structured-data",
+   "confirmed": true,
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "shown": false,
+   "imgTried": true
+  },
+  "1500266d03": {
+   "id": "1500266d03",
+   "title": "Signature Special: Loaded Baked Potato Soup",
+   "start": "2027-01-03",
+   "end": "",
+   "time": "",
+   "venue": "Rusted Rail Golf",
+   "city": "Celina",
+   "area": "north",
+   "cat": "deal",
+   "desc": "Our Loaded Baked Potato Soup comes topped with cheddar, bacon, green onion and sour cream, and it’s our Signature Special through the holidays at Rusted Rail Bar & Grill. Please note we are closed December 24 and 25 for Christmas, and the grill closes at…",
+   "url": "https://rustedrailgolf.com/event/signature-special-loaded-baked-potato-soup/",
+   "img": "https://rustedrailgolf.com/wp-content/uploads/2026/12/Loaded_Baked_Potato_Soup.jpg",
+   "source": "Rusted Rail Golf Club",
+   "official": false,
+   "how": "ical",
+   "confirmed": true,
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "shown": false,
+   "imgTried": true
+  },
+  "c4f15d9fc8": {
+   "id": "c4f15d9fc8",
+   "title": "Breakfast with Santa",
+   "start": "2026-12-12",
+   "end": "",
+   "time": "",
+   "venue": "Iron Horse Golf Course",
+   "city": "North Richland Hills",
+   "area": "mid",
+   "cat": "fun",
+   "desc": "[et_pb_section fb_built=”1″ _builder_version=”4.27.5″ _module_preset=”default” collapsed=”off” global_colors_info=”{}”][et_pb_row _builder_version=”4.27.5″ _module_preset=”default” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.27.5″…",
+   "url": "https://ironhorsetx.com/event/breakfast-with-santa/",
+   "img": "",
+   "source": "Iron Horse Golf Course",
+   "official": true,
+   "how": "events-calendar",
+   "confirmed": true,
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "shown": true,
+   "imgTried": true
   }
  },
  "superseded": []
