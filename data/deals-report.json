@@ -1,9 +1,15 @@
 {
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "total": 864,
- "live": 840,
- "updated": 2,
+ "live": 839,
+ "updated": 1,
  "hidden": [
+  {
+   "id": "a4e737f2",
+   "title": "Callaway Paradym Ai Smoke Max Driver 9° Mitsubishi Diamana DF 60 Stiff",
+   "store": "2nd Swing Golf",
+   "why": "sold out"
+  },
   {
    "id": "208a5427",
    "title": "Callaway Great Big Bertha 23 Driver",
@@ -110,7 +116,7 @@
    "id": "3d6c503f",
    "title": "adidas Women's Ultimate365 Quilted Golf Jacket",
    "store": "TGW",
-   "why": "sold out"
+   "why": "page removed"
   },
   {
    "id": "7832afec",
@@ -149,8 +155,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 301,
- "unclear": 16,
+ "unreadable": 316,
+ "unclear": 15,
  "newGear": {
   "total": 12,
   "live": 9,
