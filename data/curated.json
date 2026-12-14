@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "region": "Dallas–Fort Worth",
   "events": [
     {
@@ -33,18 +33,18 @@
       "confirmed": true
     },
     {
-      "id": "jingle-mingle-bridges",
-      "title": "Jingle & Mingle",
-      "start": "2026-12-10",
-      "end": "",
-      "time": "4:30 PM",
-      "venue": "The Bridges Golf Club",
-      "city": "Gunter",
-      "area": "north",
-      "cat": "fun",
-      "desc": "Family holiday evening at The Bridges: photos with Santa, letters to Santa, cookie decorating, a life-size snow globe and a golf cart decorating contest and parade at 6:30 PM, followed by a Christmas movie at 7 PM.",
-      "url": "https://www.bridgestexasgolf.com/event/jingled-mingle/",
-      "img": "",
+      "id": "tee-up-for-toys-arlington-golf",
+      "title": "Tee Up for Toys: Arlington Golf Toy Drive",
+      "start": "2026-12-09",
+      "end": "2026-12-21",
+      "time": "",
+      "venue": "Arlington's four city golf courses",
+      "city": "Arlington",
+      "area": "mid",
+      "cat": "deal",
+      "desc": "Donate a new, unwrapped toy at Tierra Verde, Texas Rangers, Lake Arlington or Meadowbrook Park through Dec 21 and get 15% off green fee and cart. Toys go to Mission Arlington's Christmas Store.",
+      "url": "https://www.arlingtontx.gov/News-Articles/2026/December/Tee-Up-for-Toys-Arlington-Golf%E2%80%99s-Annual-Holiday-Toy-Drive",
+      "img": "https://www.arlingtontx.gov/files/assets/city/v/1/news/2026/december/articles-arlington-golf-toy-drive-2026.jpg?dimension=pageimagefullwidth&w=1140",
       "confirmed": true
     },
     {
@@ -59,36 +59,6 @@
       "cat": "fun",
       "desc": "Free festive movies on the big screen in the PGA District — cozy up on the lawn with a blanket under the stars. District restaurants open before and after each show.",
       "url": "https://www.visitfrisco.com/events/holly-jolly-movie-night/6904",
-      "img": "",
-      "confirmed": true
-    },
-    {
-      "id": "jingle-ball-indian-creek",
-      "title": "Jingle Ball: 1-Person Scramble",
-      "start": "2026-12-11",
-      "end": "",
-      "time": "3:00 PM",
-      "venue": "Indian Creek Golf Club",
-      "city": "Carrollton",
-      "area": "north",
-      "cat": "scramble",
-      "desc": "Shot Makers Series holiday edition: a 1-person scramble with festive contests, Santa's Skins Game, merry mulligans and happy hour prizes. $55 per player covers golf, food and drinks.",
-      "url": "https://www.indiancreekgolfclub.com/",
-      "img": "",
-      "confirmed": true
-    },
-    {
-      "id": "ugly-sweater-scramble-indian-creek",
-      "title": "2026 Ugly Sweater Scramble",
-      "start": "2026-12-12",
-      "end": "",
-      "time": "",
-      "venue": "Indian Creek Golf Club",
-      "city": "Carrollton",
-      "area": "north",
-      "cat": "scramble",
-      "desc": "Holiday 4-person scramble at Indian Creek: $99 per player includes range, golf, lunch and prizes, plus optional skins game, raffle and mulligan ball. Sold out — call the pro shop at 972-466-9850 to join the waitlist; morning tee times may open up.",
-      "url": "https://indiancreekgolfclub.com/",
       "img": "",
       "confirmed": true
     },
@@ -108,79 +78,19 @@
       "confirmed": true
     },
     {
-      "id": "ntpga-aat-nexus-sports-palace-finale",
-      "title": "NTPGA AAT: Nexus Sports Palace Finale",
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "time": "",
-      "venue": "Sherrill Park Golf Course",
-      "city": "Richardson",
-      "area": "north",
-      "cat": "junior",
-      "desc": "Two-day stroke-play finale of the NTPGA All American Tour season; $275 entry, registration closes Dec 7.",
-      "url": "https://roadmap.golf/tournaments/event/aat-the-sports-palace-finale-texas-2026",
-      "img": "",
-      "confirmed": false
-    },
-    {
-      "id": "big-chill-2-person-scramble-squaw-valley",
-      "title": "Big Chill 2-Person Scramble",
-      "start": "2026-12-12",
-      "end": "",
-      "time": "10:00 AM shotgun",
-      "venue": "Squaw Valley Golf Course",
-      "city": "Glen Rose",
-      "area": "fortworth",
-      "cat": "scramble",
-      "desc": "2-person scramble, blind flighted, with holiday cheer: $320 per team with 2 unwrapped toys, or $260 per team with 1 new bicycle. Toys and bikes go to Glen Rose Schools through the Angel Tree Program. First 60 paid teams.",
-      "url": "https://exploreglenrose.com/event/big-chill-2-person-scramble-at-squaw-valley-golf-course/",
-      "img": "https://exploreglenrose.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-103506.png",
-      "confirmed": true
-    },
-    {
-      "id": "atga-end-of-year-scramble",
-      "title": "ATGA End-of-Year Scramble",
-      "start": "2026-12-13",
-      "end": "",
-      "time": "2:00 PM shotgun",
-      "venue": "Indian Creek Golf Club — Lakes Course",
-      "city": "Carrollton",
-      "area": "north",
-      "cat": "scramble",
-      "desc": "ATGA's end-of-year 9-hole, 4-person scramble on the Lakes Course front 9, followed by a celebration party. $55 per player or $200 per foursome; all adults and juniors welcome, and solo players are paired into a team.",
-      "url": "https://operation36golf.com/landing/2850/class/70563",
-      "img": "",
-      "confirmed": true
-    },
-    {
-      "id": "tangle-ridge-holiday-classic-us-am-tour",
-      "title": "Tangle Ridge Holiday Classic (U.S. AM Tour)",
-      "start": "2026-12-13",
-      "end": "",
-      "time": "",
-      "venue": "Tangle Ridge Golf Club",
-      "city": "Grand Prairie",
-      "area": "mid",
-      "cat": "competition",
-      "desc": "U.S. AM Tour DFW amateur tournament at Tangle Ridge Golf Club in Grand Prairie, part of the tour's 2027 DFW season. Play, compete and earn points.",
-      "url": "https://www.facebook.com/reel/1730765451372525/",
-      "img": "",
-      "confirmed": true
-    },
-    {
-      "id": "texas-carson-scholars-charity-golf-tournament",
-      "title": "Texas Carson Scholars Charity Golf Tournament",
+      "id": "frisco-texas-charity-golf-tournament",
+      "title": "Frisco Texas Charity Golf Tournament",
       "start": "2026-12-14",
       "end": "",
-      "time": "11:30 AM",
+      "time": "11:30 AM shotgun",
       "venue": "Stonebriar Country Club",
       "city": "Frisco",
       "area": "north",
       "cat": "scramble",
-      "desc": "Fundraiser for the Carson Scholars Fund with a shotgun start, lunch on the course and a dinner and awards ceremony. CharityGolfer lists entry at $200 per person; register through carsonscholars.org.",
-      "url": "https://charitygolfer.com/api/event/frisco-texas-charity-golf-tournament/pdf",
+      "desc": "Charity tournament at Stonebriar: lunch on the course, dinner and awards at 5:00 PM. $500 per golfer.",
+      "url": "https://scramblehunter.com/event/frisco-texas-charity-golf-tournament/",
       "img": "",
-      "confirmed": true
+      "confirmed": false
     },
     {
       "id": "lone-par-holiday-classic-golf-scramble",
@@ -198,19 +108,19 @@
       "confirmed": false
     },
     {
-      "id": "frisco-texas-charity-golf-tournament",
-      "title": "Frisco Texas Charity Golf Tournament",
+      "id": "texas-carson-scholars-charity-golf-tournament",
+      "title": "Texas Carson Scholars Charity Golf Tournament",
       "start": "2026-12-14",
       "end": "",
-      "time": "11:30 AM shotgun",
+      "time": "11:30 AM",
       "venue": "Stonebriar Country Club",
       "city": "Frisco",
       "area": "north",
       "cat": "scramble",
-      "desc": "Charity tournament at Stonebriar: lunch on the course, dinner and awards at 5:00 PM. $500 per golfer.",
-      "url": "https://scramblehunter.com/event/frisco-texas-charity-golf-tournament/",
+      "desc": "Fundraiser for the Carson Scholars Fund with a shotgun start, lunch on the course and a dinner and awards ceremony. CharityGolfer lists entry at $200 per person; register through carsonscholars.org.",
+      "url": "https://charitygolfer.com/api/event/frisco-texas-charity-golf-tournament/pdf",
       "img": "",
-      "confirmed": false
+      "confirmed": true
     },
     {
       "id": "grinches-off-the-green-fore-the-vibes",
@@ -288,6 +198,21 @@
       "confirmed": true
     },
     {
+      "id": "toys-for-kids-golf-scramble-brookhaven",
+      "title": "Toys for Kids: Golf Scramble",
+      "start": "2026-12-21",
+      "end": "",
+      "time": "9:00 AM shotgun",
+      "venue": "Brookhaven Country Club",
+      "city": "Farmers Branch",
+      "area": "dallas",
+      "cat": "scramble",
+      "desc": "4-person scramble benefiting the Carrollton Police Officers Association — bring an unwrapped toy. $65 per non-member ($240 per team; $45 for Brookhaven members), with a grab-and-go bite before play.",
+      "url": "https://www.branchherald.com/stories/toys-for-kids-golf-scramble,109386",
+      "img": "",
+      "confirmed": true
+    },
+    {
       "id": "new-years-early-eve-at-pga-frisco",
       "title": "New Year's Early Eve at PGA Frisco",
       "start": "2026-12-31",
@@ -299,6 +224,21 @@
       "cat": "fun",
       "desc": "Free family-friendly early New Year's celebration in The PGA District: live party band Extended Play 6:30–8:45 PM followed by a 15-minute fireworks show. Bring a blanket (no lawn chairs; no dogs due to fireworks). The linked listing is for optional premium parking only; the event itself needs no ticket.",
       "url": "https://www.eventbrite.com/e/parking-pass-only-new-years-early-eve-at-pga-frisco-tickets-2003511541955",
+      "img": "",
+      "confirmed": true
+    },
+    {
+      "id": "topgolf-dallas-new-years-eve-2027",
+      "title": "Topgolf Dallas — New Year's Eve 2027",
+      "start": "2026-12-31",
+      "end": "",
+      "time": "9:00 PM–1:00 AM",
+      "venue": "Topgolf Dallas",
+      "city": "Dallas",
+      "area": "dallas",
+      "cat": "fun",
+      "desc": "Ring in 2027 at Topgolf Dallas (8787 Park Lane) with NYE bay packages for up to 6 guests, food, drinks and swag. Listed at $347 per bay.",
+      "url": "https://topgolf.com/us/dallas/",
       "img": "",
       "confirmed": true
     },
@@ -360,6 +300,21 @@
       "desc": "New Year's Day four-person scramble hosted by DLLS Sports. Entry includes breakfast, 18 holes with cart, contests, a gift pack and a buffet lunch.",
       "url": "https://events.humanitix.com/dlls-lone-star-open-scramble-golf-tournament",
       "img": "https://images.humanitix.com/i/0ki681GuQOGMcpNaTaHe@responsive-1600.webp",
+      "confirmed": true
+    },
+    {
+      "id": "1611-golf-winter-scramble-league-2027",
+      "title": "1611 Golf Club Winter Scramble League 2027",
+      "start": "2027-01-04",
+      "end": "2027-02-07",
+      "time": "Weekly rounds Mon–Sun; finals Sun Feb 7",
+      "venue": "1611 Golf Club (Fort Worth, North Richland Hills, Burleson)",
+      "city": "Fort Worth / NRH / Burleson",
+      "area": "multi",
+      "cat": "fun",
+      "desc": "Handicapped 2-person net scramble league on TrackMan sims: 4 weeks of 18-hole rounds (Jan 4–31), then location finals Feb 7. $300 per non-member team plus weekly bay rental ($150 for members); establish a TrackMan handicap before Jan 3.",
+      "url": "https://www.1611golf.com/post/winter-scramble-league-2027",
+      "img": "",
       "confirmed": true
     },
     {
@@ -619,6 +574,21 @@
       "confirmed": true
     },
     {
+      "id": "allen-eagles-golf-tournament-fundraiser",
+      "title": "Allen Eagles Golf Tournament & Fundraiser",
+      "start": "2027-04-02",
+      "end": "",
+      "time": "",
+      "venue": "Heritage Ranch Golf & Country Club",
+      "city": "Fairview",
+      "area": "north",
+      "cat": "scramble",
+      "desc": "Charity tournament benefiting the Allen Eagles Football Program. CharityGolfer lists entry at $180 per person; date to confirm with the organizer.",
+      "url": "https://charitygolfer.com/texas/fairview/course/heritage-ranch-golf-country-club",
+      "img": "",
+      "confirmed": false
+    },
+    {
       "id": "saturdays-at-the-superstore-putt-like-a-pro-ball-fitting",
       "title": "Saturdays at the Superstore: Putt Like a Pro + Ball Fitting",
       "start": "2027-04-03",
@@ -754,6 +724,21 @@
       "confirmed": true
     },
     {
+      "id": "fore-the-kids-charity-golf-tournament",
+      "title": "7th Annual FORE! The Kids Charity Golf Tournament",
+      "start": "2027-04-19",
+      "end": "",
+      "time": "",
+      "venue": "Gentle Creek Country Club",
+      "city": "Prosper",
+      "area": "north",
+      "cat": "scramble",
+      "desc": "Scramble supporting children in foster care through Geary Foster Foundations, with breakfast, on-course games, raffles and an awards lunch. $250 per player or $1,000 per team.",
+      "url": "https://www.gearyfosterfoundations.org/events",
+      "img": "https://images.squarespace-cdn.com/content/v1/69309ba3c14c2042e8bb8d30/ddd4271b-f411-4a04-99ff-34432a7003b0/R6LU7261_Edit.jpg",
+      "confirmed": true
+    },
+    {
       "id": "us-am-tour-tour-18-championship",
       "title": "Tour 18 Championship (U.S. Am Tour)",
       "start": "2027-04-19",
@@ -812,6 +797,21 @@
       "url": "https://bgcgtc.org/events/",
       "img": "",
       "confirmed": true
+    },
+    {
+      "id": "frisco-vfw-fairways-for-freedom-2027",
+      "title": "Frisco VFW \"Fairways for Freedom\" Veterans Charity Golf Classic",
+      "start": "2027-04-26",
+      "end": "",
+      "time": "7:00 AM shotgun",
+      "venue": "Gentle Creek Country Club",
+      "city": "Prosper",
+      "area": "north",
+      "cat": "scramble",
+      "desc": "3rd annual tournament supporting local veterans, at a new location in Prosper. Scramble Hunter lists $200 per golfer; date to confirm with the organizer.",
+      "url": "https://scramblehunter.com/event/2027-frisco-vfw-fairways-for-freedom-veterans-charity-golf-classic/",
+      "img": "",
+      "confirmed": false
     },
     {
       "id": "kipp-golf-classic",
@@ -920,6 +920,21 @@
       "confirmed": true
     },
     {
+      "id": "bright-industries-golf-classic-2027",
+      "title": "60th Bright Industries Golf Classic",
+      "start": "2027-05-03",
+      "end": "",
+      "time": "",
+      "venue": "The Lakes at Castle Hills",
+      "city": "Lewisville",
+      "area": "north",
+      "cat": "scramble",
+      "desc": "Big Brothers Big Sisters four-person scramble supporting children in its Greater Dallas program. The event page heads the 60th edition for May 3, 2027, though its schedule details still show 2026 — confirm before registering.",
+      "url": "http://bbbsirving.ejoinme.org/MyEvents/60thBrightIndustriesGolfClassic/tabid/1613082/Default.aspx",
+      "img": "",
+      "confirmed": false
+    },
+    {
       "id": "us-am-tour-euless-classic",
       "title": "Euless Classic (U.S. Am Tour)",
       "start": "2027-05-03",
@@ -947,6 +962,21 @@
       "desc": "SMU hosts one of six NCAA Division I women's regionals at Trinity Forest. The top teams advance to the NCAA Championship in Carlsbad.",
       "url": "https://virginiasports.com/news/2026/08/26/virginia-announces-2026-27-womens-golf-schedule",
       "img": "",
+      "confirmed": true
+    },
+    {
+      "id": "sams-search-t1d-charity-golf-tournament",
+      "title": "Sam's Search T1D Charity Golf Tournament",
+      "start": "2027-05-10",
+      "end": "",
+      "time": "9:00 AM shotgun",
+      "venue": "Eldorado Country Club",
+      "city": "McKinney",
+      "area": "north",
+      "cat": "scramble",
+      "desc": "Annual 4-person scramble for families living with Type 1 Diabetes — 100% of proceeds go directly to local T1D families. Registration opens Mar 1, 2027.",
+      "url": "https://samssearch.org/events",
+      "img": "https://samssearch.org/airo-assets/images/pages/events/golf-hero",
       "confirmed": true
     },
     {
@@ -996,6 +1026,21 @@
       "featured": true
     },
     {
+      "id": "bobby-bragan-youth-foundation-golf-tournament",
+      "title": "Bobby Bragan Youth Foundation Golf Tournament",
+      "start": "2027-05-17",
+      "end": "",
+      "time": "AM shotgun",
+      "venue": "Waterchase Golf Club",
+      "city": "Fort Worth",
+      "area": "fortworth",
+      "cat": "scramble",
+      "desc": "Swing for scholarships: net proceeds fund $2,500 college scholarships for 8th grade students across DFW. $2,000 per four-person team.",
+      "url": "https://www.bobbybragan.org/golf-tournament",
+      "img": "",
+      "confirmed": true
+    },
+    {
       "id": "us-am-tour-twin-creeks-open",
       "title": "Twin Creeks Open (U.S. Am Tour)",
       "start": "2027-05-22",
@@ -1040,6 +1085,21 @@
       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0t2pJR9BVBPXjJPqwcaoA7T6sAz4SrGyyvzf3whWthQG1BHfQ3pTTnaSya9WemnyFl&id=61588496084994",
       "img": "",
       "confirmed": true
+    },
+    {
+      "id": "metro-relief-charity-golf-classic-2027",
+      "title": "4th Annual Metro Relief Charity Golf Classic",
+      "start": "2027-05-28",
+      "end": "",
+      "time": "",
+      "venue": "Heritage Ranch Golf & Country Club",
+      "city": "Fairview",
+      "area": "north",
+      "cat": "scramble",
+      "desc": "Charity classic benefiting Metro Relief. CharityGolfer lists entry at $180 per person; date to confirm with the organizer.",
+      "url": "https://charitygolfer.com/texas/fairview/course/heritage-ranch-golf-country-club",
+      "img": "",
+      "confirmed": false
     },
     {
       "id": "destination-grapevine-texas-women-s-open-2027",
@@ -1937,6 +1997,21 @@
       "desc": "Inaugural two-man scramble, now targeting spring 2027 in the Dallas area — host course and exact date to be announced. Net scoring with handicaps capped at 20, a 36-team field, post-round lunch and awards. Green and cart fees paid at the course.",
       "url": "https://dallasautumnopen.com/",
       "img": "",
+      "confirmed": false
+    },
+    {
+      "id": "voa-texas-shoot-fore-a-second-chance",
+      "title": "VOA Texas Shoot 'Fore' a Second Chance (11th Annual)",
+      "start": "",
+      "end": "",
+      "time": "",
+      "venue": "TBA (DFW)",
+      "city": "Dallas–Fort Worth",
+      "area": "multi",
+      "cat": "scramble",
+      "desc": "11th annual VOA Texas charity tournament coming in 2027 — date and course to be announced, with a new DFW vs. Houston Weekend of Champions. Proceeds fund housing, recovery and reentry programs.",
+      "url": "https://www.voatx.org/shoot-fore-a-second-chance-2/",
+      "img": "https://www.voatx.org/wp-content/uploads/sites/13/2026/10/VOATX_SF2027_Story-Photo.jpg",
       "confirmed": false
     }
   ],
