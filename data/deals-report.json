@@ -1,15 +1,9 @@
 {
  "checked": "2026-12-14",
- "total": 866,
+ "total": 865,
  "live": 840,
- "updated": 24,
+ "updated": 0,
  "hidden": [
-  {
-   "id": "a00c7619",
-   "title": "Callaway Men's Elyte TD Fairway",
-   "store": "TGW",
-   "why": "page removed"
-  },
   {
    "id": "208a5427",
    "title": "Callaway Great Big Bertha 23 Driver",
@@ -161,8 +155,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 277,
- "unclear": 18,
+ "unreadable": 341,
+ "unclear": 15,
  "newGear": {
   "total": 12,
   "live": 11,
