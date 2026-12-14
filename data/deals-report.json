@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "total": 864,
- "live": 839,
- "updated": 1,
+ "live": 838,
+ "updated": 2,
  "hidden": [
   {
    "id": "a4e737f2",
@@ -125,6 +125,12 @@
    "why": "page removed"
   },
   {
+   "id": "7ec90d9e",
+   "title": "Odyssey S2S Tri-Hot Jailbird Cruiser Putter",
+   "store": "TGW",
+   "why": "sold out"
+  },
+  {
    "id": "16e9dc70",
    "title": "Mizuno Pro T3 White Satin Wedge",
    "store": "TGW",
@@ -155,8 +161,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 316,
- "unclear": 15,
+ "unreadable": 329,
+ "unclear": 17,
  "newGear": {
   "total": 12,
   "live": 9,
