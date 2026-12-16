@@ -1,15 +1,9 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-16",
  "total": 865,
- "live": 836,
- "updated": 4,
+ "live": 843,
+ "updated": 25,
  "hidden": [
-  {
-   "id": "76f6016c",
-   "title": "Odyssey Ai-One Jailbird 2-Ball Putter",
-   "store": "TGW",
-   "why": "page removed"
-  },
   {
    "id": "208a5427",
    "title": "Callaway Great Big Bertha 23 Driver",
@@ -47,9 +41,9 @@
    "why": "sold out"
   },
   {
-   "id": "02a7834b",
-   "title": "Odyssey S2S Tri-Hot Seven Putter",
-   "store": "TGW",
+   "id": "1f74b0a1",
+   "title": "PING G440 MAX HL Driver",
+   "store": "Worldwide Golf Shops",
    "why": "page removed"
   },
   {
@@ -57,12 +51,6 @@
    "title": "Mizuno Pro T-1 Denim Copper Wedge",
    "store": "PGA TOUR Superstore",
    "why": "sold out"
-  },
-  {
-   "id": "6ffc2201",
-   "title": "ECCO Women's Core Golf Shoes",
-   "store": "TGW",
-   "why": "page removed"
   },
   {
    "id": "799251dd",
@@ -137,33 +125,9 @@
    "why": "sold out"
   },
   {
-   "id": "26955968",
-   "title": "Arccos Air Link Pro Game Tracking GPS Unit",
-   "store": "PGA TOUR Superstore",
-   "why": "sold out"
-  },
-  {
    "id": "16e9dc70",
    "title": "Mizuno Pro T3 White Satin Wedge",
    "store": "TGW",
-   "why": "sold out"
-  },
-  {
-   "id": "d457cdb6",
-   "title": "FootJoy Men's FJ Court Golf Shoe",
-   "store": "Woot!",
-   "why": "sold out"
-  },
-  {
-   "id": "dece3616",
-   "title": "FootJoy Men's Qualifier Golf Shoe",
-   "store": "Woot!",
-   "why": "sold out"
-  },
-  {
-   "id": "dbaa1ceb",
-   "title": "FootJoy Men's Traditions Knit Previous Season Style Golf Shoe",
-   "store": "Woot!",
    "why": "sold out"
   },
   {
@@ -171,20 +135,14 @@
    "title": "Odyssey Ai-One Milled Seven T Silver Putter",
    "store": "TGW",
    "why": "sold out"
-  },
-  {
-   "id": "eb92446a",
-   "title": "PUMA Men's Modalon Crafted Polo",
-   "store": "Woot!",
-   "why": "sold out"
   }
  ],
- "unreadable": 307,
- "unclear": 17,
+ "unreadable": 320,
+ "unclear": 21,
  "newGear": {
-  "total": 12,
-  "live": 11,
-  "expired": 0,
+  "total": 6,
+  "live": 3,
+  "expired": 2,
   "hidden": [
    {
     "title": "Sanfirth Batch No. 3 Putter",
@@ -193,5 +151,5 @@
    }
   ]
  },
- "upcoming": 58
+ "upcoming": 60
 }
