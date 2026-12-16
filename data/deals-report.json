@@ -1,8 +1,8 @@
 {
  "checked": "2026-12-15",
  "total": 865,
- "live": 838,
- "updated": 6,
+ "live": 836,
+ "updated": 4,
  "hidden": [
   {
    "id": "76f6016c",
@@ -39,6 +39,12 @@
    "title": "Foresight Sports GC3 Launch Monitor",
    "store": "The Indoor Golf Shop",
    "why": "offer ended"
+  },
+  {
+   "id": "f9d70aa5",
+   "title": "SkyTrak ST+ Launch Monitor - Certified Pre-Owned",
+   "store": "SkyTrak Golf",
+   "why": "sold out"
   },
   {
    "id": "02a7834b",
@@ -131,6 +137,12 @@
    "why": "sold out"
   },
   {
+   "id": "26955968",
+   "title": "Arccos Air Link Pro Game Tracking GPS Unit",
+   "store": "PGA TOUR Superstore",
+   "why": "sold out"
+  },
+  {
    "id": "16e9dc70",
    "title": "Mizuno Pro T3 White Satin Wedge",
    "store": "TGW",
@@ -167,8 +179,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 297,
- "unclear": 24,
+ "unreadable": 307,
+ "unclear": 17,
  "newGear": {
   "total": 12,
   "live": 11,
