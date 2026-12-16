@@ -25,8 +25,8 @@
     "structured-data",
     "ical"
    ],
-   "found": 24,
-   "kept": 0,
+   "found": 22,
+   "kept": 2,
    "error": ""
   },
   {
@@ -45,8 +45,8 @@
     "structured-data",
     "ical"
    ],
-   "found": 12,
-   "kept": 0,
+   "found": 7,
+   "kept": 1,
    "error": ""
   },
   {
@@ -316,8 +316,8 @@
     "events-calendar",
     "ical"
    ],
-   "found": 259,
-   "kept": 8,
+   "found": 269,
+   "kept": 13,
    "error": ""
   },
   {
