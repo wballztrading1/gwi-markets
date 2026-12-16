@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-16",
  "sources": [
   {
    "name": "Leonard Golf Links",
@@ -45,8 +45,8 @@
     "structured-data",
     "ical"
    ],
-   "found": 7,
-   "kept": 1,
+   "found": 6,
+   "kept": 0,
    "error": ""
   },
   {
@@ -165,7 +165,7 @@
     "structured-data",
     "ical"
    ],
-   "found": 32,
+   "found": 31,
    "kept": 0,
    "error": ""
   },
@@ -221,7 +221,7 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 502"
   },
   {
    "name": "Timberlinks Golf Course",
