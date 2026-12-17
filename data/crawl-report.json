@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-17",
  "sources": [
   {
    "name": "Leonard Golf Links",
@@ -84,44 +84,34 @@
   {
    "name": "Cross Timbers Golf Course",
    "url": "https://www.crosstimbersgc.com/events/events-calendar",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 2,
-   "kept": 2,
-   "error": ""
+   "methods": [],
+   "found": 0,
+   "kept": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "Sky Creek Ranch",
    "url": "https://www.skycreekranch.com/events/calendar",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 1,
-   "kept": 1,
-   "error": ""
+   "methods": [],
+   "found": 0,
+   "kept": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "Grand Oaks Golf Course",
    "url": "http://www.grandoaksgc.com/events/",
-   "methods": [
-    "events-calendar",
-    "structured-data",
-    "ical"
-   ],
-   "found": 6,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Watters Creek",
    "url": "https://www.watterscreekgolf.com/component/jevents/monthcalendar/2026/10/-?Itemid=136",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 1,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "White Stone Golf Course",
@@ -134,12 +124,10 @@
   {
    "name": "Tenison Park Golf Course",
    "url": "https://www.tenisonpark.com/events/events-calendar",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 1,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Indian Creek",
@@ -160,14 +148,10 @@
   {
    "name": "Rusted Rail Golf Club",
    "url": "https://rustedrailgolf.com/events/month/",
-   "methods": [
-    "events-calendar",
-    "structured-data",
-    "ical"
-   ],
-   "found": 31,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Meadowbrook Park Golf Course",
@@ -200,12 +184,10 @@
   {
    "name": "Riverside Golf Club",
    "url": "https://www.playriversidetx.com/upcoming-events",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 3,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Rockwood Park Golf Course",
@@ -213,7 +195,7 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Riverchase Golf Course",
@@ -221,7 +203,7 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": "HTTP 502"
+   "error": "HTTP 403"
   },
   {
    "name": "Timberlinks Golf Course",
@@ -229,7 +211,7 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Panther City Partee",
@@ -316,7 +298,7 @@
     "events-calendar",
     "ical"
    ],
-   "found": 269,
+   "found": 270,
    "kept": 13,
    "error": ""
   },
@@ -351,12 +333,10 @@
   {
    "name": "Hawks Creek Golf Club",
    "url": "https://www.hawkscreek.com/calendar",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 1,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Frisco Lakes Golf Club",
@@ -364,17 +344,15 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Bridlewood Golf Course",
    "url": "https://www.bridlewoodgolf.com/events/calendar",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 2,
-   "kept": 1,
-   "error": ""
+   "methods": [],
+   "found": 0,
+   "kept": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "Harbor Lakes Golf Club",
