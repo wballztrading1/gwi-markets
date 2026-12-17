@@ -864,8 +864,9 @@
    "confirmed": true,
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-16",
-   "shown": false,
-   "imgTried": true
+   "shown": true,
+   "imgTried": true,
+   "touched": true
   },
   "bfe0ac4890": {
    "id": "bfe0ac4890",
