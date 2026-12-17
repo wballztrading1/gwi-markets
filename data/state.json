@@ -588,16 +588,15 @@
    "cat": "scramble",
    "desc": "Monday, June 7, 2027 | 10:00 AM Tee-Off The Lakes at Castle Hills | Lewisville, Texas Great Golf. Premium Cigars. Good Company.",
    "url": "https://www.eventbrite.com/e/the-cigars-international-classic-after-party-tickets-2004390841965",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197288701%2F3004078050767%2F1%2Foriginal.20261104-194719?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=869096b14ecbb0eaba11a240c0840255",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197288701%2F3004078050767%2F1%2Foriginal.20261104-194719?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a69c3890670bf6b9f6f3c6c1e427f600",
    "source": "Eventbrite (Dallas golf)",
    "official": false,
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-15",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-17",
    "shown": true,
-   "touched": true,
-   "gone": true
+   "touched": true
   },
   "aedd66858f": {
    "id": "aedd66858f",
@@ -838,15 +837,14 @@
    "cat": "scramble",
    "desc": "HDNP International is a 501(c)3 nonprofit organization that caters to the welfare of the homeless in DFW. Help us, help them!",
    "url": "https://www.eventbrite.com/e/charity-disc-golf-tournament-2026-blanket-drive-tickets-1988658158084",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187075657%2F449396369234%2F1%2Foriginal.20260617-000946?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=718cbbcfa3f8a0aef958470b93ae15e6",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187075657%2F449396369234%2F1%2Foriginal.20260617-000946?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b807ca78af3a7e87988325b46b874116",
    "source": "Eventbrite (Dallas golf)",
    "official": false,
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-07",
+   "lastSeen": "2026-12-17",
    "shown": true,
-   "gone": true,
    "touched": true
   },
   "b6ac408ff6": {
@@ -870,7 +868,8 @@
    "lastSeen": "2026-12-17",
    "shown": true,
    "touched": true,
-   "imgTried": true
+   "imgTried": true,
+   "gone": true
   },
   "bfe0ac4890": {
    "id": "bfe0ac4890",
@@ -892,7 +891,8 @@
    "firstSeen": "2026-12-10",
    "lastSeen": "2026-12-17",
    "shown": false,
-   "imgTried": true
+   "imgTried": true,
+   "gone": true
   },
   "fb1b3b22f7": {
    "id": "fb1b3b22f7",
@@ -1107,6 +1107,27 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
+   "lastSeen": "2026-12-17",
+   "shown": false
+  },
+  "d72f488df7": {
+   "id": "d72f488df7",
+   "title": "TEE UP 2027 (Networking for Golfers)",
+   "start": "2027-01-07",
+   "end": "",
+   "time": "",
+   "venue": "Brookhaven Country Club",
+   "city": "Farmers Branch",
+   "area": "dallas",
+   "cat": "fun",
+   "desc": "A New Year Social Good people. Great connections. The first swing of the year.",
+   "url": "https://www.eventbrite.com/e/tee-up-2027-networking-for-golfers-tickets-2005305964120",
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199844352%2F2995444214027%2F1%2Foriginal.20261215-172354?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.068&fp-y=0.455&s=ad22254f71d73e95824bd477d8ad4416",
+   "source": "Eventbrite (Dallas golf)",
+   "official": false,
+   "how": "structured-data",
+   "confirmed": true,
+   "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-17",
    "shown": false
   }
