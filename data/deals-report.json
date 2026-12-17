@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-17",
  "total": 864,
- "live": 843,
- "updated": 3,
+ "live": 840,
+ "updated": 7,
  "hidden": [
   {
    "id": "48b417aa",
@@ -41,6 +41,12 @@
    "why": "offer ended"
   },
   {
+   "id": "9ad1b439",
+   "title": "PUMA ELEVATE X Peaches Spikeless Golf Shoes",
+   "store": "Puma Golf",
+   "why": "sold out"
+  },
+  {
    "id": "425ecac2",
    "title": "Mizuno Pro T-1 Denim Copper Wedge",
    "store": "PGA TOUR Superstore",
@@ -69,6 +75,12 @@
    "title": "Foresight Sports GCQuad Launch Monitor",
    "store": "The Indoor Golf Shop",
    "why": "offer ended"
+  },
+  {
+   "id": "d69e3ee4",
+   "title": "Arccos Smart Laser + Air Bundle",
+   "store": "PGA TOUR Superstore",
+   "why": "sold out"
   },
   {
    "id": "ab73b13a",
@@ -113,6 +125,12 @@
    "why": "offer ended"
   },
   {
+   "id": "b5b19242",
+   "title": "TaylorMade Qi Wedge Sand SW FST KBS MAX 85 MT Steel Regular",
+   "store": "2nd Swing Golf",
+   "why": "sold out"
+  },
+  {
    "id": "7ec90d9e",
    "title": "Odyssey S2S Tri-Hot Jailbird Cruiser Putter",
    "store": "TGW",
@@ -131,8 +149,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 319,
- "unclear": 29,
+ "unreadable": 329,
+ "unclear": 21,
  "newGear": {
   "total": 6,
   "live": 3,
