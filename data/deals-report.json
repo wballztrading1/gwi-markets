@@ -1,15 +1,9 @@
 {
- "checked": "2026-12-17",
- "total": 864,
- "live": 840,
- "updated": 7,
+ "checked": "2026-12-18",
+ "total": 863,
+ "live": 842,
+ "updated": 27,
  "hidden": [
-  {
-   "id": "48b417aa",
-   "title": "Split Rail Golf Club - 18 holes + shared cart (1 player) voucher",
-   "store": "Golf Moose",
-   "why": "sold out"
-  },
   {
    "id": "208a5427",
    "title": "Callaway Great Big Bertha 23 Driver",
@@ -41,9 +35,9 @@
    "why": "offer ended"
   },
   {
-   "id": "9ad1b439",
-   "title": "PUMA ELEVATE X Peaches Spikeless Golf Shoes",
-   "store": "Puma Golf",
+   "id": "cb603e30",
+   "title": "XXIO Women's 12 Hybrid",
+   "store": "Golf Discount",
    "why": "sold out"
   },
   {
@@ -75,12 +69,6 @@
    "title": "Foresight Sports GCQuad Launch Monitor",
    "store": "The Indoor Golf Shop",
    "why": "offer ended"
-  },
-  {
-   "id": "d69e3ee4",
-   "title": "Arccos Smart Laser + Air Bundle",
-   "store": "PGA TOUR Superstore",
-   "why": "sold out"
   },
   {
    "id": "ab73b13a",
@@ -125,12 +113,6 @@
    "why": "offer ended"
   },
   {
-   "id": "b5b19242",
-   "title": "TaylorMade Qi Wedge Sand SW FST KBS MAX 85 MT Steel Regular",
-   "store": "2nd Swing Golf",
-   "why": "sold out"
-  },
-  {
    "id": "7ec90d9e",
    "title": "Odyssey S2S Tri-Hot Jailbird Cruiser Putter",
    "store": "TGW",
@@ -149,19 +131,13 @@
    "why": "sold out"
   }
  ],
- "unreadable": 329,
+ "unreadable": 317,
  "unclear": 21,
  "newGear": {
-  "total": 6,
-  "live": 3,
-  "expired": 2,
-  "hidden": [
-   {
-    "title": "Sanfirth Batch No. 3 Putter",
-    "store": "Sanfirth Golf",
-    "why": "sold out"
-   }
-  ]
+  "total": 7,
+  "live": 7,
+  "expired": 0,
+  "hidden": []
  },
- "upcoming": 60
+ "upcoming": 57
 }
