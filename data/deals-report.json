@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-20",
  "total": 862,
- "live": 842,
- "updated": 2,
+ "live": 840,
+ "updated": 3,
  "hidden": [
   {
    "id": "208a5427",
@@ -107,6 +107,12 @@
    "why": "offer ended"
   },
   {
+   "id": "07736c84",
+   "title": "TaylorMade Men's Qi10 Rescue Hybrid",
+   "store": "TGW",
+   "why": "sold out"
+  },
+  {
    "id": "7ec90d9e",
    "title": "Odyssey S2S Tri-Hot Jailbird Cruiser Putter",
    "store": "TGW",
@@ -123,10 +129,16 @@
    "title": "Odyssey Ai-One Milled Seven T Silver Putter",
    "store": "TGW",
    "why": "sold out"
+  },
+  {
+   "id": "30aad731",
+   "title": "Arccos Air + Smart Sensors Bundle",
+   "store": "PGA TOUR Superstore",
+   "why": "sold out"
   }
  ],
- "unreadable": 309,
- "unclear": 24,
+ "unreadable": 336,
+ "unclear": 29,
  "newGear": {
   "total": 7,
   "live": 7,
