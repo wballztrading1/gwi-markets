@@ -1,8 +1,8 @@
 {
  "checked": "2026-12-21",
- "total": 865,
+ "total": 864,
  "live": 841,
- "updated": 26,
+ "updated": 2,
  "hidden": [
   {
    "id": "208a5427",
@@ -38,12 +38,6 @@
    "id": "425ecac2",
    "title": "Mizuno Pro T-1 Denim Copper Wedge",
    "store": "PGA TOUR Superstore",
-   "why": "sold out"
-  },
-  {
-   "id": "043bf917",
-   "title": "TaylorMade Men's Qi35 LS Driver",
-   "store": "TGW",
    "why": "sold out"
   },
   {
@@ -149,19 +143,13 @@
    "why": "sold out"
   }
  ],
- "unreadable": 339,
- "unclear": 24,
+ "unreadable": 314,
+ "unclear": 27,
  "newGear": {
   "total": 14,
-  "live": 13,
+  "live": 14,
   "expired": 0,
-  "hidden": [
-   {
-    "title": "SuperStroke Fireball Putter Grips",
-    "store": "SuperStroke",
-    "why": "sold out"
-   }
-  ]
+  "hidden": []
  },
  "upcoming": 58
 }
