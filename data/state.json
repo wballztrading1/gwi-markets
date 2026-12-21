@@ -686,30 +686,6 @@
    "shown": false,
    "imgTried": true
   },
-  "67bc982da1": {
-   "id": "67bc982da1",
-   "title": "Looking to book a tee time?",
-   "start": "2026-12-18",
-   "end": "",
-   "time": "",
-   "venue": "Sky Creek Ranch",
-   "city": "Keller",
-   "area": "mid",
-   "cat": "competition",
-   "desc": "18 hole championship golf course by Robert Trent Jones, Jr. Located just outside of Dallas & Fort Worth Texas, open to the public with fine dining on-site.",
-   "url": "https://www.skycreekranch.com/events/calendar/eventdetail/1038/-/holiday-party",
-   "img": "",
-   "source": "Sky Creek Ranch",
-   "official": false,
-   "how": "event-page",
-   "confirmed": true,
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-18",
-   "shown": true,
-   "touched": true,
-   "imgTried": true,
-   "gone": true
-  },
   "42805060f5": {
    "id": "42805060f5",
    "title": "Tapps Regionals",
@@ -1083,8 +1059,9 @@
    "confirmed": true,
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-18",
-   "shown": false,
-   "gone": false
+   "shown": true,
+   "gone": false,
+   "touched": true
   },
   "f9b159d76f": {
    "id": "f9b159d76f",
