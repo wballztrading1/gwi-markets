@@ -79,49 +79,39 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "TimeoutError"
   },
   {
    "name": "Cross Timbers Golf Course",
    "url": "https://www.crosstimbersgc.com/events/events-calendar",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 2,
-   "kept": 2,
-   "error": ""
+   "methods": [],
+   "found": 0,
+   "kept": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "Sky Creek Ranch",
    "url": "https://www.skycreekranch.com/events/calendar",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 1,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Grand Oaks Golf Course",
    "url": "http://www.grandoaksgc.com/events/",
-   "methods": [
-    "events-calendar",
-    "structured-data",
-    "ical"
-   ],
-   "found": 6,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Watters Creek",
    "url": "https://www.watterscreekgolf.com/component/jevents/monthcalendar/2026/10/-?Itemid=136",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 1,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "White Stone Golf Course",
@@ -129,17 +119,15 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": "HTTP 403"
+   "error": ""
   },
   {
    "name": "Tenison Park Golf Course",
    "url": "https://www.tenisonpark.com/events/events-calendar",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 1,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Indian Creek",
@@ -160,14 +148,10 @@
   {
    "name": "Rusted Rail Golf Club",
    "url": "https://rustedrailgolf.com/events/month/",
-   "methods": [
-    "events-calendar",
-    "structured-data",
-    "ical"
-   ],
-   "found": 22,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Meadowbrook Park Golf Course",
@@ -200,22 +184,18 @@
   {
    "name": "Riverside Golf Club",
    "url": "https://www.playriversidetx.com/upcoming-events",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 3,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Rockwood Park Golf Course",
    "url": "https://www.fortworthgolf.org/events/calendar",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 3,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Riverchase Golf Course",
@@ -223,7 +203,7 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Timberlinks Golf Course",
@@ -231,7 +211,7 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Panther City Partee",
@@ -289,7 +269,7 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "TimeoutError"
   },
   {
    "name": "Stone Creek Golf Club",
@@ -305,7 +285,7 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": "HTTP 403"
+   "error": ""
   },
   {
    "name": "The Resort Golf Club",
@@ -321,8 +301,10 @@
   {
    "name": "Split Rail Links & Golf Club",
    "url": "https://www.splitrailgolfclub.com/events/",
-   "methods": [],
-   "found": 0,
+   "methods": [
+    "structured-data"
+   ],
+   "found": 2,
    "kept": 0,
    "error": ""
   },
@@ -337,24 +319,18 @@
   {
    "name": "Iron Horse Golf Course",
    "url": "https://ironhorsetx.com/events/list/",
-   "methods": [
-    "events-calendar",
-    "structured-data",
-    "ical"
-   ],
-   "found": 10,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "TimeoutError"
   },
   {
    "name": "Hawks Creek Golf Club",
    "url": "https://www.hawkscreek.com/calendar",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 1,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Frisco Lakes Golf Club",
@@ -362,17 +338,15 @@
    "methods": [],
    "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Bridlewood Golf Course",
    "url": "https://www.bridlewoodgolf.com/events/calendar",
-   "methods": [
-    "event-pages"
-   ],
-   "found": 2,
+   "methods": [],
+   "found": 0,
    "kept": 0,
-   "error": ""
+   "error": "HTTP 403"
   },
   {
    "name": "Harbor Lakes Golf Club",
@@ -385,18 +359,22 @@
   {
    "name": "Eventbrite (Dallas golf)",
    "url": "https://www.eventbrite.com/d/tx--dallas/golf--events/",
-   "methods": [],
-   "found": 0,
-   "kept": 0,
-   "error": "HTTP 405"
+   "methods": [
+    "structured-data"
+   ],
+   "found": 13,
+   "kept": 10,
+   "error": ""
   },
   {
    "name": "Eventbrite (Fort Worth golf)",
    "url": "https://www.eventbrite.com/d/tx--fort-worth/golf--events/",
-   "methods": [],
-   "found": 0,
-   "kept": 0,
-   "error": "HTTP 405"
+   "methods": [
+    "structured-data"
+   ],
+   "found": 13,
+   "kept": 7,
+   "error": ""
   },
   {
    "name": "CharityGolfer (Dallas)",
