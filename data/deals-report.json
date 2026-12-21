@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-20",
- "total": 862,
- "live": 840,
- "updated": 3,
+ "checked": "2026-12-21",
+ "total": 865,
+ "live": 841,
+ "updated": 26,
  "hidden": [
   {
    "id": "208a5427",
@@ -38,6 +38,18 @@
    "id": "425ecac2",
    "title": "Mizuno Pro T-1 Denim Copper Wedge",
    "store": "PGA TOUR Superstore",
+   "why": "sold out"
+  },
+  {
+   "id": "043bf917",
+   "title": "TaylorMade Men's Qi35 LS Driver",
+   "store": "TGW",
+   "why": "sold out"
+  },
+  {
+   "id": "b2a4cd9e",
+   "title": "Callaway Men's Quantum MAX Fast Driver",
+   "store": "TGW",
    "why": "sold out"
   },
   {
@@ -107,20 +119,8 @@
    "why": "offer ended"
   },
   {
-   "id": "07736c84",
-   "title": "TaylorMade Men's Qi10 Rescue Hybrid",
-   "store": "TGW",
-   "why": "sold out"
-  },
-  {
    "id": "7ec90d9e",
    "title": "Odyssey S2S Tri-Hot Jailbird Cruiser Putter",
-   "store": "TGW",
-   "why": "sold out"
-  },
-  {
-   "id": "16e9dc70",
-   "title": "Mizuno Pro T3 White Satin Wedge",
    "store": "TGW",
    "why": "sold out"
   },
@@ -131,19 +131,37 @@
    "why": "sold out"
   },
   {
-   "id": "30aad731",
-   "title": "Arccos Air + Smart Sensors Bundle",
-   "store": "PGA TOUR Superstore",
+   "id": "2200709a",
+   "title": "Cobra DS-ADAPT MAX Iron/Hybrid Combo Set",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "4c71c808",
+   "title": "Bridgestone Tour B RX Golf Balls + Cooler Bag",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "fcb4b659",
+   "title": "Bridgestone Tour B X Golf Balls + Shoe Bag",
+   "store": "Woot!",
    "why": "sold out"
   }
  ],
- "unreadable": 336,
- "unclear": 29,
+ "unreadable": 339,
+ "unclear": 24,
  "newGear": {
-  "total": 7,
-  "live": 7,
+  "total": 14,
+  "live": 13,
   "expired": 0,
-  "hidden": []
+  "hidden": [
+   {
+    "title": "SuperStroke Fireball Putter Grips",
+    "store": "SuperStroke",
+    "why": "sold out"
+   }
+  ]
  },
- "upcoming": 57
+ "upcoming": 58
 }
