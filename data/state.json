@@ -351,7 +351,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": true,
    "touched": true
   },
@@ -484,7 +484,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-09",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": true,
    "touched": true
   },
@@ -506,7 +506,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": false
   },
   "deaf85f3b5": {
@@ -527,7 +527,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": false
   },
   "9306a4262c": {
@@ -617,7 +617,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": false
   },
   "59bbcf7f2d": {
@@ -660,7 +660,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": false,
    "imgTried": true
   },
@@ -682,7 +682,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": false,
    "imgTried": true
   },
@@ -704,7 +704,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": true,
    "touched": true
   },
@@ -766,16 +766,15 @@
    "cat": "scramble",
    "desc": "",
    "url": "https://allevents.in/dallas/bftf-dallas-fairways-for-the-fallen-golf-classic-at-cedar-crest/200031220721130",
-   "img": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8yNGRmOWY3ZGQ5Y2ZhNmM5YTNkNmJlMmM3NDE0MDhiNTdiMjg1MzUwN2UwY2M0ODllODg0YmU5ZWI3OTYzNzQwLXJpbWctdzEyMDAtaDYyOC1kYzI4MjgwOC1nbWlyP3Y9MTc5NjQ5MDMzMA.avif",
+   "img": "https://cdn-ip.allevents.in/s/rs:fill:500:250/g:sm/sh:100/aHR0cHM6Ly9jZG4tYXouYWxsZXZlbnRzLmluL2V2ZW50czgvYmFubmVycy8yNGRmOWY3ZGQ5Y2ZhNmM5YTNkNmJlMmM3NDE0MDhiNTdiMjg1MzUwN2UwY2M0ODllODg0YmU5ZWI3OTYzNzQwLXJpbWctdzEyMDAtaDYyOC1kYzI4MjgwOC1nbWlyP3Y9MTc5Nzc4OTc2Mw.avif",
    "source": "AllEvents (Dallas golf)",
    "official": false,
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-12",
+   "lastSeen": "2026-12-21",
    "shown": true,
-   "touched": true,
-   "gone": true
+   "touched": true
   },
   "212affd713": {
    "id": "212affd713",
@@ -865,7 +864,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": false
   },
   "76eff6f08c": {
@@ -932,7 +931,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": false
   },
   "325b2ab607": {
@@ -953,7 +952,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": false
   },
   "dfcbdc4110": {
@@ -974,7 +973,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": false
   },
   "f8f08ffe41": {
@@ -995,7 +994,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": false
   },
   "50377c741b": {
@@ -1016,7 +1015,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": false
   },
   "52b4f7ea0c": {
@@ -1037,7 +1036,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-20",
+   "lastSeen": "2026-12-21",
    "shown": false
   },
   "d72f488df7": {

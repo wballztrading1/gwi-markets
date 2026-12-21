@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "sources": [
   {
    "name": "Leonard Golf Links",
@@ -165,7 +165,7 @@
     "structured-data",
     "ical"
    ],
-   "found": 26,
+   "found": 22,
    "kept": 0,
    "error": ""
   },
@@ -412,8 +412,8 @@
    "methods": [
     "structured-data"
    ],
-   "found": 8,
-   "kept": 8,
+   "found": 9,
+   "kept": 9,
    "error": ""
   }
  ]
