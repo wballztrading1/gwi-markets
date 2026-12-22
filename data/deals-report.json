@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-21",
+ "checked": "2026-12-22",
  "total": 864,
- "live": 841,
- "updated": 5,
+ "live": 842,
+ "updated": 3,
  "hidden": [
   {
    "id": "208a5427",
@@ -113,12 +113,6 @@
    "why": "offer ended"
   },
   {
-   "id": "7ec90d9e",
-   "title": "Odyssey S2S Tri-Hot Jailbird Cruiser Putter",
-   "store": "TGW",
-   "why": "sold out"
-  },
-  {
    "id": "c96ecc85",
    "title": "Odyssey Ai-One Milled Seven T Silver Putter",
    "store": "TGW",
@@ -143,8 +137,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 313,
- "unclear": 31,
+ "unreadable": 341,
+ "unclear": 23,
  "newGear": {
   "total": 14,
   "live": 14,
