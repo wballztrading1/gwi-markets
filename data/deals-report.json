@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-22",
- "total": 864,
- "live": 842,
- "updated": 3,
+ "checked": "2026-12-23",
+ "total": 868,
+ "live": 843,
+ "updated": 30,
  "hidden": [
   {
    "id": "208a5427",
@@ -135,9 +135,27 @@
    "title": "Bridgestone Tour B X Golf Balls + Shoe Bag",
    "store": "Woot!",
    "why": "sold out"
+  },
+  {
+   "id": "2bb9d7a3",
+   "title": "Cobra Women's DS-ADAPT MAX Iron/Hybrid Combo Set",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "2a9a4f6e",
+   "title": "Wilson DYNAPWR Max Fairway Woods",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "038a32d0",
+   "title": "FootJoy Pure Touch Limited Golf Glove",
+   "store": "Woot!",
+   "why": "sold out"
   }
  ],
- "unreadable": 341,
+ "unreadable": 340,
  "unclear": 23,
  "newGear": {
   "total": 14,
@@ -145,5 +163,5 @@
   "expired": 0,
   "hidden": []
  },
- "upcoming": 58
+ "upcoming": 59
 }
