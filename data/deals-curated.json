@@ -125,14 +125,14 @@
    "store": "Callaway Golf Pre-Owned",
    "url": "https://www.callawaygolfpreowned.com/drivers/drivers-2025-elyte.html",
    "img": "https://prd-sfcc.callawaygolfpreowned.com/dw/image/v2/AADH_PRD/on/demandware.static/-/Sites-CGI-ItemMaster/default/v1790314867770/sits/drivers-2025-elyte/drivers-2025-elyte___1.png",
-   "price": 193.87,
+   "price": 215.41,
    "was": 430.83,
-   "pct": 55,
+   "pct": 50,
    "cond": "certified pre-owned (from price, lowest grade)",
    "condClass": "used",
    "promo": "",
    "ends": "",
-   "note": "Category-page 'From' price = lowest condition grade/config; store compare-at shown. 90-day warranty, 30-day returns. New retail was $619.99.",
+   "note": "Lowest in-stock config live Dec 23: Average condition, 9\u00b0, 6.0 flex, Denali Charcoal 60 (57 Mens/Right configs). Price rose after the up-to-50% promo ended Dec 21. 90-day warranty, 30-day returns. New retail was $619.99.",
    "demand": 3,
    "value": "value",
    "why": "2025 Callaway flagship; one of the best-selling drivers of the past year (347 reviews on-site)",
@@ -456,14 +456,14 @@
    "store": "Callaway Golf Pre-Owned",
    "url": "https://www.callawaygolfpreowned.com/drivers/drivers-2025-elyte-max-fast.html",
    "img": "https://prd-sfcc.callawaygolfpreowned.com/dw/image/v2/AADH_PRD/on/demandware.static/-/Sites-CGI-ItemMaster/default/v1792302001522/sits/drivers-2025-elyte-max-fast/drivers-2025-elyte-max-fast___1.png?sw=600&q=75&bgcolor=F7F7F7&sfrm=png",
-   "price": 210.39,
-   "was": 467.53,
-   "pct": 55,
+   "price": 257.6,
+   "was": 468.37,
+   "pct": 45,
    "cond": "certified pre-owned (from price, lowest grade)",
    "condClass": "used",
    "promo": "",
    "ends": "",
-   "note": "Black Friday Fall Closeout price (listing page, 2026-11-22); Black Friday Fall Closeout still live Nov 23. 90-day warranty, 30-day returns.",
+   "note": "Lowest in-stock config live Dec 23: Good condition, 12\u00b0, 6.0 flex, Denali Charcoal 50 (14 Mens/Right configs). Price rose after the up-to-50% promo ended Dec 21. 90-day warranty, 30-day returns.",
    "demand": 3,
    "value": "value",
    "why": "Lightweight Elyte for moderate swing speeds",
@@ -22949,6 +22949,111 @@
    "price": 37.5,
    "was": 50.0,
    "pct": 25
+  },
+  {
+   "cond": "new",
+   "condClass": "new",
+   "promo": "",
+   "ends": "",
+   "note": "RH 3-wood 15\u00b0 Regular, Project X Denali Charcoal 60 in stock live Dec 23; 5-wood 18\u00b0 and Stiff also listed (some combos unavailable). TGW was-price $687.50 shown for the stock build; discounts cannot be applied.",
+   "demand": 3,
+   "value": "",
+   "why": "Current-gen Callaway titanium fairway at 35% off TGW's was price",
+   "city": "",
+   "includes": "",
+   "trust": "ok",
+   "seen": "direct",
+   "also": [],
+   "id": "265bc1cc",
+   "title": "Callaway Men's Quantum T.I Fairway Woods",
+   "brand": "Callaway",
+   "cat": "fairway",
+   "group": "woods",
+   "store": "TGW",
+   "url": "https://www.tgw.com/p/callaway-mens-quantum-ti-fairway/-/YT0xMDEzNDA0",
+   "img": "https://tgw-ashburn.s3.amazonaws.com/customization/large/QuantumTIFairway.jpg",
+   "price": 449.99,
+   "was": 687.5,
+   "family": "Quantum",
+   "pct": 35
+  },
+  {
+   "cond": "new",
+   "condClass": "new",
+   "promo": "",
+   "ends": "",
+   "note": "New; women's single config, 2 hybrids + 5 irons; exact numbers/flex not stated on page - check variant before buying. Live price verified Dec 23; Woot reference price $899. Sports Gear Clearance to Jan 10.",
+   "demand": 3,
+   "value": "",
+   "why": "Current-gen Cobra women's combo set under $400",
+   "city": "",
+   "includes": "",
+   "trust": "caution",
+   "seen": "direct",
+   "also": [],
+   "id": "2bb9d7a3",
+   "title": "Cobra Women's DS-ADAPT MAX Iron/Hybrid Combo Set",
+   "brand": "Cobra",
+   "cat": "set",
+   "group": "irons",
+   "store": "Woot!",
+   "url": "https://sport.woot.com/offers/cobra-golf-womens-ds-adapt-max-iron-set-0",
+   "img": "https://d3gqasl9vmjfd8.cloudfront.net/768240d0-ed1a-46d8-bf7b-ba3492451018.png",
+   "price": 399.99,
+   "was": 899.0,
+   "pct": 56
+  },
+  {
+   "cond": "new",
+   "condClass": "new",
+   "promo": "",
+   "ends": "",
+   "note": "New; live price verified Dec 23 but Woot variant selector is garbled (only Regular-flex options enabled, qty capped at 2; loft/hand not cleanly stated) - confirm configuration before buying. Woot reference price $379.99.",
+   "demand": 2,
+   "value": "",
+   "why": "DYNAPWR Max fairway at 74% off Woot's reference price",
+   "city": "",
+   "includes": "",
+   "trust": "caution",
+   "seen": "direct",
+   "also": [],
+   "id": "2a9a4f6e",
+   "title": "Wilson DYNAPWR Max Fairway Woods",
+   "brand": "Wilson",
+   "cat": "fairway",
+   "group": "woods",
+   "store": "Woot!",
+   "url": "https://sport.woot.com/offers/wilson-dynapwr-max-mens-fairway-wood-0",
+   "img": "https://d3gqasl9vmjfd8.cloudfront.net/ed356125-25ef-479d-9482-a5a8eadd1633.png",
+   "price": 99.99,
+   "was": 379.99,
+   "pct": 74
+  },
+  {
+   "cond": "new",
+   "condClass": "new",
+   "promo": "",
+   "ends": "",
+   "note": "New; right-hand glove (worn on right hand, for left-handed golfers), Medium or X-Large only live Dec 23. Woot reference price $40.",
+   "demand": 2,
+   "value": "",
+   "why": "Tour cabretta glove at 63% off Woot's reference price",
+   "city": "",
+   "includes": "",
+   "trust": "caution",
+   "seen": "direct",
+   "also": [],
+   "id": "038a32d0",
+   "title": "FootJoy Pure Touch Limited Golf Glove",
+   "brand": "FootJoy",
+   "cat": "glove",
+   "group": "apparel",
+   "store": "Woot!",
+   "url": "https://sport.woot.com/offers/footjoy-mens-pure-touch-limited-golf-gloves-rh-0",
+   "img": "https://d3gqasl9vmjfd8.cloudfront.net/178658a4-9dc2-44c3-8b40-41bfe3fecb55.png",
+   "price": 14.99,
+   "was": 40.0,
+   "pct": 63
   }
  ],
  "releases": [
@@ -23637,7 +23742,7 @@
    "source": "https://golf.com/gear/callaway-quantum-2-mini-usga-conforming-list/",
    "hype": 4,
    "buzz": "Two DRS versions now sit on the USGA list and one is already in Nelly Korda's bag, so the draw-biased Qi4D sibling looks like a real 2027 retail head.",
-   "note": "USGA list Nov 30 (8/9 deg); TaylorMade Korea says official announcement planned January. Draw-bias Qi4D family addition: TaylorMade says it will launch no new driver in 2027 (two-year metalwood cycle), so the DRS reads as a family variant, not a new flagship."
+   "note": "USGA list Nov 30 (Version 2); Version 1 (9\u00b0/10.5\u00b0/12\u00b0) added Dec 14, Version 2 now 8\u00b0-10.5\u00b0; Nelly Korda played it at the Grant Thornton. TaylorMade Korea says official announcement planned January; TaylorMade says no new flagship driver in 2027 (two-year cycle), so DRS reads as a family variant. No price yet."
   },
   {
    "id": "53543ee2",
@@ -23887,7 +23992,7 @@
    "date": "2027-01",
    "group": "woods",
    "hype": 4,
-   "note": "USGA-list only, no Callaway announcement; GOLF.com Dec 15 expects it with the Quantum 2 woods (early-mid Jan expected for the family).",
+   "note": "USGA-list only, no Callaway announcement; 13.5\u00b0 added Dec 14 and 11.5\u00b0 also on the Dec 21 list. GOLF.com Dec 15 expects it with the Quantum 2 woods (early-mid Jan expected for the family).",
    "source": "https://golf.com/gear/callaway-quantum-2-mini-usga-conforming-list/",
    "title": "Callaway Quantum 2 Mini Driver",
    "id": "4165b152"
@@ -23929,6 +24034,19 @@
    "source": "https://golfwrx.com/791288/new-tpt-golf-vibe-vibe-tour-iron-shafts-golfwrxers-discuss/",
    "title": "TPT Vibe Iron Shafts",
    "id": "15630f2c"
+  },
+  {
+   "id": "5c4575d8",
+   "title": "J.LINDEBERG Performance Golf Shoes",
+   "brand": "J.LINDEBERG",
+   "cat": "shoes",
+   "group": "shoes",
+   "date": "2027-03",
+   "confidence": "expected",
+   "source": "https://golfbusinessmonitor.com/golf-marketing/2026/12/j-lindeberg-next-golf-tours-new-official-partner.html",
+   "hype": 2,
+   "buzz": "The apparel brand is entering performance footwear, announced through its NEXT Golf Tour partnership.",
+   "note": "Announced Dec 2026 for early 2027; no model name, price or exact date yet. Date shown as March 2027 placeholder for \"early 2027\"."
   }
  ],
  "promos": [
@@ -24006,7 +24124,7 @@
   },
   {
    "code": "",
-   "details": "Holiday Deals \u2014 up to 60% off sitewide. NEW code SAVE20: 20% off sitewide + free shipping (ends Dec 15 per DontPayFull; dealhack variant Dec 6). Also $50 off $250+ ends Dec 30; $100 off $500+ ends Dec 28. Up to 67% off tech ($100 off Garmin Approach J1, $200 off Blue Tees PlayMaker+, $180 off Nikon Coolshot Pro III).",
+   "details": "Holiday Deals \u2014 up to 60% off sitewide. $100 off $500+ ends Dec 28 and $50 off $250+ into early January per secondary sources Dec 23; extra 25% off clearance apparel reported. Earlier SAVE20 code ended Dec 15.",
    "ends": "",
    "img": "",
    "store": "PGA TOUR Superstore",
@@ -24021,15 +24139,6 @@
    "store": "The Indoor Golf Shop",
    "title": "SIG simulator packages \u2014 extra 5% off SIGPRO (MyGolfSpy exclusive)",
    "url": "https://shopindoorgolf.com/"
-  },
-  {
-   "code": "",
-   "details": "Cyber Monday Savings EXTENDED: 10% off order ends Dec 22. (Clearance up to 60% off ended Dec 5; up to 65% off clubs ended Dec 6.)",
-   "ends": "",
-   "img": "",
-   "store": "Carl's Golfland",
-   "title": "Cyber Monday Savings EXTENDED",
-   "url": "https://www.carlsgolfland.com/clearance/major-flash-golf-sale"
   },
   {
    "code": "",
@@ -24106,9 +24215,9 @@
   {
    "store": "2nd Swing Golf",
    "title": "Apparel extra 90% off with code STYLE90",
-   "details": "Extra 90% off apparel, online only",
+   "details": "Extra 90% off apparel, online only; extended to Dec 27 per secondary source Dec 23 (was listed to Dec 21).",
    "code": "STYLE90",
-   "ends": "2026-12-21",
+   "ends": "2026-12-27",
    "url": "https://www.2ndswing.com/",
    "img": ""
   },
@@ -24158,24 +24267,6 @@
    "img": ""
   },
   {
-   "store": "TGW",
-   "title": "Extra 25% off with code TEEUP25",
-   "details": "Extra 25% off qualifying items with code TEEUP25, no minimum; exclusions include clubs, balls, gift cards and select brands (Titleist, FootJoy, Under Armour, PING clubs, select Nike). Free 2-day shipping on select clubs; order in-stock items with 2nd-day shipping by 11 AM CT Dec 21 for Christmas delivery. Live-verified Dec 18.",
-   "code": "TEEUP25",
-   "ends": "2026-12-21",
-   "url": "https://www.tgw.com/",
-   "img": ""
-  },
-  {
-   "store": "Callaway Golf Pre-Owned",
-   "title": "Up to 50% off clubs",
-   "details": "Up to 50% off clubs, up to 60% off Elyte and 35% off Quantum, listed through Dec 21, 2026.",
-   "code": "",
-   "ends": "2026-12-21",
-   "url": "https://www.callawaygolfpreowned.com/",
-   "img": ""
-  },
-  {
    "store": "Callaway Golf Pre-Owned",
    "title": "20% trade-in bonus",
    "details": "Limited-time 20% trade-in bonus toward purchase, ends Dec 31 (banner live Dec 21).",
@@ -24191,6 +24282,15 @@
    "code": "",
    "ends": "2027-01-10",
    "url": "https://sport.woot.com/",
+   "img": ""
+  },
+  {
+   "store": "TGW",
+   "title": "End of Year Sale \u2014 up to 70% off",
+   "details": "TGW homepage banner live Dec 23: End of Year Sale up to 70% off, free shipping on orders $99+, free $20 gift card with $150+ gift card purchase. No code (TEEUP25 ended Dec 21, no successor shown) and no end date displayed.",
+   "code": "",
+   "ends": "",
+   "url": "https://www.tgw.com/",
    "img": ""
   }
  ],
@@ -24852,5 +24952,5 @@
    "source": "https://golf.com/gear/drivers/best-drivers-2026-fully-fit/ (list $649-$699; threshold is a judgment call, about 15% off)"
   }
  ],
- "researched": "2026-12-21"
+ "researched": "2026-12-23"
 }
