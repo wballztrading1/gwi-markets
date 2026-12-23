@@ -351,7 +351,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": true,
    "touched": true
   },
@@ -484,7 +484,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-09",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": true,
    "touched": true
   },
@@ -506,7 +506,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": false
   },
   "deaf85f3b5": {
@@ -527,7 +527,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": false
   },
   "9306a4262c": {
@@ -596,7 +596,8 @@
    "firstSeen": "2026-11-15",
    "lastSeen": "2026-12-22",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "aedd66858f": {
    "id": "aedd66858f",
@@ -616,7 +617,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": false
   },
   "23b72a74b3": {
@@ -637,10 +638,9 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-23",
    "shown": false,
-   "imgTried": true,
-   "gone": false
+   "imgTried": true
   },
   "110488666e": {
    "id": "110488666e",
@@ -660,10 +660,9 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-23",
    "shown": false,
-   "imgTried": true,
-   "gone": false
+   "imgTried": true
   },
   "42805060f5": {
    "id": "42805060f5",
@@ -683,7 +682,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": true,
    "touched": true
   },
@@ -751,7 +750,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": true,
    "touched": true
   },
@@ -775,7 +774,8 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-22",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "b6ac408ff6": {
    "id": "b6ac408ff6",
@@ -842,7 +842,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": false
   },
   "76eff6f08c": {
@@ -909,7 +909,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": false
   },
   "325b2ab607": {
@@ -930,7 +930,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": false
   },
   "dfcbdc4110": {
@@ -951,7 +951,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": false
   },
   "f8f08ffe41": {
@@ -972,7 +972,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": false
   },
   "50377c741b": {
@@ -993,7 +993,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": false
   },
   "52b4f7ea0c": {
@@ -1014,7 +1014,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": false
   },
   "d72f488df7": {
@@ -1037,7 +1037,8 @@
    "firstSeen": "2026-12-17",
    "lastSeen": "2026-12-22",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "f9b159d76f": {
    "id": "f9b159d76f",
@@ -1057,7 +1058,7 @@
    "how": "events-calendar",
    "confirmed": true,
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": false,
    "imgTried": true
   },
@@ -1079,7 +1080,7 @@
    "how": "events-calendar",
    "confirmed": true,
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-22",
+   "lastSeen": "2026-12-23",
    "shown": false,
    "imgTried": true
   }
