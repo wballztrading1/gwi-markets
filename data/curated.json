@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "region": "Dallas–Fort Worth",
  "events": [
   {
@@ -33,36 +33,6 @@
    "confirmed": true
   },
   {
-   "id": "tee-up-for-toys-arlington-golf",
-   "title": "Tee Up for Toys: Arlington Golf Toy Drive",
-   "start": "2026-12-09",
-   "end": "2026-12-21",
-   "time": "",
-   "venue": "Arlington's four city golf courses",
-   "city": "Arlington",
-   "area": "mid",
-   "cat": "deal",
-   "desc": "Donate a new, unwrapped toy at Tierra Verde, Texas Rangers, Lake Arlington or Meadowbrook Park through Dec 21 and get 15% off green fee and cart. Toys go to Mission Arlington's Christmas Store.",
-   "url": "https://www.arlingtontx.gov/News-Articles/2026/December/Tee-Up-for-Toys-Arlington-Golf%E2%80%99s-Annual-Holiday-Toy-Drive",
-   "img": "https://www.arlingtontx.gov/files/assets/city/v/1/news/2026/december/articles-arlington-golf-toy-drive-2026.jpg?dimension=pageimagefullwidth&w=1140",
-   "confirmed": true
-  },
-  {
-   "id": "toys-for-kids-golf-scramble-brookhaven",
-   "title": "Toys for Kids: Golf Scramble",
-   "start": "2026-12-21",
-   "end": "",
-   "time": "9:00 AM shotgun",
-   "venue": "Brookhaven Country Club",
-   "city": "Farmers Branch",
-   "area": "dallas",
-   "cat": "scramble",
-   "desc": "4-person scramble benefiting the Carrollton Police Officers Association — bring an unwrapped toy. $65 per non-member ($240 per team; $45 for Brookhaven members), with a grab-and-go bite before play.",
-   "url": "https://www.branchherald.com/stories/toys-for-kids-golf-scramble,109386",
-   "img": "",
-   "confirmed": true
-  },
-  {
    "id": "new-years-early-eve-at-pga-frisco",
    "title": "New Year's Early Eve at PGA Frisco",
    "start": "2026-12-31",
@@ -76,6 +46,21 @@
    "url": "https://www.eventbrite.com/e/parking-pass-only-new-years-early-eve-at-pga-frisco-tickets-2003511541955",
    "img": "",
    "confirmed": true
+  },
+  {
+   "id": "topgolf-allen-new-years-eve-2027",
+   "title": "Topgolf Allen — New Year's Eve 2027",
+   "start": "2026-12-31",
+   "end": "",
+   "time": "9:00 PM onwards",
+   "venue": "Topgolf Allen",
+   "city": "Allen",
+   "area": "north",
+   "cat": "fun",
+   "desc": "Ring in 2027 at Topgolf Allen (1500 Andrews Parkway) with NYE bay packages. Tickets listed from about $347 per bay.",
+   "url": "https://allevents.in/allen-tx/parties",
+   "img": "",
+   "confirmed": false
   },
   {
    "id": "topgolf-dallas-new-years-eve-2027",
@@ -499,6 +484,21 @@
    "confirmed": false
   },
   {
+   "id": "katy-trail-ice-house-invitational-2027",
+   "title": "Katy Trail Ice House Invitational",
+   "start": "2027-03-22",
+   "end": "",
+   "time": "10:30 AM registration, 12:00 PM shotgun",
+   "venue": "Stonebriar Country Club",
+   "city": "Frisco",
+   "area": "north",
+   "cat": "scramble",
+   "desc": "Charity golf tournament benefiting Friends of the Katy Trail. $2,500 per foursome, with lunch and dinner. Date as listed on CharityGolfer — confirm with the organizer.",
+   "url": "https://iputtbetter.com/dallas-golf-events",
+   "img": "",
+   "confirmed": false
+  },
+  {
    "id": "fort-worth-scholarship-golf-tournament-2027",
    "title": "Fort Worth Scholarship Golf Tournament",
    "start": "2027-03-26",
@@ -510,6 +510,21 @@
    "cat": "scramble",
    "desc": "7th annual Fort Worth Advancement Foundation tournament funding scholarships for Tarrant County students. $375 per player or $1,500 per team, including lunch and happy hour; host course not yet announced on the event page.",
    "url": "https://fwhcc.org/scholarships",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "strides-7th-annual-golf-tournament",
+   "title": "STRIDES 7th Annual Golf Tournament",
+   "start": "2027-03-26",
+   "end": "",
+   "time": "8:30 AM",
+   "venue": "Grapevine Golf Course",
+   "city": "Grapevine",
+   "area": "mid",
+   "cat": "scramble",
+   "desc": "Charity tournament funding scholarships for Texas students with intellectual and developmental disabilities. $200 per player or $800 per team; register by March 12.",
+   "url": "https://letsmakestrides.com/",
    "img": "",
    "confirmed": true
   },
@@ -527,6 +542,36 @@
    "url": "https://app.eventcaddy.com/events/2027-allen-eagles-golf-tournament-fundraiser",
    "img": "",
    "confirmed": true
+  },
+  {
+   "id": "nimitz-baseball-golf-tournament-2027",
+   "title": "Nimitz Baseball Golf Tournament",
+   "start": "2027-03-27",
+   "end": "",
+   "time": "8:00 AM shotgun",
+   "venue": "Irving Golf Club",
+   "city": "Irving",
+   "area": "mid",
+   "cat": "scramble",
+   "desc": "Booster club fundraiser for Nimitz High School baseball. $125 per player; limited to 144 golfers. Date as listed on CharityGolfer — confirm with the organizer.",
+   "url": "https://iputtbetter.com/dallas-golf-events",
+   "img": "",
+   "confirmed": false
+  },
+  {
+   "id": "dfw-greystar-golf-classic-2027",
+   "title": "DFW Greystar Golf Classic",
+   "start": "2027-03-29",
+   "end": "",
+   "time": "9:00 AM registration, 10:00 AM shotgun",
+   "venue": "Trophy Club Country Club",
+   "city": "Trophy Club",
+   "area": "mid",
+   "cat": "scramble",
+   "desc": "9th annual charity classic benefiting the PTSD Foundation of America and its Camp Hope program for veterans. $2,250 per foursome. Date as listed on CharityGolfer — confirm with the organizer.",
+   "url": "https://iputtbetter.com/dallas-golf-events",
+   "img": "",
+   "confirmed": false
   },
   {
    "id": "heroes-golf-tournament-2027",
@@ -572,6 +617,21 @@
    "url": "https://www.amateurgolf.com/amateur-golf-tournaments/8686/maridoe-collegiate-invitational",
    "img": "https://www.amateurgolf.com/_next/image?url=https%3A%2F%2Fvypaa6vansgqray4.public.blob.vercel-storage.com%2Fcourse-images%2Fmaridoe-golf-club%257Ccarrollton%257Ctx.jpg&w=3840&q=60",
    "confirmed": true
+  },
+  {
+   "id": "safe-happy-trails-golf-tournament-2027",
+   "title": "SAFE + Happy Trails Golf Tournament",
+   "start": "2027-03-31",
+   "end": "",
+   "time": "7:00 AM registration, 8:00 AM shotgun",
+   "venue": "Sky Creek Ranch Golf Club",
+   "city": "Keller",
+   "area": "mid",
+   "cat": "scramble",
+   "desc": "Raises money for trail safety cameras and crime monitoring. $150 per player or $600 per team. Date as listed on CharityGolfer — confirm with the organizer.",
+   "url": "https://iputtbetter.com/dallas-golf-events",
+   "img": "",
+   "confirmed": false
   },
   {
    "id": "saturdays-at-the-superstore-putt-like-a-pro-ball-fitting",
@@ -649,6 +709,21 @@
    "confirmed": true
   },
   {
+   "id": "cops-metroplex-chapter-golf-tournament-2027",
+   "title": "C.O.P.S. Metroplex Chapter Golf Tournament",
+   "start": "2027-04-05",
+   "end": "",
+   "time": "8:00 AM",
+   "venue": "The Trails of Frisco Golf Club",
+   "city": "Frisco",
+   "area": "north",
+   "cat": "scramble",
+   "desc": "Benefits families and coworkers of officers killed in the line of duty. $150 per player or $600 per team, with cart, breakfast and lunch. Date as listed on CharityGolfer — confirm with the organizer.",
+   "url": "https://iputtbetter.com/dallas-golf-events",
+   "img": "",
+   "confirmed": false
+  },
+  {
    "id": "us-am-tour-coyote-ridge-classic",
    "title": "Coyote Ridge Classic (U.S. Am Tour)",
    "start": "2027-04-05",
@@ -679,6 +754,21 @@
    "confirmed": true
   },
   {
+   "id": "pop-open-2027",
+   "title": "2027 POP Open",
+   "start": "2027-04-12",
+   "end": "",
+   "time": "7:30 AM registration, 9:00 AM shotgun",
+   "venue": "The Golf Clubs at The Tribute",
+   "city": "The Colony",
+   "area": "north",
+   "cat": "scramble",
+   "desc": "Prince of Peace Catholic School Booster Club four-person scramble; all proceeds support POP Athletics. $1,600 per foursome, awards luncheon after play.",
+   "url": "https://events.golfstatus.com/event/9fc0bd73-7ce6-40b5-9ee7-43c420644986/",
+   "img": "",
+   "confirmed": true
+  },
+  {
    "id": "prosper-education-foundation-36th-annual-golf-tournament",
    "title": "Prosper Education Foundation 36th Annual Golf Tournament",
    "start": "2027-04-12",
@@ -692,6 +782,36 @@
    "url": "https://prospereducationfoundation.org/event/annual-pef-golf-tournament/",
    "img": "",
    "confirmed": true
+  },
+  {
+   "id": "the-masters-open-2027",
+   "title": "The Master's Open 2027",
+   "start": "2027-04-12",
+   "end": "",
+   "time": "7:15 AM registration, 8:00 AM shotgun",
+   "venue": "Tenison Highlands",
+   "city": "Dallas",
+   "area": "dallas",
+   "cat": "scramble",
+   "desc": "Dallas Theological Seminary outing for students, alumni and friends. $85 per player, $45 for students. Date as listed on CharityGolfer — confirm with the organizer.",
+   "url": "https://iputtbetter.com/dallas-golf-events",
+   "img": "",
+   "confirmed": false
+  },
+  {
+   "id": "caring-hearts-golf-classic-2027",
+   "title": "14th Annual Caring Hearts Golf Classic",
+   "start": "2027-04-13",
+   "end": "",
+   "time": "9:00 AM registration, 11:00 AM shotgun",
+   "venue": "The Clubs of Prestonwood (The Hills Course)",
+   "city": "Plano",
+   "area": "north",
+   "cat": "scramble",
+   "desc": "Charity classic supporting women and children in need. $350 per player or $1,400 per foursome. Date as listed on CharityGolfer — confirm with the organizer.",
+   "url": "https://iputtbetter.com/dallas-golf-events",
+   "img": "",
+   "confirmed": false
   },
   {
    "id": "apt-firewheel-shootout",
@@ -868,10 +988,10 @@
    "city": "Prosper",
    "area": "north",
    "cat": "scramble",
-   "desc": "Fundraiser for The Cure Starts Now North Texas Chapter, supporting pediatric brain cancer research, held in honor of Sydney Bjornberg and Chaaya Prasad.",
-   "url": "https://events.thecurestartsnow.org/media/byjfppu1/sponsorform-2027-band-of-gold.pdf",
-   "img": "",
-   "confirmed": true
+   "desc": "14th annual fundraiser for The Cure Starts Now North Texas Chapter, supporting childhood brain cancer research, in honor of Sydney Bjornberg and Chaaya Prasad. Venue to confirm: the organizer's events page lists Golf Clubs at The Tribute in The Colony, while its sponsor form lists Gentle Creek Country Club in Prosper.",
+   "url": "https://thecurestartsnow.org/how-to-help/events/",
+   "img": "https://thecurestartsnow.org/media/30achrrs/sydneys-band-of-gold-logo-w-tcsn.png",
+   "confirmed": false
   },
   {
    "id": "the-cj-cup-byron-nelson-monday-pro-am",
@@ -946,6 +1066,21 @@
    "cat": "competition",
    "desc": "Amateur Players Tour Dallas/Ft. Worth event; $155 for members, $190 for non-members; registration closes Apr 23, 2027.",
    "url": "https://aptgolf.org/events/hawks-creek-pre-summer-open-2027-05-02/",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "battle-brynn-foundation-annual-golf-scramble-2027",
+   "title": "2027 Battle Brynn Foundation Annual Golf Scramble",
+   "start": "2027-05-03",
+   "end": "",
+   "time": "8:30 AM registration, 10:30 AM shotgun",
+   "venue": "Trophy Club Country Club",
+   "city": "Trophy Club",
+   "area": "mid",
+   "cat": "scramble",
+   "desc": "Annual scramble raising funds and awareness for childhood cancer through the Battle Brynn Foundation. $225 per golfer or $900 per team of four.",
+   "url": "https://www.battlebrynn.org/event-details/2027-battle-brynn-foundation-annual-golf-scramble",
    "img": "",
    "confirmed": true
   },
