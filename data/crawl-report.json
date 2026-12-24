@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "sources": [
   {
    "name": "Leonard Golf Links",
@@ -105,12 +105,10 @@
    "name": "Grand Oaks Golf Course",
    "url": "http://www.grandoaksgc.com/events/",
    "methods": [
-    "events-calendar",
-    "structured-data",
-    "ical"
+    "events-calendar"
    ],
-   "found": 6,
-   "kept": 0,
+   "found": 1,
+   "kept": 1,
    "error": ""
   },
   {
@@ -314,7 +312,7 @@
     "events-calendar",
     "ical"
    ],
-   "found": 268,
+   "found": 269,
    "kept": 12,
    "error": ""
   },

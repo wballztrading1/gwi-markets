@@ -351,7 +351,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": true,
    "touched": true
   },
@@ -484,7 +484,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-09",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": true,
    "touched": true
   },
@@ -506,7 +506,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false
   },
   "deaf85f3b5": {
@@ -527,7 +527,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false
   },
   "9306a4262c": {
@@ -617,7 +617,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false
   },
   "23b72a74b3": {
@@ -638,7 +638,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false,
    "imgTried": true
   },
@@ -660,7 +660,7 @@
    "how": "event-page",
    "confirmed": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false,
    "imgTried": true
   },
@@ -682,7 +682,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": true,
    "touched": true
   },
@@ -709,29 +709,6 @@
    "gone": true,
    "touched": true
   },
-  "0ff6c01df3": {
-   "id": "0ff6c01df3",
-   "title": "Toys For Kids Golf Tournment",
-   "start": "2026-12-21",
-   "end": "",
-   "time": "",
-   "venue": "Brookhaven Country Club, Golfing Green Drive, Farmers Branch, TX, USA",
-   "city": "Farmers Branch",
-   "area": "dallas",
-   "cat": "junior",
-   "desc": "Benefiting the Carrolton Police Association",
-   "url": "https://www.eventbrite.com/e/toys-for-kids-golf-tournment-tickets-2005726502963",
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199022741%2F1971698124253%2F1%2Foriginal.20261201-222835?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C23%2C1536%2C768&s=0dcc89a0c241699bea38c7294ab22b06",
-   "source": "Eventbrite (Dallas golf)",
-   "official": false,
-   "how": "structured-data",
-   "confirmed": true,
-   "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-07",
-   "shown": true,
-   "touched": true,
-   "gone": true
-  },
   "2579cb5f22": {
    "id": "2579cb5f22",
    "title": "BFTF Dallas Fairways For The Fallen Golf Classic at Cedar Crest",
@@ -750,7 +727,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": true,
    "touched": true
   },
@@ -842,7 +819,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false
   },
   "76eff6f08c": {
@@ -909,7 +886,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false
   },
   "325b2ab607": {
@@ -930,7 +907,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false
   },
   "dfcbdc4110": {
@@ -951,7 +928,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false
   },
   "f8f08ffe41": {
@@ -972,7 +949,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false
   },
   "50377c741b": {
@@ -993,7 +970,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false
   },
   "52b4f7ea0c": {
@@ -1014,7 +991,7 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false
   },
   "d72f488df7": {
@@ -1058,7 +1035,7 @@
    "how": "events-calendar",
    "confirmed": true,
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false,
    "imgTried": true
   },
@@ -1080,8 +1057,30 @@
    "how": "events-calendar",
    "confirmed": true,
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-24",
    "shown": false,
+   "imgTried": true
+  },
+  "13c01831e6": {
+   "id": "13c01831e6",
+   "title": "Christmas Eve Shotgun – Weather Permitting",
+   "start": "2026-12-24",
+   "end": "",
+   "time": "7:30 AM",
+   "venue": "Grand Oaks Golf Club",
+   "city": "Grand Prairie",
+   "area": "mid",
+   "cat": "fun",
+   "desc": "",
+   "url": "https://www.grandoaksgc.com/event/christmas-eve-shotgun-weather-permitting/",
+   "img": "",
+   "source": "Grand Oaks Golf Course",
+   "official": true,
+   "how": "events-calendar",
+   "confirmed": true,
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "shown": true,
    "imgTried": true
   }
  },
