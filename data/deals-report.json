@@ -2,7 +2,7 @@
  "checked": "2026-12-25",
  "total": 877,
  "live": 868,
- "updated": 29,
+ "updated": 0,
  "hidden": [
   {
    "id": "425ecac2",
@@ -59,8 +59,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 349,
- "unclear": 23,
+ "unreadable": 360,
+ "unclear": 22,
  "newGear": {
   "total": 14,
   "live": 14,
