@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "total": 877,
- "live": 868,
- "updated": 0,
+ "live": 867,
+ "updated": 1,
  "hidden": [
   {
    "id": "425ecac2",
@@ -20,6 +20,12 @@
    "id": "c96ecc85",
    "title": "Odyssey Ai-One Milled Seven T Silver Putter",
    "store": "TGW",
+   "why": "sold out"
+  },
+  {
+   "id": "be0a6873",
+   "title": "Callaway ERC Soft 360 Fade Golf Balls",
+   "store": "Walmart",
    "why": "sold out"
   },
   {
@@ -59,7 +65,7 @@
    "why": "sold out"
   }
  ],
- "unreadable": 360,
+ "unreadable": 350,
  "unclear": 22,
  "newGear": {
   "total": 14,
