@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "sources": [
   {
    "name": "Leonard Golf Links",
@@ -25,7 +25,7 @@
     "structured-data",
     "ical"
    ],
-   "found": 37,
+   "found": 32,
    "kept": 2,
    "error": ""
   },
@@ -40,10 +40,8 @@
   {
    "name": "The Bridges Golf Club",
    "url": "https://www.bridgestexasgolf.com/events-calendar",
-   "methods": [
-    "structured-data"
-   ],
-   "found": 3,
+   "methods": [],
+   "found": 0,
    "kept": 0,
    "error": ""
   },
