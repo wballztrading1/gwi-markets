@@ -1,8 +1,8 @@
 {
  "checked": "2026-12-28",
- "total": 888,
- "live": 874,
- "updated": 32,
+ "total": 887,
+ "live": 873,
+ "updated": 0,
  "hidden": [
   {
    "id": "0d3c4168",
@@ -23,15 +23,15 @@
    "why": "sold out"
   },
   {
-   "id": "556246bc",
-   "title": "Greg Norman Men's Freedom Micro Pique Golf Polo",
+   "id": "c96ecc85",
+   "title": "Odyssey Ai-One Milled Seven T Silver Putter",
    "store": "TGW",
    "why": "sold out"
   },
   {
-   "id": "c96ecc85",
-   "title": "Odyssey Ai-One Milled Seven T Silver Putter",
-   "store": "TGW",
+   "id": "be0a6873",
+   "title": "Callaway ERC Soft 360 Fade Golf Balls",
+   "store": "Walmart",
    "why": "sold out"
   },
   {
@@ -89,7 +89,7 @@
    "why": "sold out"
   }
  ],
- "unreadable": 366,
+ "unreadable": 359,
  "unclear": 23,
  "newGear": {
   "total": 15,
