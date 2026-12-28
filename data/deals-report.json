@@ -1,9 +1,15 @@
 {
- "checked": "2026-12-27",
- "total": 877,
- "live": 868,
- "updated": 7,
+ "checked": "2026-12-28",
+ "total": 888,
+ "live": 874,
+ "updated": 32,
  "hidden": [
+  {
+   "id": "0d3c4168",
+   "title": "L.A.B. Golf OZ.1 Putter",
+   "store": "PGA TOUR Superstore",
+   "why": "sold out"
+  },
   {
    "id": "425ecac2",
    "title": "Mizuno Pro T-1 Denim Copper Wedge",
@@ -17,15 +23,15 @@
    "why": "sold out"
   },
   {
-   "id": "c96ecc85",
-   "title": "Odyssey Ai-One Milled Seven T Silver Putter",
+   "id": "556246bc",
+   "title": "Greg Norman Men's Freedom Micro Pique Golf Polo",
    "store": "TGW",
    "why": "sold out"
   },
   {
-   "id": "2200709a",
-   "title": "Cobra DS-ADAPT MAX Iron/Hybrid Combo Set",
-   "store": "Woot!",
+   "id": "c96ecc85",
+   "title": "Odyssey Ai-One Milled Seven T Silver Putter",
+   "store": "TGW",
    "why": "sold out"
   },
   {
@@ -41,12 +47,6 @@
    "why": "sold out"
   },
   {
-   "id": "2bb9d7a3",
-   "title": "Cobra Women's DS-ADAPT MAX Iron/Hybrid Combo Set",
-   "store": "Woot!",
-   "why": "sold out"
-  },
-  {
    "id": "2a9a4f6e",
    "title": "Wilson DYNAPWR Max Fairway Woods",
    "store": "Woot!",
@@ -57,15 +57,51 @@
    "title": "FootJoy Pure Touch Limited Golf Glove",
    "store": "Woot!",
    "why": "sold out"
+  },
+  {
+   "id": "139348b5",
+   "title": "Bridgestone Tour B Golf Balls Double Dozen",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "bb10dbb2",
+   "title": "Callaway X Forged Individual Iron",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "0afa8888",
+   "title": "Odyssey White Hot Versa Putter",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "4a478d06",
+   "title": "Cobra Women's Air-X 2 Hybrid",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "02b58c5a",
+   "title": "Callaway Paradym 4 Hybrid",
+   "store": "Woot!",
+   "why": "sold out"
   }
  ],
- "unreadable": 328,
- "unclear": 26,
+ "unreadable": 366,
+ "unclear": 23,
  "newGear": {
-  "total": 14,
-  "live": 14,
-  "expired": 0,
-  "hidden": []
+  "total": 15,
+  "live": 12,
+  "expired": 2,
+  "hidden": [
+   {
+    "title": "Kirkland Signature KS2 Putter",
+    "store": "Costco",
+    "why": "sold out"
+   }
+  ]
  },
- "upcoming": 62
+ "upcoming": 63
 }
