@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "region": "Dallas–Fort Worth",
  "events": [
   {
@@ -120,21 +120,6 @@
    "desc": "Ring in 2027 with 4 hours of Topgolf play for up to 6 guests per bay, a chef-curated buffet, a live DJ, heated all-weather bays, and giveaways. $347 per bay.",
    "url": "https://topgolf.com/NYE",
    "img": "",
-   "confirmed": true
-  },
-  {
-   "id": "dlls-lone-star-open-scramble-golf-tournament",
-   "title": "DLLS Lone Star Open Scramble Golf Tournament",
-   "start": "2027-01-01",
-   "end": "",
-   "time": "8:00 AM - 4:00 PM",
-   "venue": "Stevens Park Golf Course",
-   "city": "Dallas",
-   "area": "dallas",
-   "cat": "scramble",
-   "desc": "New Year's Day four-person scramble hosted by DLLS Sports. Entry includes breakfast, 18 holes with cart, contests, a gift pack and a buffet lunch.",
-   "url": "https://events.humanitix.com/dlls-lone-star-open-scramble-golf-tournament",
-   "img": "https://images.humanitix.com/i/0ki681GuQOGMcpNaTaHe@responsive-1600.webp",
    "confirmed": true
   },
   {
@@ -319,6 +304,21 @@
    "confirmed": true
   },
   {
+   "id": "justice-golf-tournament",
+   "title": "Justice Golf Tournament",
+   "start": "2027-03-10",
+   "end": "",
+   "time": "8:00 AM - 2:00 PM",
+   "venue": "Rockwood Golf Course",
+   "city": "Fort Worth",
+   "area": "fortworth",
+   "cat": "scramble",
+   "desc": "Fifth annual tournament from The Justice Reform, raising funds to build The Justice Residences, long-term restoration homes for survivors of human trafficking. Player spots are sold as an add-on to the Presence Driven Conference ticket.",
+   "url": "https://www.thejusticereform.com/events",
+   "img": "",
+   "confirmed": true
+  },
+  {
    "id": "tga-north-mid-amateur-2027",
    "title": "TGA North Mid-Amateur Championship",
    "start": "2027-03-12",
@@ -392,6 +392,21 @@
    "url": "https://scramblehunter.com/event/texas-wesleyan-softball-2027-golf-tournament/",
    "img": "",
    "confirmed": false
+  },
+  {
+   "id": "meals-on-wheels-of-tarrant-county-golf-classic",
+   "title": "Meals On Wheels of Tarrant County Golf Classic",
+   "start": "2027-03-15",
+   "end": "",
+   "time": "7:30 AM registration, 9:00 AM shotgun",
+   "venue": "Walnut Creek Country Club",
+   "city": "Mansfield",
+   "area": "mid",
+   "cat": "scramble",
+   "desc": "28th annual classic benefiting Meals On Wheels of Tarrant County, with a helicopter ball drop at 8:30 AM, grab-and-go breakfast, and lunch and awards after the round.",
+   "url": "https://mowgolf2027.givesmart.com/",
+   "img": "",
+   "confirmed": true
   },
   {
    "id": "ajga-kj-choi-foundation-texas-junior-championship",
@@ -632,6 +647,21 @@
    "url": "https://iputtbetter.com/dallas-golf-events",
    "img": "",
    "confirmed": false
+  },
+  {
+   "id": "dlls-lone-star-open-scramble-golf-tournament",
+   "title": "DLLS Lone Star Open Scramble Golf Tournament",
+   "start": "2027-04-01",
+   "end": "",
+   "time": "8:00 AM - 4:00 PM",
+   "venue": "Stevens Park Golf Course",
+   "city": "Dallas",
+   "area": "dallas",
+   "cat": "scramble",
+   "desc": "Four-person scramble hosted by DLLS Sports. Entry includes breakfast, 18 holes with cart, contests, a gift pack and a buffet lunch. $125 per player or $400 per foursome.",
+   "url": "https://events.humanitix.com/dlls-lone-star-open-scramble-golf-tournament",
+   "img": "https://images.humanitix.com/i/0ki681GuQOGMcpNaTaHe@responsive-1600.webp",
+   "confirmed": true
   },
   {
    "id": "saturdays-at-the-superstore-putt-like-a-pro-ball-fitting",
@@ -1282,6 +1312,21 @@
    "confirmed": true
   },
   {
+   "id": "10-7-outdoors-golf-tournament",
+   "title": "10-7 Outdoors Golf Tournament",
+   "start": "2027-06-04",
+   "end": "",
+   "time": "",
+   "venue": "Waterchase Golf Club",
+   "city": "Fort Worth",
+   "area": "fortworth",
+   "cat": "scramble",
+   "desc": "Four-person scramble fundraiser for 10-7 Outdoors, funding its programs, trips and mentor matches. Prizes, awards and a post-round reception; all skill levels welcome.",
+   "url": "https://www.10-7outdoors.com/fundraising",
+   "img": "",
+   "confirmed": true
+  },
+  {
    "id": "breakthrough-t1d-cliff-harris-golf-tournament",
    "title": "Breakthrough T1D Cliff Harris Golf Tournament",
    "start": "2027-06-07",
@@ -1294,6 +1339,21 @@
    "desc": "Annual charity tournament led by Pro Football Hall of Famer Cliff Harris, bringing together celebrity athletes, community leaders and supporters for a day on the course in support of type 1 diabetes research.",
    "url": "https://www.breakthrought1d.org/dallasfortworth/events/breakthrough-t1d-cliff-harris-golf-tournament/?lang=en",
    "img": "https://www.breakthrought1d.org/dallasfortworth/wp-content/uploads/sites/181/2026/01/54609465163_b30a1c9e94_c.jpg",
+   "confirmed": true
+  },
+  {
+   "id": "ntfsa-annual-golf-tournament-and-fundraiser",
+   "title": "NTFSA Annual Golf Tournament and Fundraiser",
+   "start": "2027-06-11",
+   "end": "",
+   "time": "6:30 AM check-in, 8:00 AM shotgun",
+   "venue": "Bear Creek Golf Club",
+   "city": "Dallas",
+   "area": "dallas",
+   "cat": "scramble",
+   "desc": "North Texas Facility Services Association annual fundraiser: four-person scramble with breakfast and lunch. $125 per player or $500 per team, including green fees, cart and range balls.",
+   "url": "https://img1.wsimg.com/blobby/go/b6b61719-521c-4c3d-bfa6-e4d83ba53bfb/downloads/21a81bbf-d195-4df7-9e27-27eb6be63d33/2027%20NTFSA%20Golf%20Tournament%20Registration%20Form.pdf?ver=1789653104304",
+   "img": "",
    "confirmed": true
   },
   {
