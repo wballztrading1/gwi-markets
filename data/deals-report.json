@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "total": 887,
  "live": 873,
- "updated": 1,
+ "updated": 3,
  "hidden": [
   {
    "id": "0d3c4168",
@@ -89,13 +89,19 @@
    "why": "sold out"
   }
  ],
- "unreadable": 341,
- "unclear": 23,
+ "unreadable": 386,
+ "unclear": 25,
  "newGear": {
   "total": 15,
-  "live": 13,
+  "live": 12,
   "expired": 2,
-  "hidden": []
+  "hidden": [
+   {
+    "title": "Kirkland Signature KS2 Putter",
+    "store": "Costco",
+    "why": "sold out"
+   }
+  ]
  },
  "upcoming": 63
 }
