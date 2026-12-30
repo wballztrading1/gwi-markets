@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-29",
- "total": 887,
- "live": 873,
- "updated": 3,
+ "checked": "2026-12-30",
+ "total": 898,
+ "live": 879,
+ "updated": 23,
  "hidden": [
   {
    "id": "0d3c4168",
@@ -26,12 +26,6 @@
    "id": "c96ecc85",
    "title": "Odyssey Ai-One Milled Seven T Silver Putter",
    "store": "TGW",
-   "why": "sold out"
-  },
-  {
-   "id": "be0a6873",
-   "title": "Callaway ERC Soft 360 Fade Golf Balls",
-   "store": "Walmart",
    "why": "sold out"
   },
   {
@@ -87,13 +81,49 @@
    "title": "Callaway Paradym 4 Hybrid",
    "store": "Woot!",
    "why": "sold out"
+  },
+  {
+   "id": "a8bcdd88",
+   "title": "Callaway Opus SP Wedge - Left Hand",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "b7555898",
+   "title": "Cobra KING Wedge - Left Hand",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "239232db",
+   "title": "Cleveland Women's CBZ Wedge - Left Hand",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "1a371ba1",
+   "title": "Wilson Staff Model Infinite Wedge - Left Hand",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "15ca325c",
+   "title": "Callaway Paradym Iron Set - Left Hand",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "19dee26a",
+   "title": "Bridgestone Tour B RXS Golf Balls with Glove Holder",
+   "store": "Woot!",
+   "why": "sold out"
   }
  ],
- "unreadable": 386,
+ "unreadable": 369,
  "unclear": 25,
  "newGear": {
-  "total": 15,
-  "live": 12,
+  "total": 17,
+  "live": 14,
   "expired": 2,
   "hidden": [
    {
@@ -103,5 +133,5 @@
    }
   ]
  },
- "upcoming": 63
+ "upcoming": 62
 }
