@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "region": "Dallas–Fort Worth",
  "events": [
   {
@@ -198,6 +198,21 @@
    "confirmed": true
   },
   {
+   "id": "topgolf-dallas-leagues-winter-2027",
+   "title": "Topgolf Dallas Leagues — Winter 2027",
+   "start": "2027-01-25",
+   "end": "2027-03-22",
+   "time": "Monday nights, warm-up 6–7 PM, play 7–9 PM",
+   "venue": "Topgolf Dallas",
+   "city": "Dallas",
+   "area": "dallas",
+   "cat": "fun",
+   "desc": "Winter league season at Topgolf Dallas (no league Feb 15). Teams of 4–6, ages 18+; $475 per team upfront or $100 as a free agent.",
+   "url": "https://topgolf.com/us/dallas/play/leagues/",
+   "img": "",
+   "confirmed": true
+  },
+  {
    "id": "the-star-showcase-frisco-lakes-tjgt",
    "title": "The Star Showcase @ Frisco Lakes (TJGT)",
    "start": "2027-01-30",
@@ -209,6 +224,21 @@
    "cat": "junior",
    "desc": "Texas Junior Golf Tour Open Series junior tournament; the tour page shows registration opening Oct 15, 2026 (the year is inferred from the schedule order, so the date is marked to confirm).",
    "url": "https://tournaments.tjgt.com/",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "five-iron-golf-winter-league-2027",
+   "title": "Five Iron Golf Winter League 2027",
+   "start": "2027-02-01",
+   "end": "2027-03-30",
+   "time": "Mon/Tue evenings (6/8 PM or 7/9 PM slots)",
+   "venue": "Five Iron Golf (DFW locations)",
+   "city": "Dallas / Fort Worth",
+   "area": "multi",
+   "cat": "fun",
+   "desc": "New winter indoor simulator league season: handicap week Feb 1–2, weekly play from Feb 8, playoffs Mar 22–23 and an International Championship Mar 30. Teams of 4; $800–$1,800 per team by location.",
+   "url": "https://fiveirongolf.com/leagues",
    "img": "",
    "confirmed": true
   },
@@ -226,6 +256,21 @@
    "url": "https://txga.org/medalist-series/",
    "img": "",
    "confirmed": true
+  },
+  {
+   "id": "ntpga-players-tour-sherrill-park-2027",
+   "title": "Northern Texas PGA Players Tour at Sherrill Park",
+   "start": "2027-02-10",
+   "end": "2027-02-11",
+   "time": "",
+   "venue": "Sherrill Park Golf Course",
+   "city": "Richardson",
+   "area": "dallas",
+   "cat": "competition",
+   "desc": "Northern Texas PGA Players Tour stop: 36-hole stroke play for professionals and low-handicap amateurs. Date from a listing site; entry details to confirm with the NTPGA.",
+   "url": "https://www.amateurgolf.com/amateur-golf-tournaments/ByState/texas",
+   "img": "",
+   "confirmed": false
   },
   {
    "id": "2027-texas-golf-expo-dallas",
@@ -257,6 +302,51 @@
    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0t2pJR9BVBPXjJPqwcaoA7T6sAz4SrGyyvzf3whWthQG1BHfQ3pTTnaSya9WemnyFl&id=61588496084994",
    "img": "",
    "confirmed": true
+  },
+  {
+   "id": "ntpga-players-tour-gleneagles-kings-2027",
+   "title": "Northern Texas PGA Players Tour at Gleneagles-King's",
+   "start": "2027-02-15",
+   "end": "2027-02-16",
+   "time": "",
+   "venue": "Gleneagles Country Club – Kings Course",
+   "city": "Plano",
+   "area": "north",
+   "cat": "competition",
+   "desc": "Northern Texas PGA Players Tour stop: 36-hole stroke play for professionals and low-handicap amateurs. Date from a listing site; entry details to confirm with the NTPGA.",
+   "url": "https://www.amateurgolf.com/amateur-golf-tournaments/ByState/texas",
+   "img": "",
+   "confirmed": false
+  },
+  {
+   "id": "golfroots-grand-opening-carrollton",
+   "title": "GolfRoots Grand Opening — Carrollton",
+   "start": "2027-02-19",
+   "end": "",
+   "time": "9:00 AM–8:00 PM",
+   "venue": "GolfRoots (3420 Sojourn Dr Ste 240)",
+   "city": "Carrollton",
+   "area": "north",
+   "cat": "expo",
+   "desc": "Grand opening of the new 12,000+ sq ft GolfRoots store: new and used clubs, two simulators, a putting green, contests and giveaways. The shop opens for regular shopping Jan 4.",
+   "url": "https://golfroots.com/blogs/golf-roots-news/golfroots-grand-opening-carrollton-february-19",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "ntpga-players-tour-firewheel-2027",
+   "title": "Northern Texas PGA Players Tour at Firewheel",
+   "start": "2027-02-22",
+   "end": "2027-02-23",
+   "time": "",
+   "venue": "Firewheel Golf Park – Old Course",
+   "city": "Garland",
+   "area": "east",
+   "cat": "competition",
+   "desc": "Northern Texas PGA Players Tour stop: 36-hole stroke play for professionals and low-handicap amateurs, conducted by the Northern Texas PGA. Date from a listing site.",
+   "url": "https://www.amateurgolf.com/amateur-golf-tournaments/9855/northern-texas-pga-players-tour-at-firewheel?view=results",
+   "img": "",
+   "confirmed": false
   },
   {
    "id": "tga-medalist-north-2-1876",
@@ -330,6 +420,36 @@
    "cat": "competition",
    "desc": "54-hole stroke-play championship for male amateurs 25+ in North Texas with a WHS index of 8.4 or less; field limited to 84. $325 entry; entries open Jan 13, 2027.",
    "url": "https://txga.org/north-mid-amateur/",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "rolus-fcg-texas-championship-2027",
+   "title": "2027 ROLUS FCG Texas Championship",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "time": "",
+   "venue": "Bear Creek Golf Club",
+   "city": "Dallas",
+   "area": "dallas",
+   "cat": "junior",
+   "desc": "18th annual Future Champions Golf Texas Championship for juniors ages 13–18, competing for national recognition, exemptions and a path to the FCG World Championship.",
+   "url": "https://futurechampionsgolf.com/future-champions-golf-and-rolus-announce-exciting-2027-partnership-bringing-sparkling-hydration-to-junior-golfers-and-families/",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "spring-market-at-pga-frisco-2027",
+   "title": "2027 Spring Market at PGA Frisco",
+   "start": "2027-03-13",
+   "end": "",
+   "time": "10:00 AM–3:00 PM",
+   "venue": "Omni PGA Frisco Resort (3255 PGA Pkwy)",
+   "city": "Frisco",
+   "area": "north",
+   "cat": "fun",
+   "desc": "Third annual artisan and craft market at PGA Frisco, hosted by Omni PGA Frisco Resort — a public day out in the PGA Frisco District.",
+   "url": "https://www.eventeny.com/events/2027-spring-market-at-pga-frisco-36973/",
    "img": "",
    "confirmed": true
   },
@@ -422,6 +542,21 @@
    "url": "https://www.amateurgolf.com/amateur-golf-tournaments/ByState/texas",
    "img": "",
    "confirmed": false
+  },
+  {
+   "id": "south-dallas-golf-classic-2027",
+   "title": "South Dallas Golf Classic",
+   "start": "2027-03-19",
+   "end": "",
+   "time": "7:00 AM check-in, 8:00 AM shotgun",
+   "venue": "Cedar Crest Golf Course",
+   "city": "Dallas",
+   "area": "dallas",
+   "cat": "scramble",
+   "desc": "Four-person scramble benefiting The Mayo Foundation. $150 individual, $275 twosome or $550 foursome.",
+   "url": "https://southdallasgolfclassic.com",
+   "img": "",
+   "confirmed": true
   },
   {
    "id": "us-am-tour-mansfield-open",
@@ -557,6 +692,21 @@
    "url": "https://app.eventcaddy.com/events/2027-allen-eagles-golf-tournament-fundraiser",
    "img": "",
    "confirmed": true
+  },
+  {
+   "id": "first-tee-fort-worth-pga-jr-league-spring-2027",
+   "title": "First Tee – Fort Worth PGA Jr. League (Spring)",
+   "start": "2027-03-27",
+   "end": "2027-05-01",
+   "time": "Saturday matches",
+   "venue": "Rivers Edge at Rockwood / Squaw Creek / Pecan Valley",
+   "city": "Fort Worth",
+   "area": "fortworth",
+   "cat": "junior",
+   "desc": "Team scramble-format PGA Jr. League with Saturday matches Mar 27–May 1. Beginner League (ages 6–15) $75 at Rivers Edge; Competitive League (ages 10–17) $100, mostly at Squaw Creek and Pecan Valley.",
+   "url": "https://firstteeftworth.org/pga-jr-league/",
+   "img": "",
+   "confirmed": false
   },
   {
    "id": "nimitz-baseball-golf-tournament-2027",
@@ -919,6 +1069,21 @@
    "confirmed": true
   },
   {
+   "id": "lions-for-lions-golf-tournament-2027",
+   "title": "Inaugural Lions for Lions Golf Tournament",
+   "start": "2027-04-20",
+   "end": "",
+   "time": "",
+   "venue": "The Clubs of Prestonwood – The Hills",
+   "city": "Plano",
+   "area": "north",
+   "cat": "scramble",
+   "desc": "Prestonwood Christian Academy's inaugural tournament, benefiting PCA tuition assistance and the Lion Legacy Endowment. Registration details coming soon.",
+   "url": "https://sites.google.com/prestonwoodchristian.org/lionsforlionsgolf",
+   "img": "",
+   "confirmed": true
+  },
+  {
    "id": "acc-men-s-golf-championship",
    "title": "ACC Men's Golf Championship",
    "start": "2027-04-22",
@@ -930,6 +1095,21 @@
    "cat": "competition",
    "desc": "The Atlantic Coast Conference men's golf championship comes to Maridoe in the Dallas area, with SMU as a conference member.",
    "url": "https://theacc.com/news/2026/6/17/baseball-sites-and-dates-announced-for-2026-27-acc-championships.aspx",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "fore-vision-golf-tournament-dallas-2027",
+   "title": "Fore Vision Golf Tournament in Dallas",
+   "start": "2027-04-22",
+   "end": "",
+   "time": "12:00 PM check-in/lunch, 1:00 PM golf",
+   "venue": "Cowboys Golf Club",
+   "city": "Grapevine",
+   "area": "mid",
+   "cat": "scramble",
+   "desc": "Envision Dallas tournament supporting North Texans who are blind or low-vision. $500 individual or $2,000 per team of four; registration coming soon.",
+   "url": "http://www.envisionus.com/event/fore-vision-golf-tournament/",
    "img": "",
    "confirmed": true
   },
@@ -1035,6 +1215,21 @@
    "cat": "pro",
    "desc": "A playing spot in the tournament-week pro-am is $6,500. It includes lunch, a cocktail reception, Champions Club and grounds passes, and preferred parking. Sign up through the interest form on the sponsorships page.",
    "url": "https://thecjcupbyronnelson.org/monday-pro-am/",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "us-open-local-qualifying-hackberry-creek-2027",
+   "title": "U.S. Open Local Qualifying – Hackberry Creek",
+   "start": "2027-04-27",
+   "end": "",
+   "time": "",
+   "venue": "Hackberry Creek Country Club",
+   "city": "Irving",
+   "area": "mid",
+   "cat": "competition",
+   "desc": "18-hole local qualifier for the 127th U.S. Open at Pebble Beach. Registration is through the USGA directly.",
+   "url": "https://txga.org/usga-qualifying/",
    "img": "",
    "confirmed": true
   },
@@ -1145,6 +1340,21 @@
    "confirmed": true
   },
   {
+   "id": "plano-police-association-golf-tournament-2027",
+   "title": "Plano Police Association Golf Tournament",
+   "start": "2027-05-07",
+   "end": "",
+   "time": "",
+   "venue": "The Club at Frisco Farms",
+   "city": "Frisco",
+   "area": "north",
+   "cat": "scramble",
+   "desc": "Plano Police Association tournament, planned in coordination with the AFTE Annual Training Conference. Additional details to be announced.",
+   "url": "https://www.planopa.org/about/golf-tournament",
+   "img": "",
+   "confirmed": true
+  },
+  {
    "id": "ncaa-division-i-women-s-golf-regional-dallas",
    "title": "NCAA Division I Women's Golf Regional – Dallas",
    "start": "2027-05-10",
@@ -1251,6 +1461,21 @@
    "confirmed": true
   },
   {
+   "id": "mansfield-isd-education-foundation-golf-tournament-2027",
+   "title": "27th Annual Mansfield ISD Education Foundation Golf Tournament",
+   "start": "2027-05-24",
+   "end": "",
+   "time": "",
+   "venue": "Walnut Creek Country Club",
+   "city": "Mansfield",
+   "area": "mid",
+   "cat": "scramble",
+   "desc": "Annual scramble raising funds for Fall Teacher Grants. $350 individual or $1,300 per foursome.",
+   "url": "https://www.zeffy.com/en-US/ticketing/27th-annual-golf-tournament-4",
+   "img": "",
+   "confirmed": true
+  },
+  {
    "id": "charles-schwab-challenge-2027",
    "title": "Charles Schwab Challenge",
    "start": "2027-05-24",
@@ -1278,6 +1503,21 @@
    "cat": "competition",
    "desc": "U.S. Am Tour 2027 Texas Tournament Series stop; amateur stroke-play competition. Register at usamtour.com.",
    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0t2pJR9BVBPXjJPqwcaoA7T6sAz4SrGyyvzf3whWthQG1BHfQ3pTTnaSya9WemnyFl&id=61588496084994",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "us-open-final-qualifying-dallas-2027",
+   "title": "U.S. Open Final Qualifying – Dallas",
+   "start": "2027-05-24",
+   "end": "",
+   "time": "",
+   "venue": "Dallas Athletic Club",
+   "city": "Dallas",
+   "area": "dallas",
+   "cat": "competition",
+   "desc": "36-hole final qualifier for the 127th U.S. Open — the last step into the championship field, typically drawing PGA Tour pros and top amateurs.",
+   "url": "https://txga.org/usga-qualifying/",
    "img": "",
    "confirmed": true
   },
@@ -1342,6 +1582,21 @@
    "confirmed": true
   },
   {
+   "id": "huntington-bank-byron-nelson-junior-championship-2027",
+   "title": "Huntington Bank Byron Nelson Junior Championship",
+   "start": "2027-06-08",
+   "end": "2027-06-10",
+   "time": "",
+   "venue": "Lakewood Country Club",
+   "city": "Dallas",
+   "area": "dallas",
+   "cat": "junior",
+   "desc": "Legends Junior Tour major for boys ages 12–18: 54 holes, field of 84 cut to the low 30 and ties after 36 holes. Entry $340; entries open Feb 3 and close May 19, 2027.",
+   "url": "https://txga.org/huntington-bank-byron-nelson-junior-championship/",
+   "img": "",
+   "confirmed": true
+  },
+  {
    "id": "ntfsa-annual-golf-tournament-and-fundraiser",
    "title": "NTFSA Annual Golf Tournament and Fundraiser",
    "start": "2027-06-11",
@@ -1383,6 +1638,51 @@
    "cat": "competition",
    "desc": "U.S. Am Tour 2027 Texas Tournament Series stop; amateur stroke-play competition. Register at usamtour.com.",
    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0t2pJR9BVBPXjJPqwcaoA7T6sAz4SrGyyvzf3whWthQG1BHfQ3pTTnaSya9WemnyFl&id=61588496084994",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "us-senior-womens-open-qualifying-heath-2027",
+   "title": "U.S. Senior Women's Open Qualifying – Heath",
+   "start": "2027-06-17",
+   "end": "",
+   "time": "",
+   "venue": "Heath Golf & Yacht Club",
+   "city": "Heath",
+   "area": "east",
+   "cat": "competition",
+   "desc": "Qualifier for the U.S. Senior Women's Open, conducted through the Texas Golf Association / USGA qualifying schedule.",
+   "url": "https://txga.org/usga-qualifying/",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "us-womens-amateur-qualifying-trophy-club-2027",
+   "title": "U.S. Women's Amateur Qualifying – Trophy Club",
+   "start": "2027-06-21",
+   "end": "",
+   "time": "",
+   "venue": "Trophy Club Country Club (Hogan)",
+   "city": "Trophy Club",
+   "area": "mid",
+   "cat": "competition",
+   "desc": "Qualifier for the U.S. Women's Amateur, conducted through the Texas Golf Association / USGA qualifying schedule.",
+   "url": "https://txga.org/usga-qualifying/",
+   "img": "",
+   "confirmed": true
+  },
+  {
+   "id": "us-junior-amateur-qualifying-granbury-2027",
+   "title": "U.S. Junior Amateur Qualifying – Granbury",
+   "start": "2027-06-23",
+   "end": "",
+   "time": "",
+   "venue": "Nutcracker Golf Club",
+   "city": "Granbury",
+   "area": "fortworth",
+   "cat": "junior",
+   "desc": "Qualifier for the U.S. Junior Amateur, conducted through the Texas Golf Association / USGA qualifying schedule.",
+   "url": "https://txga.org/usga-qualifying/",
    "img": "",
    "confirmed": true
   },
@@ -2132,24 +2432,6 @@
    "days": []
   },
   {
-   "id": "free-fitting-with-custom-club-purchase",
-   "title": "Free Fitting with Custom Club Purchase",
-   "start": "",
-   "end": "2026-12-31",
-   "time": "",
-   "venue": "Club Champion (Dallas, Fort Worth, Plano, Southlake)",
-   "city": "Dallas-Fort Worth",
-   "area": "multi",
-   "cat": "deal",
-   "desc": "The fitting fee is waived with a custom club purchase when the fitting is booked and completed by 12/31/26. Use code FITTINGUS. A full-bag fitting is normally $400.",
-   "url": "https://clubchampion.com/metro/dallas-fort-worth",
-   "img": "",
-   "confirmed": true,
-   "recur": "Through 2026-12-31",
-   "days": [],
-   "ends": "2026-12-31"
-  },
-  {
    "id": "tuesday-league-spark-golf",
    "title": "Tuesday League (Spark Golf)",
    "start": "",
@@ -2267,7 +2549,7 @@
   },
   {
    "title": "Golf Everywhere — Flower Mound",
-   "when": "Opening 2026 · date TBA",
+   "when": "Opening date TBA (was slated for 2026; no opening announced as of Dec 31, 2026)",
    "venue": "Golf Everywhere",
    "city": "Flower Mound",
    "desc": "Billed as one of the largest indoor golf facilities in the area: 16 TruGolf simulator bays, short-game area and lounge.",
@@ -2290,6 +2572,24 @@
    "city": "Fort Worth",
    "desc": "Austin-based indoor mini-golf spot opened in West 7th (2821 Morton St): a 12-hole Fort Worth-themed course plus a full restaurant and bar, open late Thu–Sat.",
    "url": "https://fwtx.com/eat-drink/dirdie-birdie-fort-worth-opening/",
+   "cat": "opening"
+  },
+  {
+   "title": "GolfRoots — Carrollton",
+   "when": "Opens Jan 4, 2027 · grand opening Feb 19",
+   "venue": "GolfRoots",
+   "city": "Carrollton",
+   "desc": "New 12,000+ sq ft golf store at 3420 Sojourn Dr Ste 240: new and used clubs, two simulators and a putting green.",
+   "url": "https://golfroots.com/blogs/golf-roots-news/golfroots-grand-opening-carrollton-february-19",
+   "cat": "opening"
+  },
+  {
+   "title": "Back Nine Golf — Aubrey",
+   "when": "Opening spring 2027 (expected)",
+   "venue": "Back Nine Golf",
+   "city": "Aubrey",
+   "desc": "Indoor golf venue planned at 26813 E University Ste 530 in the Savannah / US-380 area; construction slated to complete by April 2027.",
+   "url": "https://whatnow.com/dallas/retail/back-nine-golf-is-continuing-to-expand-across-greater-dallas/",
    "cat": "opening"
   }
  ],
