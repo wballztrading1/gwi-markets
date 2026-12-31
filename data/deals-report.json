@@ -1,19 +1,19 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "total": 898,
- "live": 879,
- "updated": 0,
+ "live": 877,
+ "updated": 5,
  "hidden": [
   {
-   "id": "0d3c4168",
-   "title": "L.A.B. Golf OZ.1 Putter",
-   "store": "PGA TOUR Superstore",
-   "why": "sold out"
+   "id": "172636cb",
+   "title": "TaylorMade Men's Qi35 Driver",
+   "store": "TGW",
+   "why": "now only 17% off"
   },
   {
-   "id": "425ecac2",
-   "title": "Mizuno Pro T-1 Denim Copper Wedge",
-   "store": "PGA TOUR Superstore",
+   "id": "612e70fa",
+   "title": "PUMA Scotia 2.0 Golf Jacket",
+   "store": "Puma Golf",
    "why": "sold out"
   },
   {
@@ -23,9 +23,21 @@
    "why": "sold out"
   },
   {
+   "id": "176b1b4a",
+   "title": "Wilson Infinite Wedge",
+   "store": "Academy Sports + Outdoors",
+   "why": "sold out"
+  },
+  {
    "id": "c96ecc85",
    "title": "Odyssey Ai-One Milled Seven T Silver Putter",
    "store": "TGW",
+   "why": "sold out"
+  },
+  {
+   "id": "be0a6873",
+   "title": "Callaway ERC Soft 360 Fade Golf Balls",
+   "store": "Walmart",
    "why": "sold out"
   },
   {
@@ -119,8 +131,8 @@
    "why": "sold out"
   }
  ],
- "unreadable": 368,
- "unclear": 25,
+ "unreadable": 378,
+ "unclear": 54,
  "newGear": {
   "total": 17,
   "live": 14,
