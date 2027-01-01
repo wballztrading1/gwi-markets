@@ -1,18 +1,12 @@
 {
- "checked": "2026-12-31",
- "total": 898,
- "live": 877,
- "updated": 5,
+ "checked": "2027-01-01",
+ "total": 897,
+ "live": 875,
+ "updated": 22,
  "hidden": [
   {
-   "id": "172636cb",
-   "title": "TaylorMade Men's Qi35 Driver",
-   "store": "TGW",
-   "why": "now only 17% off"
-  },
-  {
-   "id": "612e70fa",
-   "title": "PUMA Scotia 2.0 Golf Jacket",
+   "id": "bf098120",
+   "title": "PUMA Scotia 2.0 Golf Vest",
    "store": "Puma Golf",
    "why": "sold out"
   },
@@ -20,12 +14,6 @@
    "id": "b2a4cd9e",
    "title": "Callaway Men's Quantum MAX Fast Driver",
    "store": "TGW",
-   "why": "sold out"
-  },
-  {
-   "id": "176b1b4a",
-   "title": "Wilson Infinite Wedge",
-   "store": "Academy Sports + Outdoors",
    "why": "sold out"
   },
   {
@@ -129,14 +117,32 @@
    "title": "Bridgestone Tour B RXS Golf Balls with Glove Holder",
    "store": "Woot!",
    "why": "sold out"
+  },
+  {
+   "id": "7b46deee",
+   "title": "PUMA Avant Tour Men's Golf Shoes",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "8951f0a9",
+   "title": "PUMA Fusion Grip ST Men's Golf Shoes",
+   "store": "Woot!",
+   "why": "sold out"
+  },
+  {
+   "id": "c6004f12",
+   "title": "Callaway Chrome Tour X Triple Track 2024 Golf Balls",
+   "store": "Walmart",
+   "why": "now only 20% off"
   }
  ],
- "unreadable": 378,
- "unclear": 54,
+ "unreadable": 384,
+ "unclear": 66,
  "newGear": {
   "total": 17,
-  "live": 14,
-  "expired": 2,
+  "live": 9,
+  "expired": 7,
   "hidden": [
    {
     "title": "Kirkland Signature KS2 Putter",
@@ -145,5 +151,5 @@
    }
   ]
  },
- "upcoming": 62
+ "upcoming": 63
 }
