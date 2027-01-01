@@ -328,10 +328,9 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-09-26",
-   "lastSeen": "2026-12-31",
+   "lastSeen": "2027-01-01",
    "shown": true,
-   "touched": true,
-   "gone": false
+   "touched": true
   },
   "e04b069aad": {
    "id": "e04b069aad",
@@ -462,10 +461,9 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-09",
-   "lastSeen": "2026-12-31",
+   "lastSeen": "2027-01-01",
    "shown": true,
-   "touched": true,
-   "gone": false
+   "touched": true
   },
   "de3efb80a5": {
    "id": "de3efb80a5",
@@ -485,9 +483,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-31",
-   "shown": false,
-   "gone": false
+   "lastSeen": "2027-01-01",
+   "shown": false
   },
   "deaf85f3b5": {
    "id": "deaf85f3b5",
@@ -507,9 +504,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-31",
-   "shown": false,
-   "gone": false
+   "lastSeen": "2027-01-01",
+   "shown": false
   },
   "74f4345b3e": {
    "id": "74f4345b3e",
@@ -531,7 +527,8 @@
    "firstSeen": "2026-11-15",
    "lastSeen": "2026-12-31",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "aedd66858f": {
    "id": "aedd66858f",
@@ -551,7 +548,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-31",
+   "lastSeen": "2027-01-01",
    "shown": false
   },
   "110488666e": {
@@ -574,7 +571,8 @@
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-31",
    "shown": false,
-   "imgTried": true
+   "imgTried": true,
+   "gone": true
   },
   "42805060f5": {
    "id": "42805060f5",
@@ -594,10 +592,9 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-31",
+   "lastSeen": "2027-01-01",
    "shown": true,
-   "touched": true,
-   "gone": false
+   "touched": true
   },
   "8f57ba8b22": {
    "id": "8f57ba8b22",
@@ -640,7 +637,7 @@
    "how": "structured-data",
    "confirmed": true,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-31",
+   "lastSeen": "2027-01-01",
    "shown": true,
    "touched": true
   },
@@ -664,7 +661,8 @@
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-31",
    "shown": true,
-   "touched": true
+   "touched": true,
+   "gone": false
   },
   "b6ac408ff6": {
    "id": "b6ac408ff6",
@@ -687,7 +685,8 @@
    "lastSeen": "2026-12-31",
    "shown": true,
    "touched": true,
-   "imgTried": true
+   "imgTried": true,
+   "gone": true
   },
   "bfe0ac4890": {
    "id": "bfe0ac4890",
@@ -730,9 +729,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-31",
-   "shown": false,
-   "gone": false
+   "lastSeen": "2027-01-01",
+   "shown": false
   },
   "76eff6f08c": {
    "id": "76eff6f08c",
@@ -798,9 +796,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-31",
-   "shown": false,
-   "gone": false
+   "lastSeen": "2027-01-01",
+   "shown": false
   },
   "325b2ab607": {
    "id": "325b2ab607",
@@ -820,9 +817,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-31",
-   "shown": false,
-   "gone": false
+   "lastSeen": "2027-01-01",
+   "shown": false
   },
   "dfcbdc4110": {
    "id": "dfcbdc4110",
@@ -842,9 +838,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-31",
-   "shown": false,
-   "gone": false
+   "lastSeen": "2027-01-01",
+   "shown": false
   },
   "f8f08ffe41": {
    "id": "f8f08ffe41",
@@ -864,9 +859,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-31",
-   "shown": false,
-   "gone": false
+   "lastSeen": "2027-01-01",
+   "shown": false
   },
   "50377c741b": {
    "id": "50377c741b",
@@ -886,9 +880,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-31",
-   "shown": false,
-   "gone": false
+   "lastSeen": "2027-01-01",
+   "shown": false
   },
   "52b4f7ea0c": {
    "id": "52b4f7ea0c",
@@ -908,9 +901,8 @@
    "how": "ical",
    "confirmed": true,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-31",
-   "shown": false,
-   "gone": false
+   "lastSeen": "2027-01-01",
+   "shown": false
   },
   "d72f488df7": {
    "id": "d72f488df7",
@@ -955,7 +947,8 @@
    "firstSeen": "2026-12-18",
    "lastSeen": "2026-12-31",
    "shown": false,
-   "imgTried": true
+   "imgTried": true,
+   "gone": true
   },
   "81a1bcf078": {
    "id": "81a1bcf078",
@@ -976,6 +969,29 @@
    "confirmed": true,
    "firstSeen": "2026-12-18",
    "lastSeen": "2026-12-31",
+   "shown": false,
+   "imgTried": true,
+   "gone": true
+  },
+  "c8bfe4516b": {
+   "id": "c8bfe4516b",
+   "title": "Ready to Reserve your Spot?",
+   "start": "2027-01-01",
+   "end": "",
+   "time": "",
+   "venue": "Cross Timbers Golf Course",
+   "city": "Azle",
+   "area": "fortworth",
+   "cat": "fun",
+   "desc": "Book Now Book A Tee Time: (817) 444-4940 1181 S. Stewart Street Azle, TX 76020 © 2026 Cross Timbers Golf Course | Contact Us | Site Map | Powered by foreUP Close div > .uk-panel', row:true}\" data-uk-grid-margin > Home Tee Times Passes Food Contact Home Golf…",
+   "url": "https://www.crosstimbersgc.com/events/events-calendar/eventdetail/466/-/new-year-s-day",
+   "img": "",
+   "source": "Cross Timbers Golf Course",
+   "official": false,
+   "how": "event-page",
+   "confirmed": true,
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01",
    "shown": false,
    "imgTried": true
   }
