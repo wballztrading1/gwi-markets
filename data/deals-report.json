@@ -1,8 +1,8 @@
 {
  "checked": "2027-01-01",
  "total": 897,
- "live": 875,
- "updated": 22,
+ "live": 876,
+ "updated": 4,
  "hidden": [
   {
    "id": "bf098120",
@@ -20,12 +20,6 @@
    "id": "c96ecc85",
    "title": "Odyssey Ai-One Milled Seven T Silver Putter",
    "store": "TGW",
-   "why": "sold out"
-  },
-  {
-   "id": "be0a6873",
-   "title": "Callaway ERC Soft 360 Fade Golf Balls",
-   "store": "Walmart",
    "why": "sold out"
   },
   {
@@ -137,19 +131,13 @@
    "why": "now only 20% off"
   }
  ],
- "unreadable": 384,
- "unclear": 66,
+ "unreadable": 386,
+ "unclear": 70,
  "newGear": {
   "total": 17,
-  "live": 9,
+  "live": 10,
   "expired": 7,
-  "hidden": [
-   {
-    "title": "Kirkland Signature KS2 Putter",
-    "store": "Costco",
-    "why": "sold out"
-   }
-  ]
+  "hidden": []
  },
  "upcoming": 63
 }
